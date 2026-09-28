@@ -1,0 +1,22 @@
+{
+  "guid": "3b6c4e1b-9eb3-483e-992c-b57a0c9fb7b4",
+  "importer": "EditorModelImporter",
+  "importerVersion": 16,
+  "settings": {
+    "generateNormals": true,
+    "generateSmoothNormals": true,
+    "recalculateNormals": false,
+    "calculateTangents": true,
+    "flipUVs": true,
+    "unitScale": 1F,
+    "generateLightmapUVs": false,
+    "importAnimation": true,
+    "resampleCurves": true,
+    "animationType": 1,
+    "avatarDefinition": 0,
+    "skinBoneCount": 4,
+    "stripBones": true,
+    "virtualGeometry": { "enabled": false, "clusterTriangles": 128, "simplifyRatio": 0.5F, "maxLodLevels": 16 },
+    "sdf": { "enabled": false, "resolution": 64, "padding": 0.1F, "maxDistance": 0.25F }
+  }
+}

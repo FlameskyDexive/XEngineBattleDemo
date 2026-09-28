@@ -1,0 +1,477 @@
+{
+  "$id": 1,
+  "$type": "XEngine.Animation.Humanoid.Avatar, XEngine.Runtime",
+  "Mappings": {
+    "$id": 2,
+    "$values": [
+      {
+        "$id": 3,
+        "Bone": 9L,
+        "Path": "root/pelvis/spine_01/spine_02/spine_03/clavicle_l/upperarm_l/lowerarm_l/hand_l",
+        "LocalPosition": {
+          "X": 0.23880824F,
+          "Y": 0F,
+          "Z": -1.5258789E-07F
+        },
+        "LocalRotation": {
+          "X": 0.7057525F,
+          "Y": -0.0016143667F,
+          "Z": 0.04971998F,
+          "W": 0.7067098F
+        },
+        "LocalScale": {
+          "X": 1.0000001F,
+          "Y": 0.9999999F,
+          "Z": 1.0000001F
+        }
+      },
+      {
+        "$id": 4,
+        "Bone": 8L,
+        "Path": "root/pelvis/spine_01/spine_02/spine_03/clavicle_l/upperarm_l/lowerarm_l",
+        "LocalPosition": {
+          "X": 0.22475429F,
+          "Y": 7.152557E-09F,
+          "Z": 1.5258789E-07F
+        },
+        "LocalRotation": {
+          "X": 0.05273264F,
+          "Y": 0.0013947883F,
+          "Z": -0.025479462F,
+          "W": 0.9982826F
+        },
+        "LocalScale": {
+          "X": 0.99999905F,
+          "Y": 1.0000012F,
+          "Z": 1.0000001F
+        }
+      },
+      {
+        "$id": 5,
+        "Bone": 7L,
+        "Path": "root/pelvis/spine_01/spine_02/spine_03/clavicle_l/upperarm_l",
+        "LocalPosition": {
+          "X": 0.09930908F,
+          "Y": -2.6226044E-08F,
+          "Z": 1.5258789E-07F
+        },
+        "LocalRotation": {
+          "X": -3.753089E-08F,
+          "Y": -0.1965531F,
+          "Z": -0.024553297F,
+          "W": 0.98018575F
+        },
+        "LocalScale": {
+          "X": 1F,
+          "Y": 0.9999998F,
+          "Z": 1F
+        }
+      },
+      {
+        "$id": 6,
+        "Bone": 6L,
+        "Path": "root/pelvis/spine_01/spine_02/spine_03/clavicle_l",
+        "LocalPosition": {
+          "X": 0.14351928F,
+          "Y": -0.034011155F,
+          "Z": -0.030765142F
+        },
+        "LocalRotation": {
+          "X": -0.57777816F,
+          "Y": 0.042131703F,
+          "Z": 0.81457543F,
+          "W": -0.029397925F
+        },
+        "LocalScale": {
+          "X": 0.99999994F,
+          "Y": 0.9999998F,
+          "Z": 1F
+        }
+      },
+      {
+        "$id": 7,
+        "Bone": 13L,
+        "Path": "root/pelvis/spine_01/spine_02/spine_03/clavicle_r/upperarm_r/lowerarm_r/hand_r",
+        "LocalPosition": {
+          "X": 0.23880805F,
+          "Y": 1.9073486E-08F,
+          "Z": 1.5258789E-07F
+        },
+        "LocalRotation": {
+          "X": -0.7057524F,
+          "Y": 0.0016144955F,
+          "Z": 0.0497203F,
+          "W": 0.7067099F
+        },
+        "LocalScale": {
+          "X": 0.99999994F,
+          "Y": 0.99999905F,
+          "Z": 1.000001F
+        }
+      },
+      {
+        "$id": 8,
+        "Bone": 12L,
+        "Path": "root/pelvis/spine_01/spine_02/spine_03/clavicle_r/upperarm_r/lowerarm_r",
+        "LocalPosition": {
+          "X": 0.22475429F,
+          "Y": -1.3828277E-07F,
+          "Z": 1.5258789E-07F
+        },
+        "LocalRotation": {
+          "X": -0.052732445F,
+          "Y": -0.001394972F,
+          "Z": -0.025479695F,
+          "W": 0.9982826F
+        },
+        "LocalScale": {
+          "X": 1F,
+          "Y": 1F,
+          "Z": 1.0000001F
+        }
+      },
+      {
+        "$id": 9,
+        "Bone": 11L,
+        "Path": "root/pelvis/spine_01/spine_02/spine_03/clavicle_r/upperarm_r",
+        "LocalPosition": {
+          "X": 0.09930885F,
+          "Y": 3.5762785E-08F,
+          "Z": -1.5258789E-07F
+        },
+        "LocalRotation": {
+          "X": -1.0071581E-07F,
+          "Y": 0.19655326F,
+          "Z": -0.024553023F,
+          "W": 0.9801857F
+        },
+        "LocalScale": {
+          "X": 1F,
+          "Y": 1F,
+          "Z": 0.99999976F
+        }
+      },
+      {
+        "$id": 10,
+        "Bone": 10L,
+        "Path": "root/pelvis/spine_01/spine_02/spine_03/clavicle_r",
+        "LocalPosition": {
+          "X": 0.14351928F,
+          "Y": -0.034010984F,
+          "Z": 0.03076534F
+        },
+        "LocalRotation": {
+          "X": 0.5777783F,
+          "Y": -0.04212951F,
+          "Z": 0.8145755F,
+          "W": -0.029396277F
+        },
+        "LocalScale": {
+          "X": 0.99999994F,
+          "Y": 1F,
+          "Z": 0.9999999F
+        }
+      },
+      {
+        "$id": 11,
+        "Bone": 16L,
+        "Path": "root/pelvis/thigh_l/calf_l/foot_l",
+        "LocalPosition": {
+          "X": 0.4327409F,
+          "Y": -9.536743E-09F,
+          "Z": -3.33786E-08F
+        },
+        "LocalRotation": {
+          "X": 0.0112769175F,
+          "Y": -0.011605163F,
+          "Z": 0.050769106F,
+          "W": 0.9985793F
+        },
+        "LocalScale": {
+          "X": 1F,
+          "Y": 1.0000002F,
+          "Z": 0.9999999F
+        }
+      },
+      {
+        "$id": 12,
+        "Bone": 15L,
+        "Path": "root/pelvis/thigh_l/calf_l",
+        "LocalPosition": {
+          "X": 0.4495715F,
+          "Y": 0F,
+          "Z": 4.2915342E-08F
+        },
+        "LocalRotation": {
+          "X": 0.005919809F,
+          "Y": -0.00029155944F,
+          "Z": -0.04917816F,
+          "W": 0.99877244F
+        },
+        "LocalScale": {
+          "X": 1F,
+          "Y": 0.9999998F,
+          "Z": 0.99999976F
+        }
+      },
+      {
+        "$id": 13,
+        "Bone": 14L,
+        "Path": "root/pelvis/thigh_l",
+        "LocalPosition": {
+          "X": 1.5258789E-07F,
+          "Y": 1.5179259E-07F,
+          "Z": -0.07834968F
+        },
+        "LocalRotation": {
+          "X": 0.0013129187F,
+          "Y": -0.9999175F,
+          "Z": 0.0006764964F,
+          "W": 0.012760095F
+        },
+        "LocalScale": {
+          "X": 1F,
+          "Y": 1F,
+          "Z": 1F
+        }
+      },
+      {
+        "$id": 14,
+        "Bone": 20L,
+        "Path": "root/pelvis/thigh_r/calf_r/foot_r",
+        "LocalPosition": {
+          "X": 0.43274084F,
+          "Y": -9.536743E-09F,
+          "Z": -1.9073486E-08F
+        },
+        "LocalRotation": {
+          "X": -0.011276858F,
+          "Y": 0.011603534F,
+          "Z": 0.05076896F,
+          "W": 0.9985794F
+        },
+        "LocalScale": {
+          "X": 0.99999994F,
+          "Y": 1.0000011F,
+          "Z": 0.99999905F
+        }
+      },
+      {
+        "$id": 15,
+        "Bone": 19L,
+        "Path": "root/pelvis/thigh_r/calf_r",
+        "LocalPosition": {
+          "X": 0.44957167F,
+          "Y": 0F,
+          "Z": 7.6293944E-08F
+        },
+        "LocalRotation": {
+          "X": -0.0059197717F,
+          "Y": 0.00029136788F,
+          "Z": -0.049178135F,
+          "W": 0.99877244F
+        },
+        "LocalScale": {
+          "X": 0.99999994F,
+          "Y": 0.9999998F,
+          "Z": 0.9999997F
+        }
+      },
+      {
+        "$id": 16,
+        "Bone": 18L,
+        "Path": "root/pelvis/thigh_r",
+        "LocalPosition": {
+          "X": -1.5258789E-07F,
+          "Y": -6.551822E-08F,
+          "Z": 0.07834968F
+        },
+        "LocalRotation": {
+          "X": 0.0013128202F,
+          "Y": -0.9999175F,
+          "Z": -0.0006780343F,
+          "W": -0.012761515F
+        },
+        "LocalScale": {
+          "X": 0.99999994F,
+          "Y": 1F,
+          "Z": 0.99999994F
+        }
+      },
+      {
+        "$id": 17,
+        "Bone": 17L,
+        "Path": "root/pelvis/thigh_l/calf_l/foot_l/ball_l",
+        "LocalPosition": {
+          "X": 0.10422417F,
+          "Y": 0.08297151F,
+          "Z": -1.8119812E-07F
+        },
+        "LocalRotation": {
+          "X": 4.839937E-07F,
+          "Y": 6.170191E-07F,
+          "Z": 0.7071062F,
+          "W": 0.70710737F
+        },
+        "LocalScale": {
+          "X": 1F,
+          "Y": 1F,
+          "Z": 1F
+        }
+      },
+      {
+        "$id": 18,
+        "Bone": 21L,
+        "Path": "root/pelvis/thigh_r/calf_r/foot_r/ball_r",
+        "LocalPosition": {
+          "X": 0.10422408F,
+          "Y": 0.08297144F,
+          "Z": -1.5258789E-07F
+        },
+        "LocalRotation": {
+          "X": 2.0069001E-07F,
+          "Y": 6.814268E-07F,
+          "Z": 0.70710623F,
+          "W": 0.7071073F
+        },
+        "LocalScale": {
+          "X": 0.9999981F,
+          "Y": 1.0000007F,
+          "Z": 1F
+        }
+      },
+      {
+        "$id": 19,
+        "Bone": 0L,
+        "Path": "root/pelvis",
+        "LocalPosition": {
+          "X": 2.910383E-13F,
+          "Y": 0.9868641F,
+          "Z": 6.82121E-15F
+        },
+        "LocalRotation": {
+          "X": -0.50000024F,
+          "Y": -0.50000113F,
+          "Z": 0.49999964F,
+          "W": 0.49999887F
+        },
+        "LocalScale": {
+          "X": 1.0000001F,
+          "Y": 1F,
+          "Z": 1F
+        }
+      },
+      {
+        "$id": 20,
+        "Bone": 1L,
+        "Path": "root/pelvis/spine_01",
+        "LocalPosition": {
+          "X": 0.061101913F,
+          "Y": 0.0154013615F,
+          "Z": 0.00027703133F
+        },
+        "LocalRotation": {
+          "X": 2.0624918E-06F,
+          "Y": -8.3291485E-07F,
+          "Z": 0.020992137F,
+          "W": 0.99977964F
+        },
+        "LocalScale": {
+          "X": 1F,
+          "Y": 1F,
+          "Z": 1F
+        }
+      },
+      {
+        "$id": 21,
+        "Bone": 2L,
+        "Path": "root/pelvis/spine_01/spine_02",
+        "LocalPosition": {
+          "X": 0.09181221F,
+          "Y": -7.913828E-05F,
+          "Z": -5.029142E-09F
+        },
+        "LocalRotation": {
+          "X": 9.52222E-10F,
+          "Y": -2.729241E-08F,
+          "Z": -0.019445589F,
+          "W": 0.99981093F
+        },
+        "LocalScale": {
+          "X": 1.0000001F,
+          "Y": 1.0000001F,
+          "Z": 1F
+        }
+      },
+      {
+        "$id": 22,
+        "Bone": 3L,
+        "Path": "root/pelvis/spine_01/spine_02/spine_03",
+        "LocalPosition": {
+          "X": 0.09947624F,
+          "Y": -0.00013188123F,
+          "Z": -7.4505804E-11F
+        },
+        "LocalRotation": {
+          "X": -3.733989E-09F,
+          "Y": 1.2592724E-09F,
+          "Z": 0.0008990001F,
+          "W": 0.9999996F
+        },
+        "LocalScale": {
+          "X": 1.0000001F,
+          "Y": 1.0000001F,
+          "Z": 1F
+        }
+      },
+      {
+        "$id": 23,
+        "Bone": 5L,
+        "Path": "root/pelvis/spine_01/spine_02/spine_03/neck_01/head",
+        "LocalPosition": {
+          "X": 0.097080536F,
+          "Y": 0F,
+          "Z": -7.711351E-09F
+        },
+        "LocalRotation": {
+          "X": -8.3714957E-07F,
+          "Y": 4.485731E-07F,
+          "Z": -0.11933387F,
+          "W": 0.9928542F
+        },
+        "LocalScale": {
+          "X": 0.99999994F,
+          "Y": 0.99999994F,
+          "Z": 1F
+        }
+      },
+      {
+        "$id": 24,
+        "Bone": 4L,
+        "Path": "root/pelvis/spine_01/spine_02/spine_03/neck_01",
+        "LocalPosition": {
+          "X": 0.16917923F,
+          "Y": -0.022026995F,
+          "Z": 2.982095E-08F
+        },
+        "LocalRotation": {
+          "X": 1.3667087E-09F,
+          "Y": 2.8702746E-07F,
+          "Z": 0.11690512F,
+          "W": 0.9931431F
+        },
+        "LocalScale": {
+          "X": 0.9999999F,
+          "Y": 0.9999999F,
+          "Z": 1F
+        }
+      }
+    ]
+  },
+  "RootMotionBonePath": "root/pelvis",
+  "LegLength": 1.4631482F,
+  "ArmLength": 0.1394992F,
+  "AssetPath": "",
+  "AssetID": "00000000-0000-0000-0000-000000000000",
+  "Name": "BotRuntimeAvatar"
+}
