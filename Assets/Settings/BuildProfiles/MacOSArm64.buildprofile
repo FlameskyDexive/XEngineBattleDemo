@@ -1,0 +1,55 @@
+{
+  "$id": 1,
+  "$type": "XEngine.Editor.Build.Profiles.BuildProfile, XEngine.Editor",
+  "PipelineId": "xengine.desktop",
+  "PlatformSettings": {
+    "$id": 2,
+    "$type": "XEngine.Editor.Build.DesktopBuildProfile, XEngine.Editor",
+    "Platform": 2L,
+    "MacOSArch": 0L,
+    "SelfContained": true,
+    "PublishTrimmed": false,
+    "WindowWidth": 1280,
+    "WindowHeight": 720,
+    "ScriptingDefineSymbols": {
+      "$id": 3,
+      "$values": [
+
+      ]
+    }
+  },
+  "OverrideScenes": true,
+  "Scenes": {
+    "$id": 4,
+    "$values": [
+      {
+        "Path": "Assets/Scenes/ZonezeroBattle2.scene",
+        "SceneGuid": "76d512dc-cec1-47de-97a9-feea960878fe",
+        "Enabled": true
+      }
+    ]
+  },
+  "OverrideOutputDirectory": false,
+  "OutputDirectory": "Builds",
+  "OverrideConfiguration": false,
+  "Configuration": 1L,
+  "OverridePackaging": true,
+  "PackagingMode": 2L,
+  "AssetMode": 1L,
+  "MaxPakSizeMB": 2048,
+  "SettingOverrides": {
+    "$id": 5,
+    "$values": [
+
+    ]
+  },
+  "AssetImportOverrides": {
+    "$id": 6,
+    "Enabled": false,
+    "MaxTextureSize": 0,
+    "ForceUncompressed": false
+  },
+  "AssetPath": "Settings/BuildProfiles/MacOSArm64.buildprofile",
+  "AssetID": "905c8aab-d725-4540-bdd8-b5f4f9a77596",
+  "Name": "MacOSArm64"
+}

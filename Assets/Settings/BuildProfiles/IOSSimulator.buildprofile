@@ -1,0 +1,59 @@
+{
+  "$id": 1,
+  "$type": "XEngine.Editor.Build.Profiles.BuildProfile, XEngine.Editor",
+  "PipelineId": "xengine.ios",
+  "PlatformSettings": {
+    "$id": 2,
+    "$type": "XEngine.Editor.Projects.Build.IosBuildProfile, XEngine.Editor",
+    "Platform": 4L,
+    "ApplicationId": "com.xengine.zonezero.test",
+    "TeamId": "",
+    "SigningStyle": 0L,
+    "ProvisioningProfilePath": "",
+    "SigningCertificate": "Apple Development",
+    "DeploymentDeviceUdid": "",
+    "UseSimulator": true,
+    "ManagedStripping": 0L,
+    "MaxPackageSizeMiB": 0L,
+    "MaxManagedSizeMiB": 0L,
+    "MaxNativeSizeMiB": 0L,
+    "MaxAssetSizeMiB": 0L,
+    "MaxShaderSizeMiB": 0L,
+    "ScriptingDefineSymbols": {
+      "$id": 3,
+      "$values": []
+    }
+  },
+  "OverrideScenes": true,
+  "Scenes": {
+    "$id": 4,
+    "$values": [
+      {
+        "Path": "Assets/Scenes/ZonezeroBattle2.scene",
+        "SceneGuid": "76d512dc-cec1-47de-97a9-feea960878fe",
+        "Enabled": true
+      }
+    ]
+  },
+  "OverrideOutputDirectory": false,
+  "OutputDirectory": "Builds",
+  "OverrideConfiguration": true,
+  "Configuration": 0L,
+  "OverridePackaging": true,
+  "PackagingMode": 2L,
+  "AssetMode": 1L,
+  "MaxPakSizeMB": 2048,
+  "SettingOverrides": {
+    "$id": 5,
+    "$values": []
+  },
+  "AssetImportOverrides": {
+    "$id": 6,
+    "Enabled": false,
+    "MaxTextureSize": 0,
+    "ForceUncompressed": false
+  },
+  "AssetPath": "Settings/BuildProfiles/IOSSimulator.buildprofile",
+  "AssetID": "c168992a-2b3d-42ab-abc6-0fabeb10a027",
+  "Name": "IOSSimulator"
+}
