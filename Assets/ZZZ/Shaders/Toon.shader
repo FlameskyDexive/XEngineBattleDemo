@@ -294,9 +294,26 @@ Pass "Toon"
 				return lightTerm;
 			}
 
+			// Unshadowed directional fill; raw Unity intensity and no distance attenuation.
+			vec3 ToonSecondaryDirectional(vec3 n, vec3 viewDir, vec3 albedo)
+			{
+				if (!SecondaryDirectionalAffectsObject()) return vec3(0.0);
+				vec3 lightDir = normalize(_SecondaryDirectionalDirectionIntensity.xyz);
+				float band = smoothstep(_AdditionalLightsMidPoint,
+					_AdditionalLightsMidPoint + _AdditionalLightsSmoothness, dot(n, lightDir));
+				vec3 color = _SecondaryDirectionalColorLayers.rgb * _SecondaryDirectionalDirectionIntensity.w;
+				vec3 result = saturate(color * band) * albedo;
+				if (_AdditionalLightsSpecular > 0.5) {
+					float spec = smoothstep(_SpecularMidPoint, _SpecularMidPoint + _SpecularSmoothness,
+						dot(n, normalize(viewDir + lightDir)));
+					result += saturate(spec) * _SpecularTint.rgb * _SpecularTint.a * color;
+				}
+				return result;
+			}
+
 			vec3 ToonAdditionalLights(vec3 n, vec3 viewDir, vec3 albedo)
 			{
-				vec3 total = vec3(0.0);
+				vec3 total = ToonSecondaryDirectional(n, viewDir, albedo);
 			#ifdef XENGINE_CLUSTERED_LIGHTS
 				if (_ClusterGridParams.w > 0.5) {
 					ivec2 header = Cluster_Header(worldPos);
@@ -704,9 +721,26 @@ Pass "Toon"
 				return lightTerm;
 			}
 
+			float3 ToonSecondaryDirectional(float3 n, float3 viewDir, float3 albedo)
+			{
+				if (!SecondaryDirectionalAffectsObject()) return 0.0.xxx;
+				float3 lightDir = normalize(_SecondaryDirectionalDirectionIntensity.xyz);
+				float band = smoothstep(_AdditionalLightsMidPoint,
+					_AdditionalLightsMidPoint + _AdditionalLightsSmoothness, dot(n, lightDir));
+				float3 color = _SecondaryDirectionalColorLayers.rgb * _SecondaryDirectionalDirectionIntensity.w;
+				float3 result = saturate(color * band) * albedo;
+				if (_AdditionalLightsSpecular > 0.5)
+				{
+					float spec = smoothstep(_SpecularMidPoint, _SpecularMidPoint + _SpecularSmoothness,
+						dot(n, normalize(viewDir + lightDir)));
+					result += saturate(spec) * _SpecularTint.rgb * _SpecularTint.a * color;
+				}
+				return result;
+			}
+
 			float3 ToonAdditionalLights(PSInput input, float3 n, float3 viewDir, float3 albedo)
 			{
-				float3 total = 0.0.xxx;
+				float3 total = ToonSecondaryDirectional(n, viewDir, albedo);
 			#ifdef XENGINE_CLUSTERED_LIGHTS
 				if (_ClusterGridParams.w > 0.5)
 				{
