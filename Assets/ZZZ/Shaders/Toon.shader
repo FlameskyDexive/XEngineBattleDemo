@@ -49,12 +49,12 @@ Variants
 Properties
 {
     _MainTex ("Albedo", Texture2D) = "white"
-    _MainColor ("Tint", Color) = (1.0, 1.0, 1.0, 1.0)
+    [SRGB] _MainColor ("Tint", Color) = (1.0, 1.0, 1.0, 1.0)
     _Tiling ("Tiling", Vector2) = (1.0, 1.0)
     _Offset ("Offset", Vector2) = (0.0, 0.0)
     _AlphaCutoff ("Alpha Cutoff", Float) = 0.5
 
-    _Ambient ("Shadow Ambient Color", Color) = (0.2547, 0.2547, 0.2547, 1.0)
+    [SRGB] _Ambient ("Shadow Ambient Color", Color) = (0.2547, 0.2547, 0.2547, 1.0)
     _MainLightMidPoint ("Main Light Mid Point", Float) = 0.0
     _MainLightSmoothness ("Main Light Smoothness", Float) = 0.1
     _ReceiveShadowsEnabled ("Receive Main Light Shadows", Float) = 1.0
@@ -71,8 +71,8 @@ Properties
     _AdditionalShadowsPower ("Additional Shadows Power", Float) = 1.0
 
     _GradientEnabled ("Gradient Enabled", Float) = 0.0
-    _GColor1 ("Gradient Color 1", Color) = (0.0, 0.0, 0.0, 1.0)
-    _GColor2 ("Gradient Color 2", Color) = (1.0, 1.0, 1.0, 1.0)
+    [SRGB] _GColor1 ("Gradient Color 1", Color) = (0.0, 0.0, 0.0, 1.0)
+    [SRGB] _GColor2 ("Gradient Color 2", Color) = (1.0, 1.0, 1.0, 1.0)
     _GradientMultiplier ("Gradient Multiplier", Float) = 1.0
     _GradientOffset ("Gradient Offset", Float) = 0.0
     _InverseColors ("Inverse Gradient Colors", Float) = 0.0
