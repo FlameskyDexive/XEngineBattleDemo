@@ -363,7 +363,8 @@ Pass "Toon"
 				// hardware sRGB views, shaders decode manually. Skipping the decode lifted
 				// dark texels ~3x (measured 35/255 -> ~92 on screen) — the milky "white veil".
 				vec4 mainSample = texture(_MainTex, texCoord0);
-				vec4 base = vec4(gammaToLinearSpace(mainSample.rgb * _MainColor.rgb),
+				// Tint already enters as linear RGB; decode only the legacy UNORM texture.
+				vec4 base = vec4(gammaToLinearSpace(mainSample.rgb) * _MainColor.rgb,
 				                 mainSample.a * _MainColor.a);
 				if (base.a < _AlphaCutoff)
 					discard;
@@ -794,7 +795,8 @@ Pass "Toon"
 			{
 				// Engine convention (mirrors Default/Standard): manual sRGB decode — see GLSL twin.
 				float4 mainSample = _MainTex.Sample(_MainTexSampler, input.texCoord0);
-				float4 base = float4(gammaToLinearSpace(mainSample.rgb * _MainColor.rgb),
+				// Tint already enters as linear RGB; decode only the legacy UNORM texture.
+				float4 base = float4(gammaToLinearSpace(mainSample.rgb) * _MainColor.rgb,
 				                     mainSample.a * _MainColor.a);
 				if (base.a < _AlphaCutoff)
 					discard;
