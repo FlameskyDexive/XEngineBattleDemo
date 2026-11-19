@@ -16,6 +16,8 @@
     "calculateTangents": true,
     "flipUVs": true,
     "unitScale": 100F,
+    "convertFileUnits": true,
+    "bakeAxisConversion": false,
     "generateLightmapUVs": false,
     "importAnimation": true,
     "resampleCurves": true,
