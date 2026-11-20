@@ -132,7 +132,13 @@ Pass "Toon"
 
 			void main()
 			{
-				vec3 worldPosition = TransformPosition(vertexPosition);
+				// TransformPosition already applies the active skin palette and model matrix.
+				// Keep the source vertex in object space so the no-shrink path does not feed
+				// an already-skinned world position back through TransformClip (which would
+				// skin it a second time on GLSL; the Slang path uses TransformClipSkinned
+				// explicitly and therefore does not have this ambiguity).
+				vec3 objectPosition = vertexPosition;
+				vec3 worldPosition = TransformPosition(objectPosition);
 				vec3 worldNormal = TransformDirection(GetMorphedNormal(vertexNormal));
 				if (_ShrinkSize != 0.0) {
 					// YSA CameraFixMultiplier: screen-depth-independent width factor. Perspective
@@ -147,14 +153,15 @@ Pass "Toon"
 						cameraFix = orthoHeight * 125.0 * 0.0001;
 					}
 					vec3 shrunk = worldPosition + normalize(worldNormal) * (_ShrinkSize * cameraFix);
-					worldPosition = (xengine_WorldToObject * vec4(shrunk, 1.0)).xyz;
-					objectPos = worldPosition;
+					objectPos = (xengine_WorldToObject * vec4(shrunk, 1.0)).xyz;
 					worldPos = shrunk;
-					gl_Position = TransformClip(worldPosition);
+					// The shrunk position is already in world space; applying the view-projection
+					// directly avoids a second skin/model transform.
+					gl_Position = xengine_MatVP * vec4(shrunk, 1.0);
 				} else {
-					objectPos = vertexPosition;
+					objectPos = objectPosition;
 					worldPos = worldPosition;
-					gl_Position = TransformClip(worldPosition);
+					gl_Position = TransformClip(objectPosition);
 				}
 				texCoord0 = vertexTexCoord0 * _Tiling + _Offset;
 				vNormal = worldNormal;

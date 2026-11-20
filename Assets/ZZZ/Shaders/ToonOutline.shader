@@ -61,8 +61,10 @@ Pass "Outline"
 				}
 
 				vec3 expanded = worldPos + normalize(worldNormal) * (_OutlineWidth * cameraFix);
-				vec3 objectPos = (xengine_WorldToObject * vec4(expanded, 1.0)).xyz;
-				gl_Position = TransformClip(objectPos);
+				// expanded is already in world space after skinning. TransformClip would
+				// apply the skin palette again on GLSL, producing the stretched hull seen
+				// in the OpenGL SceneView. Project the world-space hull directly.
+				gl_Position = xengine_MatVP * vec4(expanded, 1.0);
 			}
 		}
 
