@@ -9,6 +9,7 @@
       "310c5c86-b41b-1fb4-61e7-34815398add1": "f8cc49f2-7c21-4153-b4fa-9baf4af4a74b",
       "b52a5b0d-156e-7e7c-0d1a-ed2dd7b8f5b4": "bb8a3316-3889-40a7-b602-9e8aac54bc22"
     },
+    "importBlendShapeDeformPercent": false,
     "generateNormals": true,
     "generateSmoothNormals": true,
     "recalculateNormals": false,
