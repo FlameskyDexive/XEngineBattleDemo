@@ -2,6 +2,11 @@ Shader "Zonezero/Toon"
 
 Variants
 {
+    // VertexAttributes.glsl substitutes a constant UV and normal unless the
+    // manifest admits both streams for static previews and skinned characters.
+    Variant("HAS_NORMALS")
+    Variant("HAS_UV")
+    Variant("HAS_NORMALS", "HAS_UV")
     Variant("HAS_TANGENTS")
     Variant("SKINNED")
     Variant("HAS_BONEINDICES")
