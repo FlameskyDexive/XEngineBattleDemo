@@ -336,5 +336,30 @@ public sealed class PlayerController : MonoBehaviour
         GameObject go = _team[index];
         go.Enabled = true;
         Model = go.GetComponent<PlayerModel>() ?? go.AddComponent<PlayerModel>();
+
+        // Keep FreeLook and BigSkill shot cameras following the newly active character (via ZZZ TargetPoint at Y=1.112m).
+        GameObject cameraTarget = go.Transform.Find("TargetPoint")?.GameObject ?? go;
+        Scene? scene = Scene.Current;
+        if (scene != null)
+        {
+            foreach (GameObject root in scene.RootObjects)
+            {
+                if (root.Name == "FreeLook Camera" && root.GetComponent<CinemachineFreeLook>() is { } fl)
+                {
+                    fl.Follow = cameraTarget;
+                    fl.LookAt = cameraTarget;
+                }
+            }
+        }
+        if (BigSkillStartShot?.GetComponent<CinemachineVirtualCamera>() is { } startCam)
+        {
+            startCam.Follow = go;
+            startCam.LookAt = go;
+        }
+        if (BigSkillShot?.GetComponent<CinemachineVirtualCamera>() is { } endCam)
+        {
+            endCam.Follow = go;
+            endCam.LookAt = go;
+        }
     }
 }

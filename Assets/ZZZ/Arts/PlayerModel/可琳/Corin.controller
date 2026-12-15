@@ -1,7 +1,7 @@
 {
   "$id": 1,
   "$type": "XEngine.Animation.AnimatorController, XEngine.Runtime",
-  "DefaultStateName": "",
+  "DefaultStateName": "Idle",
   "Parameters": {
     "$id": 2,
     "$values": [
@@ -25,8 +25,12 @@
         "MirrorParameter": "",
         "CycleOffsetParameter": "",
         "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
         "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
+          "AssetID": "9278ffea-334b-e5bf-71f4-617def32bfd9"
         },
         "Motions": {
           "$id": 5,
@@ -48,14 +52,20 @@
           "$values": [
 
           ]
+        },
+        "Curves": {
+          "$id": 8,
+          "$values": [
+
+          ]
         }
       },
       {
-        "$id": 8,
+        "$id": 9,
         "Name": "Run_End",
         "Tag": "",
         "Speed": 1F,
-        "IsLooping": false,
+        "IsLooping": true,
         "WriteDefaults": true,
         "Mirror": false,
         "CycleOffset": 0F,
@@ -64,18 +74,22 @@
         "MirrorParameter": "",
         "CycleOffsetParameter": "",
         "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
         "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
+          "AssetID": "f815a575-0525-b44f-860d-f01fb7fc93f1"
         },
         "Motions": {
-          "$id": 9,
+          "$id": 10,
           "$values": [
 
           ]
         },
         "BlendTree": NULL,
         "TransitionNames": {
-          "$id": 10,
+          "$id": 11,
           "$values": [
 
           ]
@@ -83,14 +97,20 @@
         "PosX": 50F,
         "PosY": 50F,
         "Behaviours": {
-          "$id": 11,
+          "$id": 12,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 13,
           "$values": [
 
           ]
         }
       },
       {
-        "$id": 12,
+        "$id": 14,
         "Name": "BigSkill_Start",
         "Tag": "",
         "Speed": 1F,
@@ -103,18 +123,22 @@
         "MirrorParameter": "",
         "CycleOffsetParameter": "",
         "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
         "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
+          "AssetID": "e5ea565d-df41-4469-a6bf-9a2b2f8eb582"
         },
         "Motions": {
-          "$id": 13,
+          "$id": 15,
           "$values": [
 
           ]
         },
         "BlendTree": NULL,
         "TransitionNames": {
-          "$id": 14,
+          "$id": 16,
           "$values": [
 
           ]
@@ -122,14 +146,20 @@
         "PosX": 50F,
         "PosY": 50F,
         "Behaviours": {
-          "$id": 15,
+          "$id": 17,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 18,
           "$values": [
 
           ]
         }
       },
       {
-        "$id": 16,
+        "$id": 19,
         "Name": "Evade_Front_End",
         "Tag": "",
         "Speed": 1F,
@@ -142,18 +172,22 @@
         "MirrorParameter": "",
         "CycleOffsetParameter": "",
         "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
         "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
+          "AssetID": "9d839a1e-3b31-802e-58af-bae1e8d4e494"
         },
         "Motions": {
-          "$id": 17,
+          "$id": 20,
           "$values": [
 
           ]
         },
         "BlendTree": NULL,
         "TransitionNames": {
-          "$id": 18,
+          "$id": 21,
           "$values": [
 
           ]
@@ -161,14 +195,20 @@
         "PosX": 50F,
         "PosY": 50F,
         "Behaviours": {
-          "$id": 19,
+          "$id": 22,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 23,
           "$values": [
 
           ]
         }
       },
       {
-        "$id": 20,
+        "$id": 24,
         "Name": "Attack_Normal_3",
         "Tag": "",
         "Speed": 1F,
@@ -181,47 +221,12 @@
         "MirrorParameter": "",
         "CycleOffsetParameter": "",
         "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
         "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
-        },
-        "Motions": {
-          "$id": 21,
-          "$values": [
-
-          ]
-        },
-        "BlendTree": NULL,
-        "TransitionNames": {
-          "$id": 22,
-          "$values": [
-
-          ]
-        },
-        "PosX": 50F,
-        "PosY": 50F,
-        "Behaviours": {
-          "$id": 23,
-          "$values": [
-
-          ]
-        }
-      },
-      {
-        "$id": 24,
-        "Name": "BigSkill_End",
-        "Tag": "",
-        "Speed": 1F,
-        "IsLooping": false,
-        "WriteDefaults": true,
-        "Mirror": false,
-        "CycleOffset": 0F,
-        "IKOnFeet": false,
-        "SpeedMultiplierParameter": "",
-        "MirrorParameter": "",
-        "CycleOffsetParameter": "",
-        "TimeParameter": "",
-        "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
+          "AssetID": "8f22f719-723f-1220-f14d-b4041c833aaa"
         },
         "Motions": {
           "$id": 25,
@@ -243,10 +248,65 @@
           "$values": [
 
           ]
+        },
+        "Curves": {
+          "$id": 28,
+          "$values": [
+
+          ]
         }
       },
       {
-        "$id": 28,
+        "$id": 29,
+        "Name": "BigSkill_End",
+        "Tag": "",
+        "Speed": 1F,
+        "IsLooping": false,
+        "WriteDefaults": true,
+        "Mirror": false,
+        "CycleOffset": 0F,
+        "IKOnFeet": false,
+        "SpeedMultiplierParameter": "",
+        "MirrorParameter": "",
+        "CycleOffsetParameter": "",
+        "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
+        "Motion": {
+          "AssetID": "b269b5ee-3b80-2420-52dd-e9dc345dbeb3"
+        },
+        "Motions": {
+          "$id": 30,
+          "$values": [
+
+          ]
+        },
+        "BlendTree": NULL,
+        "TransitionNames": {
+          "$id": 31,
+          "$values": [
+
+          ]
+        },
+        "PosX": 50F,
+        "PosY": 50F,
+        "Behaviours": {
+          "$id": 32,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 33,
+          "$values": [
+
+          ]
+        }
+      },
+      {
+        "$id": 34,
         "Name": "Attack_Normal_1_End",
         "Tag": "",
         "Speed": 1F,
@@ -259,18 +319,22 @@
         "MirrorParameter": "",
         "CycleOffsetParameter": "",
         "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
         "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
+          "AssetID": "f15a101e-ff17-199c-feaa-f5468572c1b7"
         },
         "Motions": {
-          "$id": 29,
+          "$id": 35,
           "$values": [
 
           ]
         },
         "BlendTree": NULL,
         "TransitionNames": {
-          "$id": 30,
+          "$id": 36,
           "$values": [
 
           ]
@@ -278,14 +342,20 @@
         "PosX": 50F,
         "PosY": 50F,
         "Behaviours": {
-          "$id": 31,
+          "$id": 37,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 38,
           "$values": [
 
           ]
         }
       },
       {
-        "$id": 32,
+        "$id": 39,
         "Name": "Evade_Back_End",
         "Tag": "",
         "Speed": 1F,
@@ -298,18 +368,22 @@
         "MirrorParameter": "",
         "CycleOffsetParameter": "",
         "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
         "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
+          "AssetID": "cf738e8b-c75a-2b34-e802-1e6bf17f8f3a"
         },
         "Motions": {
-          "$id": 33,
+          "$id": 40,
           "$values": [
 
           ]
         },
         "BlendTree": NULL,
         "TransitionNames": {
-          "$id": 34,
+          "$id": 41,
           "$values": [
 
           ]
@@ -317,14 +391,20 @@
         "PosX": 50F,
         "PosY": 50F,
         "Behaviours": {
-          "$id": 35,
+          "$id": 42,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 43,
           "$values": [
 
           ]
         }
       },
       {
-        "$id": 36,
+        "$id": 44,
         "Name": "Evade_Front",
         "Tag": "",
         "Speed": 1F,
@@ -337,86 +417,12 @@
         "MirrorParameter": "",
         "CycleOffsetParameter": "",
         "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
         "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
-        },
-        "Motions": {
-          "$id": 37,
-          "$values": [
-
-          ]
-        },
-        "BlendTree": NULL,
-        "TransitionNames": {
-          "$id": 38,
-          "$values": [
-
-          ]
-        },
-        "PosX": 50F,
-        "PosY": 50F,
-        "Behaviours": {
-          "$id": 39,
-          "$values": [
-
-          ]
-        }
-      },
-      {
-        "$id": 40,
-        "Name": "Attack_Normal_3_End",
-        "Tag": "",
-        "Speed": 1F,
-        "IsLooping": false,
-        "WriteDefaults": true,
-        "Mirror": false,
-        "CycleOffset": 0F,
-        "IKOnFeet": false,
-        "SpeedMultiplierParameter": "",
-        "MirrorParameter": "",
-        "CycleOffsetParameter": "",
-        "TimeParameter": "",
-        "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
-        },
-        "Motions": {
-          "$id": 41,
-          "$values": [
-
-          ]
-        },
-        "BlendTree": NULL,
-        "TransitionNames": {
-          "$id": 42,
-          "$values": [
-
-          ]
-        },
-        "PosX": 50F,
-        "PosY": 50F,
-        "Behaviours": {
-          "$id": 43,
-          "$values": [
-
-          ]
-        }
-      },
-      {
-        "$id": 44,
-        "Name": "Run_End_L",
-        "Tag": "",
-        "Speed": 1F,
-        "IsLooping": false,
-        "WriteDefaults": true,
-        "Mirror": false,
-        "CycleOffset": 0F,
-        "IKOnFeet": false,
-        "SpeedMultiplierParameter": "",
-        "MirrorParameter": "",
-        "CycleOffsetParameter": "",
-        "TimeParameter": "",
-        "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
+          "AssetID": "9d839a1e-3b31-802e-58af-bae1e8d4e494"
         },
         "Motions": {
           "$id": 45,
@@ -438,11 +444,17 @@
           "$values": [
 
           ]
+        },
+        "Curves": {
+          "$id": 48,
+          "$values": [
+
+          ]
         }
       },
       {
-        "$id": 48,
-        "Name": "Run_End_R",
+        "$id": 49,
+        "Name": "Attack_Normal_3_End",
         "Tag": "",
         "Speed": 1F,
         "IsLooping": false,
@@ -454,18 +466,22 @@
         "MirrorParameter": "",
         "CycleOffsetParameter": "",
         "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
         "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
+          "AssetID": "3d808db7-358a-1269-1c2f-5e998763e403"
         },
         "Motions": {
-          "$id": 49,
+          "$id": 50,
           "$values": [
 
           ]
         },
         "BlendTree": NULL,
         "TransitionNames": {
-          "$id": 50,
+          "$id": 51,
           "$values": [
 
           ]
@@ -473,14 +489,118 @@
         "PosX": 50F,
         "PosY": 50F,
         "Behaviours": {
-          "$id": 51,
+          "$id": 52,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 53,
           "$values": [
 
           ]
         }
       },
       {
-        "$id": 52,
+        "$id": 54,
+        "Name": "Run_End_L",
+        "Tag": "",
+        "Speed": 1F,
+        "IsLooping": true,
+        "WriteDefaults": true,
+        "Mirror": false,
+        "CycleOffset": 0F,
+        "IKOnFeet": false,
+        "SpeedMultiplierParameter": "",
+        "MirrorParameter": "",
+        "CycleOffsetParameter": "",
+        "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
+        "Motion": {
+          "AssetID": "f815a575-0525-b44f-860d-f01fb7fc93f1"
+        },
+        "Motions": {
+          "$id": 55,
+          "$values": [
+
+          ]
+        },
+        "BlendTree": NULL,
+        "TransitionNames": {
+          "$id": 56,
+          "$values": [
+
+          ]
+        },
+        "PosX": 50F,
+        "PosY": 50F,
+        "Behaviours": {
+          "$id": 57,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 58,
+          "$values": [
+
+          ]
+        }
+      },
+      {
+        "$id": 59,
+        "Name": "Run_End_R",
+        "Tag": "",
+        "Speed": 1F,
+        "IsLooping": true,
+        "WriteDefaults": true,
+        "Mirror": false,
+        "CycleOffset": 0F,
+        "IKOnFeet": false,
+        "SpeedMultiplierParameter": "",
+        "MirrorParameter": "",
+        "CycleOffsetParameter": "",
+        "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
+        "Motion": {
+          "AssetID": "f815a575-0525-b44f-860d-f01fb7fc93f1"
+        },
+        "Motions": {
+          "$id": 60,
+          "$values": [
+
+          ]
+        },
+        "BlendTree": NULL,
+        "TransitionNames": {
+          "$id": 61,
+          "$values": [
+
+          ]
+        },
+        "PosX": 50F,
+        "PosY": 50F,
+        "Behaviours": {
+          "$id": 62,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 63,
+          "$values": [
+
+          ]
+        }
+      },
+      {
+        "$id": 64,
         "Name": "SwitchOut_Normal",
         "Tag": "",
         "Speed": 1F,
@@ -493,125 +613,12 @@
         "MirrorParameter": "",
         "CycleOffsetParameter": "",
         "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
         "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
-        },
-        "Motions": {
-          "$id": 53,
-          "$values": [
-
-          ]
-        },
-        "BlendTree": NULL,
-        "TransitionNames": {
-          "$id": 54,
-          "$values": [
-
-          ]
-        },
-        "PosX": 50F,
-        "PosY": 50F,
-        "Behaviours": {
-          "$id": 55,
-          "$values": [
-
-          ]
-        }
-      },
-      {
-        "$id": 56,
-        "Name": "SwitchIn_Normal",
-        "Tag": "",
-        "Speed": 1F,
-        "IsLooping": false,
-        "WriteDefaults": true,
-        "Mirror": false,
-        "CycleOffset": 0F,
-        "IKOnFeet": false,
-        "SpeedMultiplierParameter": "",
-        "MirrorParameter": "",
-        "CycleOffsetParameter": "",
-        "TimeParameter": "",
-        "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
-        },
-        "Motions": {
-          "$id": 57,
-          "$values": [
-
-          ]
-        },
-        "BlendTree": NULL,
-        "TransitionNames": {
-          "$id": 58,
-          "$values": [
-
-          ]
-        },
-        "PosX": 50F,
-        "PosY": 50F,
-        "Behaviours": {
-          "$id": 59,
-          "$values": [
-
-          ]
-        }
-      },
-      {
-        "$id": 60,
-        "Name": "Attack_Normal_1",
-        "Tag": "",
-        "Speed": 1F,
-        "IsLooping": false,
-        "WriteDefaults": true,
-        "Mirror": false,
-        "CycleOffset": 0F,
-        "IKOnFeet": false,
-        "SpeedMultiplierParameter": "",
-        "MirrorParameter": "",
-        "CycleOffsetParameter": "",
-        "TimeParameter": "",
-        "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
-        },
-        "Motions": {
-          "$id": 61,
-          "$values": [
-
-          ]
-        },
-        "BlendTree": NULL,
-        "TransitionNames": {
-          "$id": 62,
-          "$values": [
-
-          ]
-        },
-        "PosX": 50F,
-        "PosY": 50F,
-        "Behaviours": {
-          "$id": 63,
-          "$values": [
-
-          ]
-        }
-      },
-      {
-        "$id": 64,
-        "Name": "Attack_Normal_2_End",
-        "Tag": "",
-        "Speed": 1F,
-        "IsLooping": false,
-        "WriteDefaults": true,
-        "Mirror": false,
-        "CycleOffset": 0F,
-        "IKOnFeet": false,
-        "SpeedMultiplierParameter": "",
-        "MirrorParameter": "",
-        "CycleOffsetParameter": "",
-        "TimeParameter": "",
-        "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
+          "AssetID": "08b653eb-02e8-da1e-6212-d99aec934620"
         },
         "Motions": {
           "$id": 65,
@@ -633,10 +640,163 @@
           "$values": [
 
           ]
+        },
+        "Curves": {
+          "$id": 68,
+          "$values": [
+
+          ]
         }
       },
       {
-        "$id": 68,
+        "$id": 69,
+        "Name": "SwitchIn_Normal",
+        "Tag": "",
+        "Speed": 1F,
+        "IsLooping": false,
+        "WriteDefaults": true,
+        "Mirror": false,
+        "CycleOffset": 0F,
+        "IKOnFeet": false,
+        "SpeedMultiplierParameter": "",
+        "MirrorParameter": "",
+        "CycleOffsetParameter": "",
+        "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
+        "Motion": {
+          "AssetID": "deab35eb-d2cf-e2da-a3ea-9ed47327189a"
+        },
+        "Motions": {
+          "$id": 70,
+          "$values": [
+
+          ]
+        },
+        "BlendTree": NULL,
+        "TransitionNames": {
+          "$id": 71,
+          "$values": [
+
+          ]
+        },
+        "PosX": 50F,
+        "PosY": 50F,
+        "Behaviours": {
+          "$id": 72,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 73,
+          "$values": [
+
+          ]
+        }
+      },
+      {
+        "$id": 74,
+        "Name": "Attack_Normal_1",
+        "Tag": "",
+        "Speed": 1F,
+        "IsLooping": false,
+        "WriteDefaults": true,
+        "Mirror": false,
+        "CycleOffset": 0F,
+        "IKOnFeet": false,
+        "SpeedMultiplierParameter": "",
+        "MirrorParameter": "",
+        "CycleOffsetParameter": "",
+        "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
+        "Motion": {
+          "AssetID": "abb80127-a328-2674-61bd-b3ace487588a"
+        },
+        "Motions": {
+          "$id": 75,
+          "$values": [
+
+          ]
+        },
+        "BlendTree": NULL,
+        "TransitionNames": {
+          "$id": 76,
+          "$values": [
+
+          ]
+        },
+        "PosX": 50F,
+        "PosY": 50F,
+        "Behaviours": {
+          "$id": 77,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 78,
+          "$values": [
+
+          ]
+        }
+      },
+      {
+        "$id": 79,
+        "Name": "Attack_Normal_2_End",
+        "Tag": "",
+        "Speed": 1F,
+        "IsLooping": false,
+        "WriteDefaults": true,
+        "Mirror": false,
+        "CycleOffset": 0F,
+        "IKOnFeet": false,
+        "SpeedMultiplierParameter": "",
+        "MirrorParameter": "",
+        "CycleOffsetParameter": "",
+        "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
+        "Motion": {
+          "AssetID": "17daa7fa-1fa5-7c8f-29fd-42d0d48edb19"
+        },
+        "Motions": {
+          "$id": 80,
+          "$values": [
+
+          ]
+        },
+        "BlendTree": NULL,
+        "TransitionNames": {
+          "$id": 81,
+          "$values": [
+
+          ]
+        },
+        "PosX": 50F,
+        "PosY": 50F,
+        "Behaviours": {
+          "$id": 82,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 83,
+          "$values": [
+
+          ]
+        }
+      },
+      {
+        "$id": 84,
         "Name": "Attack_Normal_5_End",
         "Tag": "",
         "Speed": 1F,
@@ -649,164 +809,12 @@
         "MirrorParameter": "",
         "CycleOffsetParameter": "",
         "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
         "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
-        },
-        "Motions": {
-          "$id": 69,
-          "$values": [
-
-          ]
-        },
-        "BlendTree": NULL,
-        "TransitionNames": {
-          "$id": 70,
-          "$values": [
-
-          ]
-        },
-        "PosX": 50F,
-        "PosY": 50F,
-        "Behaviours": {
-          "$id": 71,
-          "$values": [
-
-          ]
-        }
-      },
-      {
-        "$id": 72,
-        "Name": "Idle",
-        "Tag": "",
-        "Speed": 1F,
-        "IsLooping": true,
-        "WriteDefaults": true,
-        "Mirror": false,
-        "CycleOffset": 0F,
-        "IKOnFeet": false,
-        "SpeedMultiplierParameter": "",
-        "MirrorParameter": "",
-        "CycleOffsetParameter": "",
-        "TimeParameter": "",
-        "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
-        },
-        "Motions": {
-          "$id": 73,
-          "$values": [
-
-          ]
-        },
-        "BlendTree": NULL,
-        "TransitionNames": {
-          "$id": 74,
-          "$values": [
-
-          ]
-        },
-        "PosX": 50F,
-        "PosY": 50F,
-        "Behaviours": {
-          "$id": 75,
-          "$values": [
-
-          ]
-        }
-      },
-      {
-        "$id": 76,
-        "Name": "BigSkill",
-        "Tag": "",
-        "Speed": 1F,
-        "IsLooping": false,
-        "WriteDefaults": true,
-        "Mirror": false,
-        "CycleOffset": 0F,
-        "IKOnFeet": false,
-        "SpeedMultiplierParameter": "",
-        "MirrorParameter": "",
-        "CycleOffsetParameter": "",
-        "TimeParameter": "",
-        "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
-        },
-        "Motions": {
-          "$id": 77,
-          "$values": [
-
-          ]
-        },
-        "BlendTree": NULL,
-        "TransitionNames": {
-          "$id": 78,
-          "$values": [
-
-          ]
-        },
-        "PosX": 50F,
-        "PosY": 50F,
-        "Behaviours": {
-          "$id": 79,
-          "$values": [
-
-          ]
-        }
-      },
-      {
-        "$id": 80,
-        "Name": "Attack_Normal_4_End",
-        "Tag": "",
-        "Speed": 1F,
-        "IsLooping": false,
-        "WriteDefaults": true,
-        "Mirror": false,
-        "CycleOffset": 0F,
-        "IKOnFeet": false,
-        "SpeedMultiplierParameter": "",
-        "MirrorParameter": "",
-        "CycleOffsetParameter": "",
-        "TimeParameter": "",
-        "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
-        },
-        "Motions": {
-          "$id": 81,
-          "$values": [
-
-          ]
-        },
-        "BlendTree": NULL,
-        "TransitionNames": {
-          "$id": 82,
-          "$values": [
-
-          ]
-        },
-        "PosX": 50F,
-        "PosY": 50F,
-        "Behaviours": {
-          "$id": 83,
-          "$values": [
-
-          ]
-        }
-      },
-      {
-        "$id": 84,
-        "Name": "Attack_Normal_5",
-        "Tag": "",
-        "Speed": 1F,
-        "IsLooping": false,
-        "WriteDefaults": true,
-        "Mirror": false,
-        "CycleOffset": 0F,
-        "IKOnFeet": false,
-        "SpeedMultiplierParameter": "",
-        "MirrorParameter": "",
-        "CycleOffsetParameter": "",
-        "TimeParameter": "",
-        "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
+          "AssetID": "03b2dedc-1cd2-bed9-a2b7-c330a0bd6f18"
         },
         "Motions": {
           "$id": 85,
@@ -828,10 +836,212 @@
           "$values": [
 
           ]
+        },
+        "Curves": {
+          "$id": 88,
+          "$values": [
+
+          ]
         }
       },
       {
-        "$id": 88,
+        "$id": 89,
+        "Name": "Idle",
+        "Tag": "",
+        "Speed": 1F,
+        "IsLooping": true,
+        "WriteDefaults": true,
+        "Mirror": false,
+        "CycleOffset": 0F,
+        "IKOnFeet": false,
+        "SpeedMultiplierParameter": "",
+        "MirrorParameter": "",
+        "CycleOffsetParameter": "",
+        "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
+        "Motion": {
+          "AssetID": "53c3c686-7b57-dae5-1897-d9f174843c0b"
+        },
+        "Motions": {
+          "$id": 90,
+          "$values": [
+
+          ]
+        },
+        "BlendTree": NULL,
+        "TransitionNames": {
+          "$id": 91,
+          "$values": [
+
+          ]
+        },
+        "PosX": 50F,
+        "PosY": 50F,
+        "Behaviours": {
+          "$id": 92,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 93,
+          "$values": [
+
+          ]
+        }
+      },
+      {
+        "$id": 94,
+        "Name": "BigSkill",
+        "Tag": "",
+        "Speed": 1F,
+        "IsLooping": false,
+        "WriteDefaults": true,
+        "Mirror": false,
+        "CycleOffset": 0F,
+        "IKOnFeet": false,
+        "SpeedMultiplierParameter": "",
+        "MirrorParameter": "",
+        "CycleOffsetParameter": "",
+        "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
+        "Motion": {
+          "AssetID": "301a37d3-be16-e4c9-0a0c-d21ac5f5d2f7"
+        },
+        "Motions": {
+          "$id": 95,
+          "$values": [
+
+          ]
+        },
+        "BlendTree": NULL,
+        "TransitionNames": {
+          "$id": 96,
+          "$values": [
+
+          ]
+        },
+        "PosX": 50F,
+        "PosY": 50F,
+        "Behaviours": {
+          "$id": 97,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 98,
+          "$values": [
+
+          ]
+        }
+      },
+      {
+        "$id": 99,
+        "Name": "Attack_Normal_4_End",
+        "Tag": "",
+        "Speed": 1F,
+        "IsLooping": false,
+        "WriteDefaults": true,
+        "Mirror": false,
+        "CycleOffset": 0F,
+        "IKOnFeet": false,
+        "SpeedMultiplierParameter": "",
+        "MirrorParameter": "",
+        "CycleOffsetParameter": "",
+        "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
+        "Motion": {
+          "AssetID": "1d743a4c-935d-7958-1385-94fac3304b80"
+        },
+        "Motions": {
+          "$id": 100,
+          "$values": [
+
+          ]
+        },
+        "BlendTree": NULL,
+        "TransitionNames": {
+          "$id": 101,
+          "$values": [
+
+          ]
+        },
+        "PosX": 50F,
+        "PosY": 50F,
+        "Behaviours": {
+          "$id": 102,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 103,
+          "$values": [
+
+          ]
+        }
+      },
+      {
+        "$id": 104,
+        "Name": "Attack_Normal_5",
+        "Tag": "",
+        "Speed": 1F,
+        "IsLooping": false,
+        "WriteDefaults": true,
+        "Mirror": false,
+        "CycleOffset": 0F,
+        "IKOnFeet": false,
+        "SpeedMultiplierParameter": "",
+        "MirrorParameter": "",
+        "CycleOffsetParameter": "",
+        "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
+        "Motion": {
+          "AssetID": "2b645f77-1804-4912-1db0-ec671ffafbea"
+        },
+        "Motions": {
+          "$id": 105,
+          "$values": [
+
+          ]
+        },
+        "BlendTree": NULL,
+        "TransitionNames": {
+          "$id": 106,
+          "$values": [
+
+          ]
+        },
+        "PosX": 50F,
+        "PosY": 50F,
+        "Behaviours": {
+          "$id": 107,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 108,
+          "$values": [
+
+          ]
+        }
+      },
+      {
+        "$id": 109,
         "Name": "Run",
         "Tag": "",
         "Speed": 1F,
@@ -844,18 +1054,22 @@
         "MirrorParameter": "",
         "CycleOffsetParameter": "",
         "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
         "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
+          "AssetID": "0fdde8d6-ca4e-0536-67ea-f502662316f2"
         },
         "Motions": {
-          "$id": 89,
+          "$id": 110,
           "$values": [
 
           ]
         },
         "BlendTree": NULL,
         "TransitionNames": {
-          "$id": 90,
+          "$id": 111,
           "$values": [
 
           ]
@@ -863,14 +1077,20 @@
         "PosX": 50F,
         "PosY": 50F,
         "Behaviours": {
-          "$id": 91,
+          "$id": 112,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 113,
           "$values": [
 
           ]
         }
       },
       {
-        "$id": 92,
+        "$id": 114,
         "Name": "TurnBack",
         "Tag": "",
         "Speed": 1F,
@@ -883,18 +1103,22 @@
         "MirrorParameter": "",
         "CycleOffsetParameter": "",
         "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
         "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
+          "AssetID": "498d6d97-a40e-050d-336c-8584825cbfa1"
         },
         "Motions": {
-          "$id": 93,
+          "$id": 115,
           "$values": [
 
           ]
         },
         "BlendTree": NULL,
         "TransitionNames": {
-          "$id": 94,
+          "$id": 116,
           "$values": [
 
           ]
@@ -902,14 +1126,20 @@
         "PosX": 50F,
         "PosY": 50F,
         "Behaviours": {
-          "$id": 95,
+          "$id": 117,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 118,
           "$values": [
 
           ]
         }
       },
       {
-        "$id": 96,
+        "$id": 119,
         "Name": "Evade_Back",
         "Tag": "",
         "Speed": 1F,
@@ -922,18 +1152,22 @@
         "MirrorParameter": "",
         "CycleOffsetParameter": "",
         "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
         "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
+          "AssetID": "cf738e8b-c75a-2b34-e802-1e6bf17f8f3a"
         },
         "Motions": {
-          "$id": 97,
+          "$id": 120,
           "$values": [
 
           ]
         },
         "BlendTree": NULL,
         "TransitionNames": {
-          "$id": 98,
+          "$id": 121,
           "$values": [
 
           ]
@@ -941,14 +1175,20 @@
         "PosX": 50F,
         "PosY": 50F,
         "Behaviours": {
-          "$id": 99,
+          "$id": 122,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 123,
           "$values": [
 
           ]
         }
       },
       {
-        "$id": 100,
+        "$id": 124,
         "Name": "Attack_Normal_2",
         "Tag": "",
         "Speed": 1F,
@@ -961,18 +1201,22 @@
         "MirrorParameter": "",
         "CycleOffsetParameter": "",
         "TimeParameter": "",
+        "SpeedParameterActive": NULL,
+        "MirrorParameterActive": NULL,
+        "CycleOffsetParameterActive": NULL,
+        "TimeParameterActive": NULL,
         "Motion": {
-          "AssetID": "00000000-0000-0000-0000-000000000000"
+          "AssetID": "c2c6f4fc-6774-87e3-0c4b-b42ba0acb5b7"
         },
         "Motions": {
-          "$id": 101,
+          "$id": 125,
           "$values": [
 
           ]
         },
         "BlendTree": NULL,
         "TransitionNames": {
-          "$id": 102,
+          "$id": 126,
           "$values": [
 
           ]
@@ -980,7 +1224,13 @@
         "PosX": 50F,
         "PosY": 50F,
         "Behaviours": {
-          "$id": 103,
+          "$id": 127,
+          "$values": [
+
+          ]
+        },
+        "Curves": {
+          "$id": 128,
           "$values": [
 
           ]
@@ -989,19 +1239,19 @@
     ]
   },
   "Transitions": {
-    "$id": 104,
+    "$id": 129,
     "$values": [
 
     ]
   },
   "AnyStateTransitions": {
-    "$id": 105,
+    "$id": 130,
     "$values": [
 
     ]
   },
   "Layers": {
-    "$id": 106,
+    "$id": 131,
     "$values": [
 
     ]

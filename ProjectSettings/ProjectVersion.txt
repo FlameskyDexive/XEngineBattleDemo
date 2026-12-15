@@ -1,1 +1,1 @@
-m_EditorVersion: 1.0.0-a1
+m_EditorVersion: 1.1.0-b1

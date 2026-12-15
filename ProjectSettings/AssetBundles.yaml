@@ -403,28 +403,28 @@ Packages:
                     $values: []
                   UserData: ""
                   $id: 86
+                - CollectPath: "Assets/Scenes/ZonezeroCombat.scene"
+                  AssetTypeFilter: ""
+                  PackRule: -1
+                  AddressRule: 0
+                  FilterRule: 0
+                  Tags:
+                    $id: 89
+                    $values: []
+                  UserData: ""
+                  $id: 88
             $id: 83
           - GroupName: "Player Rendering Settings"
             GroupDescription: "Explicit pipeline and global-settings roots; referenced renderer dependencies follow automatically."
             Enabled: true
             PackRule: 1
             Tags:
-              $id: 89
+              $id: 91
               $values: []
             Collectors:
-              $id: 90
+              $id: 92
               $values:
                 - CollectPath: "Assets/Settings/Pipeline/New Universal Render Pipeline Asset.pipeline"
-                  AssetTypeFilter: ""
-                  PackRule: -1
-                  AddressRule: 0
-                  FilterRule: 0
-                  Tags:
-                    $id: 92
-                    $values: []
-                  UserData: ""
-                  $id: 91
-                - CollectPath: "Assets/UniversalRenderPipelineGlobalSettings.asset"
                   AssetTypeFilter: ""
                   PackRule: -1
                   AddressRule: 0
@@ -434,28 +434,28 @@ Packages:
                     $values: []
                   UserData: ""
                   $id: 93
-            $id: 88
+                - CollectPath: "Assets/UniversalRenderPipelineGlobalSettings.asset"
+                  AssetTypeFilter: ""
+                  PackRule: -1
+                  AddressRule: 0
+                  FilterRule: 0
+                  Tags:
+                    $id: 96
+                    $values: []
+                  UserData: ""
+                  $id: 95
+            $id: 90
           - GroupName: "Runtime Input and UI"
             GroupDescription: "Runtime-selected action maps and default UI sprite subassets."
             Enabled: true
             PackRule: 1
             Tags:
-              $id: 96
+              $id: 98
               $values: []
             Collectors:
-              $id: 97
+              $id: 99
               $values:
                 - CollectPath: "Assets/ZZZ/Settings/InputSystem.inputactions"
-                  AssetTypeFilter: ""
-                  PackRule: -1
-                  AddressRule: 0
-                  FilterRule: 1
-                  Tags:
-                    $id: 99
-                    $values: []
-                  UserData: ""
-                  $id: 98
-                - CollectPath: "Packages/com.xengine.xgui/Runtime/Resources/DefaultSprite.png"
                   AssetTypeFilter: ""
                   PackRule: -1
                   AddressRule: 0
@@ -465,16 +465,26 @@ Packages:
                     $values: []
                   UserData: ""
                   $id: 100
-            $id: 95
+                - CollectPath: "Packages/com.xengine.xgui/Runtime/Resources/DefaultSprite.png"
+                  AssetTypeFilter: ""
+                  PackRule: -1
+                  AddressRule: 0
+                  FilterRule: 1
+                  Tags:
+                    $id: 103
+                    $values: []
+                  UserData: ""
+                  $id: 102
+            $id: 97
           - GroupName: "Mobile Rendering Configuration"
             GroupDescription: "HarmonyOS build-profile pipeline override."
             Enabled: true
             PackRule: 1
             Tags:
-              $id: 103
+              $id: 105
               $values: []
             Collectors:
-              $id: 104
+              $id: 106
               $values:
                 - CollectPath: "Assets/Bundles/Config/Rendering"
                   AssetTypeFilter: ""
@@ -482,11 +492,11 @@ Packages:
                   AddressRule: 1
                   FilterRule: 0
                   Tags:
-                    $id: 106
+                    $id: 108
                     $values: []
                   UserData: ""
-                  $id: 105
-            $id: 102
+                  $id: 107
+            $id: 104
       $id: 3
 ShowPackagesView: false
 ShowRuleAlias: true

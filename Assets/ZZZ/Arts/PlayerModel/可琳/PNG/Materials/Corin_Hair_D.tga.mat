@@ -301,27 +301,33 @@
 
       ]
     },
-    "_texturesCube": {
+    "_textures2DArray": {
       "$id": 13,
       "entries": [
 
       ]
     },
-    "_buffers": {
+    "_texturesCube": {
       "$id": 14,
       "entries": [
 
       ]
     },
-    "_bufferBindings": {
+    "_buffers": {
       "$id": 15,
+      "entries": [
+
+      ]
+    },
+    "_bufferBindings": {
+      "$id": 16,
       "entries": [
 
       ]
     }
   },
   "_overrides": {
-    "$id": 16,
+    "$id": 17,
     "$values": [
       "_MainTex",
       "_Ambient",

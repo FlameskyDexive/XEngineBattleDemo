@@ -1,5 +1,6 @@
 DefaultOrientation: 3
 KeepScreenOn: false
+TargetFrameRate: 0
 AutoRotateToPortrait: false
 AutoRotateToPortraitUpsideDown: false
 AutoRotateToLandscapeLeft: true

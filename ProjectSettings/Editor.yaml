@@ -43,6 +43,9 @@ ColorPalette:
     - "#A0522D"
     - "#D2B48C"
     - "#FFDAB9"
+MaterialColorSwatches:
+  $id: 3
+  $values: []
 SelectedResolutionIndex: 0
 $id: 1
 $type: "XEngine.Editor.Projects.Settings.ProjectsEditorSettings, XEngine.Editor"

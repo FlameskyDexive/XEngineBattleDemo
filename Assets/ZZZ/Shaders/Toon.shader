@@ -2,8 +2,7 @@ Shader "Zonezero/Toon"
 
 Variants
 {
-    // VertexAttributes.glsl substitutes a constant UV and normal unless the
-    // manifest admits both streams for static previews and skinned characters.
+    // Keep authored vertex streams in the runtime keyword projection for GLSL too.
     Variant("HAS_NORMALS")
     Variant("HAS_UV")
     Variant("HAS_NORMALS", "HAS_UV")
@@ -48,71 +47,97 @@ Variants
 
 Properties
 {
-    _MainTex ("Albedo", Texture2D) = "white"
-    [SRGB] _MainColor ("Tint", Color) = (1.0, 1.0, 1.0, 1.0)
-    _Tiling ("Tiling", Vector2) = (1.0, 1.0)
-    _Offset ("Offset", Vector2) = (0.0, 0.0)
-    _AlphaCutoff ("Alpha Cutoff", Float) = 0.5
+    // Unity 7 surface options, the fields URP's BaseShaderGUI edits. The material Inspector shows
+    // them in its Surface Options block, so they stay out of the property list; the passes below
+    // bind their render state to them (Cull [_Cull], Blend [_SrcBlend] [_DstBlend], ...).
+    // In Unity this graph is an unlit Shader Graph, whose target has no Preserve Specular
+    // Lighting (a lit option): without it, alpha blending blends with SrcAlpha.
+    [HideInInspector] _Surface ("Surface Type", Float) = 0.0
+    [HideInInspector] _CastShadows ("Cast Shadows", Float) = 1.0
+    [HideInInspector] _Cull ("Render Face", Float) = 2.0
+    [HideInInspector] _AlphaClip ("Alpha Clipping", Float) = 1.0
+    [HideInInspector] _Blend ("Blending Mode", Float) = 0.0
+    [HideInInspector] _ZWriteControl ("Depth Write Control", Float) = 0.0
+    [HideInInspector] _ZWrite ("Depth Write", Float) = 1.0
+    [HideInInspector] _ZTest ("Depth Test", Float) = 4.0
+    [HideInInspector] _SrcBlend ("Src Blend", Float) = 1.0
+    [HideInInspector] _DstBlend ("Dst Blend", Float) = 0.0
+    [Foldout(Surface Inputs)]
+    [MainTexture] _MainTex ("BaseMap", Texture2D) = "white"
+    // Unity stores a texture's tiling/offset in <name>_ST (xy = tiling, zw = offset). Declared as a
+    // property so materials without an entry keep (1,1,0,0); it replaces the former _Tiling/_Offset
+    // pair at the same constant-buffer position.
+    [HideInInspector] _MainTex_ST ("BaseMap ST", Vector4) = (1.0, 1.0, 0.0, 0.0)
+    [MainColor][SRGB] _MainColor ("BaseColor", Color) = (1.0, 1.0, 1.0, 1.0)
+    _AlphaCutoff ("Alpha Clipping", Range(0.0, 1.0)) = 0.5
+    [ToggleUI] _Emission ("Emission", Float) = 0.0
+    [NoScaleOffset] _EmissionTex ("EmissionMap", Texture2D) = "black"
+    [HDR] _EmissionColor ("EmissionColor", Color) = (0.0, 0.0, 0.0, 1.0)
 
-    [SRGB] _Ambient ("Shadow Ambient Color", Color) = (0.2547, 0.2547, 0.2547, 1.0)
-    _MainLightMidPoint ("Main Light Mid Point", Float) = 0.0
-    _MainLightSmoothness ("Main Light Smoothness", Float) = 0.1
-    _ReceiveShadowsEnabled ("Receive Main Light Shadows", Float) = 1.0
-    _MainShadowsPower ("Main Shadows Power", Float) = 0.5
-    _ShadowSmoothness ("Shadow Smoothness", Float) = 1.0
-
-    _OcclusionMap ("Occlusion (R)", Texture2D) = "white"
-    _OcclusionPower ("Occlusion Power", Float) = 1.0
-
-    _AdditionalLightsEnabled ("Additional Lights", Float) = 1.0
-    _AdditionalLightsMidPoint ("Additional Lights Mid Point", Float) = 0.0
-    _AdditionalLightsSmoothness ("Additional Lights Smoothness", Float) = 1.0
-    _AdditionalLightShadows ("Additional Light Shadows", Float) = 1.0
-    _AdditionalShadowsPower ("Additional Shadows Power", Float) = 1.0
-
-    _GradientEnabled ("Gradient Enabled", Float) = 0.0
-    [SRGB] _GColor1 ("Gradient Color 1", Color) = (0.0, 0.0, 0.0, 1.0)
-    [SRGB] _GColor2 ("Gradient Color 2", Color) = (1.0, 1.0, 1.0, 1.0)
+    [Foldout(BaseMap Gradient)]
+    [ToggleUI] _GradientEnabled ("Gradient Enabled", Float) = 0.0
+    [SRGB] _GColor1 ("GColor 1", Color) = (0.0, 0.0, 0.0, 1.0)
+    [SRGB] _GColor2 ("GColor 2", Color) = (1.0, 1.0, 1.0, 1.0)
+    [ToggleUI] _InverseColors ("Inverse Colors", Float) = 0.0
+    [Enum(X,0,Y,1,Z,2)] _GradientDirection ("Gradient Direction", Float) = 1.0
     _GradientMultiplier ("Gradient Multiplier", Float) = 1.0
     _GradientOffset ("Gradient Offset", Float) = 0.0
-    _InverseColors ("Inverse Gradient Colors", Float) = 0.0
-    _GradientDirection ("Gradient Direction (0=X 1=Y 2=Z)", Float) = 1.0
 
-    _RimColor ("Rim Color (A=intensity)", Color) = (1.0, 0.0, 0.0, 1.0)
-    _RimEnabled ("Rim Enabled", Float) = 0.0
-    _RimMidPoint ("Rim Mid Point", Float) = 0.6
-    _RimSmoothness ("Rim Smoothness", Float) = 0.1
+    [Foldout(MainLight)]
+    [SRGB] _Ambient ("Ambient", Color) = (0.2547, 0.2547, 0.2547, 1.0)
+    _MainLightMidPoint ("MainLightMidPoint", Range(0.0, 1.0)) = 0.0
+    _MainLightSmoothness ("MainLightSmoothness", Range(0.0, 1.0)) = 0.1
+
+    [Foldout(AdditionalLights)]
+    [ToggleUI] _AdditionalLightsEnabled ("AL-Enabled", Float) = 1.0
+    _AdditionalLightsMidPoint ("AdditionalLightsMidPoint", Range(0.0, 1.0)) = 0.0
+    _AdditionalLightsSmoothness ("AdditionalLightsSmoothness", Range(0.0, 1.0)) = 1.0
+    [ToggleUI] _AdditionalLightShadows ("AdditionalLightShadows", Float) = 1.0
+    _AdditionalShadowsPower ("AdditionalShadowsPower", Range(0.0, 1.0)) = 1.0
+
+    [Foldout(Shadows)]
+    [ToggleUI] _ReceiveShadowsEnabled ("Receive Main Light Shadows", Float) = 1.0
+    _MainShadowsPower ("Main Shadows Power", Range(0.0, 1.0)) = 0.5
+    _ShadowSmoothness ("Shadow Smoothness", Range(0.0, 1.0)) = 1.0
+    [NoScaleOffset] _OcclusionMap ("Occlusion (R)", Texture2D) = "white"
+    _OcclusionPower ("Occlusion Power", Float) = 1.0
+
+    [Foldout(RimLight)]
+    [ToggleUI] _RimEnabled ("Rim Enabled", Float) = 0.0
+    _RimColor ("RimColor", Color) = (1.0, 0.0, 0.0, 1.0)
+    _RimMidPoint ("RimMidPoint", Range(0.0, 1.0)) = 0.6
+    _RimSmoothness ("RimSmoothness", Range(0.0, 1.0)) = 0.1
     _DynamicRemap ("Dynamic Remap", Float) = 0.5
-    _RimHideOnShadow ("Rim Hide On Shadow", Float) = 1.0
+    [ToggleUI] _RimHideOnShadow ("Rim Hide On Shadow", Float) = 1.0
 
-    _MainLightSpecular ("Main Light Specular", Float) = 0.0
-    _AdditionalLightsSpecular ("Additional Lights Specular", Float) = 0.0
-    _SpecularMap ("Specular Glossiness Map (RGB bias)", Texture2D) = "white"
-    _SpecularMapPower ("Specular Map Power", Float) = 0.0
-    _SpecularMidPoint ("Specular Mid Point", Float) = 0.9
-    _SpecularSmoothness ("Specular Smoothness", Float) = 0.1
-    _SpecularTint ("Specular Tint (A=intensity)", Color) = (1.0, 1.0, 1.0, 1.0)
-    _SpecularCustomizeEnabled ("Specular Customize Enabled", Float) = 0.0
-    _Specular_Texture ("Specular Customize Texture", Texture2D) = "white"
-    _SpecularHideOnShadows ("Specular Hide On Shadows", Float) = 1.0
-    _SpecularTextureColor ("Specular Texture Color", Color) = (1.0, 1.0, 1.0, 1.0)
+    [Foldout(Specular)]
+    [ToggleUI] _MainLightSpecular ("MainLightSpecular", Float) = 0.0
+    [ToggleUI] _AdditionalLightsSpecular ("AdditionalLightsSpecular", Float) = 0.0
+    [NoScaleOffset] _SpecularMap ("SpecularMap", Texture2D) = "white"
+    _SpecularMapPower ("SpecularMapPower", Float) = 0.0
+    _SpecularMidPoint ("SpecularMidPoint", Range(0.0, 1.0)) = 0.86
+    _SpecularSmoothness ("SpecularSmoothness", Range(0.0, 1.0)) = 0.03
+    _SpecularTint ("SpecularTint", Color) = (1.0, 1.0, 1.0, 1.0)
+    [ToggleUI] _SpecularCustomizeEnabled ("SpecularCustomizeEnabled", Float) = 0.0
+    [NoScaleOffset] _Specular_Texture ("SpecularTexture", Texture2D) = "white"
+    [ToggleUI] _SpecularHideOnShadows ("SpecularHideOnShadows", Float) = 1.0
+    _SpecularTextureColor ("SpecularTextureColor", Color) = (1.0, 1.0, 1.0, 1.0)
 
-    _EmissionTex ("Emission", Texture2D) = "black"
-    _EmissionColor ("Emission Color", Color) = (1.0, 1.0, 1.0, 1.0)
-    _Emission ("Emission Enabled", Float) = 0.0
-
-    _IsFace ("Is Face (position-derived normals)", Float) = 0.0
-    _FaceX ("Face X (x=modifier y=posMultiplier z=offset)", Vector4) = (0.0, 10.0, 0.0, 0.0)
-    _FaceY ("Face Y (x=modifier y=posMultiplier z=offset)", Vector4) = (0.0, 10.0, 0.0, 0.0)
-    _FaceZ ("Face Z (x=modifier y=posMultiplier z=offset)", Vector4) = (0.0, 10.0, 0.0, 0.0)
-
-    _ShrinkSize ("Shrink Size (lit mesh inward, negative)", Float) = 0.0
+    [Foldout(Face)]
+    [ToggleUI] _IsFace ("IsFace", Float) = 0.0
+    _FaceX ("FaceX", Vector4) = (0.0, 10.0, 0.0, 0.0)
+    _FaceY ("FaceY", Vector4) = (0.0, 10.0, 0.0, 0.0)
+    _FaceZ ("FaceZ", Vector4) = (0.0, 10.0, 0.0, 0.0)
+    _ShrinkSize ("ShrinkSize", Float) = 0.0
 }
 
 Pass "Toon"
 {
     Tags { "RenderOrder" = "Opaque" }
-    Cull Back
+    Cull [_Cull]
+    Blend [_SrcBlend] [_DstBlend]
+    ZWrite [_ZWrite]
+    ZTest [_ZTest]
 
 	GLSLPROGRAM
 
@@ -126,8 +151,7 @@ Pass "Toon"
 			out vec3 objectPos;
 			out vec3 vNormal;
 
-			uniform vec2 _Tiling;
-			uniform vec2 _Offset;
+			uniform vec4 _MainTex_ST;
 			uniform float _ShrinkSize;
 
 			void main()
@@ -163,7 +187,7 @@ Pass "Toon"
 					worldPos = worldPosition;
 					gl_Position = TransformClip(objectPosition);
 				}
-				texCoord0 = vertexTexCoord0 * _Tiling + _Offset;
+				texCoord0 = vertexTexCoord0 * _MainTex_ST.xy + _MainTex_ST.zw;
 				vNormal = worldNormal;
 			}
 		}
@@ -184,6 +208,10 @@ Pass "Toon"
 			uniform sampler2D _MainTex;
 			uniform vec4 _MainColor;
 			uniform float _AlphaCutoff;
+			uniform float _AlphaClip;
+			// Unity's surface type and blending mode, for the transparent surface (see main).
+			uniform float _Surface;
+			uniform float _Blend;
 
 			uniform sampler2D _OcclusionMap;
 			uniform vec4 _Ambient;
@@ -373,7 +401,7 @@ Pass "Toon"
 				// Tint already enters as linear RGB; decode only the legacy UNORM texture.
 				vec4 base = vec4(gammaToLinearSpace(mainSample.rgb) * _MainColor.rgb,
 				                 mainSample.a * _MainColor.a);
-				if (base.a < _AlphaCutoff)
+				if (_AlphaClip > 0.5 && base.a < _AlphaCutoff)
 					discard;
 				if (_GradientEnabled > 0.5)
 					base.rgb *= ToonGradientTint();
@@ -444,8 +472,14 @@ Pass "Toon"
 				if (_Emission > 0.5)
 					color += texture(_EmissionTex, texCoord0).rgb * _EmissionColor.rgb;
 
+				// As Unity's unlit pass does (URP UnlitPass.hlsl): a transparent surface outputs its own alpha
+				// and an opaque one 1; the Multiply blending mode lerps the colour towards white by the alpha.
+				// Nothing is premultiplied: in the Premultiply mode that pass blends the straight colour with One.
+				float alpha = _Surface > 0.5 ? base.a : 1.0;
+				if (_Surface > 0.5 && _Blend > 2.5)
+					color = mix(vec3(1.0), color, base.a);
 				color = ApplyFog(color, worldPos);
-				fragColor = vec4(color, 1.0);
+				fragColor = vec4(color, alpha);
 			}
 		}
 	ENDGLSL
@@ -458,8 +492,7 @@ Pass "Toon"
 
 			cbuffer ToonShadingMaterial : register(b2)
 			{
-				float2 _Tiling;
-				float2 _Offset;
+				float4 _MainTex_ST;
 				float4 _MainColor;
 				float4 _Ambient;
 				float4 _GColor1;
@@ -481,6 +514,7 @@ Pass "Toon"
 				float _InverseColors;
 				float _GradientDirection;
 				float _AlphaCutoff;
+				float _AlphaClip;
 				// M2 tail padding: the M3 vector rows must stay 16-byte aligned (C# marshals a
 				// Float4 at 4-byte alignment, so each vector member follows a full scalar row).
 				float _ToonPad0;
@@ -509,6 +543,9 @@ Pass "Toon"
 				float4 _FaceX;
 				float4 _FaceY;
 				float4 _FaceZ;
+				// Unity's surface type and blending mode, for the transparent surface (see main).
+				float _Surface;
+				float _Blend;
 			};
 
 			struct VSInput
@@ -517,7 +554,7 @@ Pass "Toon"
 				float2 vertexTexCoord0 : TEXCOORD0;
 				float3 vertexNormal : NORMAL;
 #ifdef HAS_BONEINDICES
-				float4 vertexBoneIndices : BLENDINDICES;
+				uint4 vertexBoneIndices : BLENDINDICES;
 				float4 vertexBoneWeights : BLENDWEIGHT;
 #endif
 			};
@@ -569,7 +606,7 @@ Pass "Toon"
 #else
 				o.position = TransformClip(objectPos);
 #endif
-				o.texCoord0 = input.vertexTexCoord0 * _Tiling + _Offset;
+				o.texCoord0 = input.vertexTexCoord0 * _MainTex_ST.xy + _MainTex_ST.zw;
 				o.worldPos = worldPosition;
 				o.objectPos = objectPos;
 				o.vNormal = worldNormal;
@@ -585,8 +622,7 @@ Pass "Toon"
 
 			cbuffer ToonShadingMaterial : register(b2)
 			{
-				float2 _Tiling;
-				float2 _Offset;
+				float4 _MainTex_ST;
 				float4 _MainColor;
 				float4 _Ambient;
 				float4 _GColor1;
@@ -608,6 +644,7 @@ Pass "Toon"
 				float _InverseColors;
 				float _GradientDirection;
 				float _AlphaCutoff;
+				float _AlphaClip;
 				// M2 tail padding: the M3 vector rows must stay 16-byte aligned (C# marshals a
 				// Float4 at 4-byte alignment, so each vector member follows a full scalar row).
 				float _ToonPad0;
@@ -636,6 +673,9 @@ Pass "Toon"
 				float4 _FaceX;
 				float4 _FaceY;
 				float4 _FaceZ;
+				// Unity's surface type and blending mode, for the transparent surface (see main).
+				float _Surface;
+				float _Blend;
 			};
 
 			Texture2D _MainTex : register(t0);
@@ -805,7 +845,7 @@ Pass "Toon"
 				// Tint already enters as linear RGB; decode only the legacy UNORM texture.
 				float4 base = float4(gammaToLinearSpace(mainSample.rgb) * _MainColor.rgb,
 				                     mainSample.a * _MainColor.a);
-				if (base.a < _AlphaCutoff)
+				if (_AlphaClip > 0.5 && base.a < _AlphaCutoff)
 					discard;
 				if (_GradientEnabled > 0.5)
 					base.rgb *= ToonGradientTint(input);
@@ -877,8 +917,14 @@ Pass "Toon"
 				if (_Emission > 0.5)
 					color += _EmissionTex.Sample(_EmissionTexSampler, input.texCoord0).rgb * _EmissionColor.rgb;
 
+				// As Unity's unlit pass does (URP UnlitPass.hlsl): a transparent surface outputs its own alpha
+				// and an opaque one 1; the Multiply blending mode lerps the colour towards white by the alpha.
+				// Nothing is premultiplied: in the Premultiply mode that pass blends the straight colour with One.
+				float alpha = _Surface > 0.5 ? base.a : 1.0;
+				if (_Surface > 0.5 && _Blend > 2.5)
+					color = lerp(1.0.xxx, color, base.a);
 				color = StandardApplyFog(color, input.worldPos);
-				return float4(color, 1.0);
+				return float4(color, alpha);
 			}
 		}
 	ENDSLANG
@@ -887,7 +933,7 @@ Pass "Toon"
 Pass "ToonShadow"
 {
     Tags { "LightMode" = "ShadowCaster" }
-    Cull Back
+    Cull [_Cull]
 
 	GLSLPROGRAM
 
@@ -898,13 +944,12 @@ Pass "ToonShadow"
 
 			out vec2 texCoord0;
 
-			uniform vec2 _Tiling;
-			uniform vec2 _Offset;
+			uniform vec4 _MainTex_ST;
 
 			void main()
 			{
 				gl_Position = TransformClip(vertexPosition);
-				texCoord0 = vertexTexCoord0 * _Tiling + _Offset;
+				texCoord0 = vertexTexCoord0 * _MainTex_ST.xy + _MainTex_ST.zw;
 			}
 		}
 
@@ -916,10 +961,11 @@ Pass "ToonShadow"
 			uniform sampler2D _MainTex;
 			uniform vec4 _MainColor;
 			uniform float _AlphaCutoff;
+			uniform float _AlphaClip;
 
 			void main()
 			{
-				if (_AlphaCutoff > 0.0)
+				if (_AlphaClip > 0.5 && _AlphaCutoff > 0.0)
 				{
 					float alpha = texture(_MainTex, texCoord0).a * _MainColor.a;
 					if (alpha < _AlphaCutoff) discard;
@@ -934,12 +980,15 @@ Pass "ToonShadow"
 		{
 			#include "XEngineCG"
 
-			cbuffer ShadowMaterial : register(b2)
+			// A block of this shader's own, packed from what it declares. Under the engine's name for a
+			// shadow block (ShadowMaterial) it would get the engine's cutout layout, in which the alpha
+			// clip switch's place is padding.
+			cbuffer ToonShadowMaterial : register(b2)
 			{
-				float2 _Tiling;
-				float2 _Offset;
+				float4 _MainTex_ST;
 				float4 _MainColor;
 				float _AlphaCutoff;
+				float _AlphaClip;
 				float3 _ShadowMaterialPadding;
 			};
 
@@ -948,7 +997,7 @@ Pass "ToonShadow"
 				float3 vertexPosition : POSITION;
 				float2 vertexTexCoord0 : TEXCOORD0;
 #ifdef HAS_BONEINDICES
-				float4 vertexBoneIndices : BLENDINDICES;
+				uint4 vertexBoneIndices : BLENDINDICES;
 				float4 vertexBoneWeights : BLENDWEIGHT;
 #endif
 			};
@@ -967,19 +1016,22 @@ Pass "ToonShadow"
 #else
 				o.position = TransformClip(input.vertexPosition);
 #endif
-				o.texCoord0 = input.vertexTexCoord0 * _Tiling + _Offset;
+				o.texCoord0 = input.vertexTexCoord0 * _MainTex_ST.xy + _MainTex_ST.zw;
 				return o;
 			}
 		}
 
 		Fragment
 		{
-			cbuffer ShadowMaterial : register(b2)
+			// A block of this shader's own, packed from what it declares. Under the engine's name for a
+			// shadow block (ShadowMaterial) it would get the engine's cutout layout, in which the alpha
+			// clip switch's place is padding.
+			cbuffer ToonShadowMaterial : register(b2)
 			{
-				float2 _Tiling;
-				float2 _Offset;
+				float4 _MainTex_ST;
 				float4 _MainColor;
 				float _AlphaCutoff;
+				float _AlphaClip;
 				float3 _ShadowMaterialPadding;
 			};
 
@@ -994,7 +1046,7 @@ Pass "ToonShadow"
 
 			void main(PSInput input)
 			{
-				if (_AlphaCutoff > 0.0)
+				if (_AlphaClip > 0.5 && _AlphaCutoff > 0.0)
 				{
 					float alpha = _MainTex.Sample(_MainTexSampler, input.texCoord0).a * _MainColor.a;
 					if (alpha < _AlphaCutoff) discard;

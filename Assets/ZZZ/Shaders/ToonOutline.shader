@@ -2,6 +2,8 @@ Shader "Zonezero/ToonOutline"
 
 Variants
 {
+    Variant("HAS_NORMALS")
+    Variant("HAS_COLORS")
     Variant("HAS_TANGENTS")
     Variant("SKINNED")
     Variant("HAS_BONEINDICES")
@@ -44,10 +46,16 @@ Pass "Outline"
 			{
 				vec3 worldPos = TransformPosition(vertexPosition);
 				vec3 worldNormal;
+#ifdef HAS_COLORS
 				if (_VertexColorNormals > 0.5)
 					worldNormal = TransformDirection(normalize(vertexColor.rgb));
 				else
+#endif
+#ifdef HAS_NORMALS
 					worldNormal = TransformDirection(GetMorphedNormal(vertexNormal));
+#else
+					worldNormal = vec3(0.0, 1.0, 0.0);
+#endif
 
 				// YSA CameraFixMultiplier (see Default/Toon's shrink twin for commentary).
 				vec4 clip = xengine_MatVP * vec4(worldPos, 1.0);
@@ -99,10 +107,14 @@ Pass "Outline"
 			struct VSInput
 			{
 				float3 vertexPosition : POSITION;
+#ifdef HAS_NORMALS
 				float3 vertexNormal : NORMAL;
+#endif
+#ifdef HAS_COLORS
 				float4 vertexColor : COLOR0;
+#endif
 #ifdef HAS_BONEINDICES
-				float4 vertexBoneIndices : BLENDINDICES;
+				uint4 vertexBoneIndices : BLENDINDICES;
 				float4 vertexBoneWeights : BLENDWEIGHT;
 #endif
 			};
@@ -120,11 +132,22 @@ Pass "Outline"
 #else
 				float3 worldPos = TransformPosition(input.vertexPosition);
 #endif
-				float3 worldNormal;
+				float3 localNormal = float3(0.0, 1.0, 0.0);
+#ifdef HAS_COLORS
 				if (_VertexColorNormals > 0.5)
-					worldNormal = TransformDirection(normalize(input.vertexColor.rgb));
+					localNormal = normalize(input.vertexColor.rgb);
 				else
-					worldNormal = TransformDirection(GetMorphedNormal(input.vertexNormal));
+#endif
+#ifdef HAS_NORMALS
+					localNormal = GetMorphedNormal(input.vertexNormal);
+#else
+					localNormal = float3(0.0, 1.0, 0.0);
+#endif
+#if defined(SKINNED) && defined(HAS_BONEINDICES)
+				float3 worldNormal = normalize(mul((float3x3)XENGINE_MATRIX_M, XSkinNormal(localNormal, input.vertexBoneIndices, input.vertexBoneWeights)));
+#else
+				float3 worldNormal = TransformDirection(localNormal);
+#endif
 
 				// YSA CameraFixMultiplier (see Default/Toon's shrink twin for commentary).
 				float4 clip = mul(XENGINE_MATRIX_VP, float4(worldPos, 1.0));
@@ -141,8 +164,7 @@ Pass "Outline"
 				}
 
 				float3 expanded = worldPos + normalize(worldNormal) * (_OutlineWidth * cameraFix);
-				float3 objectPos = mul(xengine_WorldToObject, float4(expanded, 1.0)).xyz;
-				o.position = TransformClip(objectPos);
+				o.position = mul(XENGINE_MATRIX_VP, float4(expanded, 1.0));
 				return o;
 			}
 		}

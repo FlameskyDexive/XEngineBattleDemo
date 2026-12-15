@@ -45,8 +45,9 @@ public static class ZonezeroMenu
     {
         // Lineup sits in open floor: the original z=0 row put the capsule's 0.5 m radius 1 cm from
         // the Structure's south face — swept collision reads that as a wall and freezes movement.
+        // Anbi is slot 0 (default active hero, matching FreeLook Camera and AnbiOutline).
+        (AnbiPrefabPath, new Float3(0f, 0f, -5.0f)),
         (CorinPrefabPath, new Float3(-2.4f, 0f, -4.5f)),
-        (AnbiPrefabPath, new Float3(0f, 0f, -6f)),
         (NostradamusPrefabPath, new Float3(2.4f, 0f, -4.5f)),
     };
 
@@ -413,6 +414,12 @@ public static class ZonezeroMenu
             // renderer sharing mesh + bones with the generated Default/ToonOutline material.
             if (instance.Name == "Anbi")
                 AttachOutlineHull(instance, backend);
+
+            // ZZZ SampleScene 1:1 camera anchor: TargetPoint at Y=1.112m (chest/shoulder height)
+            // so FreeLook Middle.Height=0.14 puts the camera at Y=1.252m instead of ankle level.
+            var targetPoint = new GameObject("TargetPoint");
+            targetPoint.SetParent(instance, worldPositionStays: false);
+            targetPoint.Transform.LocalPosition = new Float3(0f, 1.112f, 0f);
         }
         if (characters == 0)
         {
@@ -472,7 +479,7 @@ public static class ZonezeroMenu
             // active hero, disabled by default — the BigSkill states toggle them with camera cuts.
             GameObject heroRoot = null!;
             foreach (GameObject root in scene.RootObjects)
-                if (root.Name == "Corin") heroRoot = root;
+                if (root.Name == "Anbi") heroRoot = root;
             if (heroRoot != null)
             {
                 controller.BigSkillStartShot = BuildShotVcam(scene, heroRoot, "BigSkillStart Shot",
@@ -509,11 +516,12 @@ public static class ZonezeroMenu
             XEngine.Cinemachine.CinemachineBrain brain = templateCamera!.AddComponent<XEngine.Cinemachine.CinemachineBrain>();
             brain.DefaultBlend = XEngine.Cinemachine.BlendDefinition.EaseInOut(2f);
 
+            GameObject followTarget = hero.Transform.Find("TargetPoint")?.GameObject ?? hero;
             var freeLookGo = new GameObject("FreeLook Camera");
             var freeLook = freeLookGo.AddComponent<XEngine.Cinemachine.CinemachineFreeLook>();
             freeLook.Priority = 10;
-            freeLook.Follow = hero;
-            freeLook.LookAt = hero;
+            freeLook.Follow = followTarget;
+            freeLook.LookAt = followTarget;
             freeLook.Top = new XEngine.Cinemachine.FreeLookOrbit { Height = 1.47f, Radius = 2.3f };
             freeLook.Middle = new XEngine.Cinemachine.FreeLookOrbit { Height = 0.14f, Radius = 3.5f };
             freeLook.Bottom = new XEngine.Cinemachine.FreeLookOrbit { Height = -1.1f, Radius = 2.5f };
@@ -522,14 +530,16 @@ public static class ZonezeroMenu
             scene.Add(freeLookGo);
         }
 
-        // Camera: pulled back so all three characters and the dummy line are in frame.
-        templateCamera.Transform.LocalPosition = new Float3(0f, 2.4f, -10.5f);
-        templateCamera.Transform.LocalEulerAngles = new Float3(10f, 0f, 0f);
+        // Camera: framed so Anbi and the three Claymore dummies read clearly at ZZZ FOV 40.
+        templateCamera.Transform.LocalPosition = new Float3(0f, 1.9f, -9.2f);
+        templateCamera.Transform.LocalEulerAngles = new Float3(8f, 0f, 0f);
         if (templateCamera.GetComponent<Camera>() is { } camera)
         {
-            camera.FieldOfView = 42f;
-            camera.ClearFlags = CameraClearFlags.SolidColor;
-            camera.ClearColor = new Color(0.32f, 0.47f, 0.65f, 1f);
+            camera.FieldOfView = 40f;
+            camera.NearClipPlane = 0.1f;
+            camera.FarClipPlane = 5000f;
+            camera.ClearFlags = CameraClearFlags.Skybox;
+            camera.ClearColor = new Color(0.19215687f, 0.3019608f, 0.4745098f, 1f);
         }
 
         EditorSceneManager.SaveAs("Scenes/ZonezeroCombat.scene");

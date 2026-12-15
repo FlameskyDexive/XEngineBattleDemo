@@ -3,7 +3,8 @@
   "$type": "XEngine.Runtime.GameObject, XEngine.Runtime",
   "Name": "Claymore",
   "AssetPath": "",
-  "Identifier": "a887d90e-1ff1-47b9-8d39-95899f6228ab",
+  "Identifier": "8a50e2dd-b921-438c-95cc-2870334b06ac",
+  "SourceIdentifier": "89e6bcc7-2dc4-434a-88d2-9a5d74611a11",
   "Static": 0B,
   "Enabled": 1B,
   "EnabledInHierarchy": 1B,
@@ -36,9 +37,13 @@
   "Children": [
     {
       "$id": 3,
-      "Name": "Monster_Claymore",
+      "Name": "Claymore",
       "AssetPath": "",
-      "Identifier": "f0295be7-960b-40d7-9c5c-bca73396a566",
+      "Identifier": "d7f4aa5e-6bd7-4dd2-93d9-f1d4fedc3b81",
+      "SourceIdentifier": "545fc8b1-144b-4459-ada2-6f90e7493993",
+      "CompSourceIdentifiers": [
+        "1b5a25fb-a1e0-4a95-b7f2-4dea3b94d726"
+      ],
       "Static": 0B,
       "Enabled": 1B,
       "EnabledInHierarchy": 1B,
@@ -47,6 +52,203 @@
       "HideFlags": 0,
       "Transform": {
         "$id": 4,
+        "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+        "_localPosition": {
+          "X": -5.684342E-14F,
+          "Y": 2.9800248E-08F,
+          "Z": 2.23519E-08F
+        },
+        "_localScale": {
+          "X": 100F,
+          "Y": 99.999985F,
+          "Z": 99.99999F
+        },
+        "_localRotation": {
+          "X": -0.70710665F,
+          "Y": 3.7682212E-14F,
+          "Z": -2.7633616E-14F,
+          "W": 0.7071069F
+        }
+      },
+      "Components": [
+        {
+          "$id": 5,
+          "$type": "XEngine.Runtime.SkinnedMeshRenderer, XEngine.Runtime",
+          "SharedMesh": {
+            "AssetID": "cfafb162-734b-ac77-f8e0-a32e4f941033"
+          },
+          "Materials": {
+            "$id": 6,
+            "$values": [
+              {
+                "AssetID": "e08cf26d-1aaa-33e8-ea60-b456190da5fb"
+              }
+            ]
+          },
+          "RootBonePath": "Monster_Claymore/Bip001",
+          "BonePaths": {
+            "$id": 7,
+            "array": [
+              "Monster_Claymore/Bip001/Bip001 Pelvis",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 L Thigh",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 L Thigh/Bip001 L Calf",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 L Thigh/Bip001 L Calf/Bip001 L Foot",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 L Thigh/Bip001 L Calf/Bip001 L Foot/Bip001 L Toe0",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 R Thigh",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 R Thigh/Bip001 R Calf",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 R Thigh/Bip001 R Calf/Bip001 R Foot",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 R Thigh/Bip001 R Calf/Bip001 R Foot/Bip001 R Toe0",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 L Clavicle",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 L Clavicle/Bip001 L UpperArm",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 L Clavicle/Bip001 L UpperArm/Bip001 L Forearm",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck/Bip001 Head",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck/Bip001 Head/Claymore_Head_Shell01",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck/Bip001 Head/Claymore_Head_Shell02",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck/Bip001 Head/Claymore_Head_Shell03",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck/Bip001 Head/Claymore_Head_Shell04",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 R Clavicle",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 R Clavicle/Bip001 R UpperArm",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Claymore_Tail_01",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Claymore_Tail_01/Claymore_Tail_02",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Claymore_Tail_01/Claymore_Tail_02/Claymore_Tail_03",
+              "Monster_Claymore/Bip001/Bip001 Pelvis/Claymore_Tail_01/Claymore_Tail_02/Claymore_Tail_03/Claymore_Tail_04"
+            ]
+          },
+          "MainColor": {
+            "R": 1F,
+            "G": 1F,
+            "B": 1F,
+            "A": 1F
+          },
+          "LightmapIndex": -1,
+          "LightmapScaleOffset": {
+            "X": 1F,
+            "Y": 1F,
+            "Z": 0F,
+            "W": 0F
+          },
+          "RenderingLayers": {
+            "mask": 255U
+          },
+          "_blendShapeWeights": NULL,
+          "_identifier": "36207d07-ccc9-4a1a-9b78-8a717b683012",
+          "_enabled": true,
+          "_enabledInHierarchy": true,
+          "HideFlags": 0L,
+          "AssetPath": "",
+          "AssetID": "00000000-0000-0000-0000-000000000000",
+          "Name": "NewSkinnedMeshRenderer"
+        }
+      ],
+      "Children": [
+
+      ]
+    },
+    {
+      "$id": 8,
+      "Name": "Head",
+      "AssetPath": "",
+      "Identifier": "d1c860ce-e926-4710-9663-bc2d3aa79e04",
+      "SourceIdentifier": "936e21c0-88a6-46df-97ab-b1144b608ddf",
+      "CompSourceIdentifiers": [
+        "01b4341c-441e-4778-a4cd-4b4ae7d845eb"
+      ],
+      "Static": 0B,
+      "Enabled": 1B,
+      "EnabledInHierarchy": 1B,
+      "TagIndex": 0,
+      "LayerIndex": 0,
+      "HideFlags": 0,
+      "Transform": {
+        "$id": 9,
+        "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+        "_localPosition": {
+          "X": 0F,
+          "Y": -1.4902389E-08F,
+          "Z": 9.947598E-14F
+        },
+        "_localScale": {
+          "X": 100F,
+          "Y": 99.99999F,
+          "Z": 99.99999F
+        },
+        "_localRotation": {
+          "X": -0.70710665F,
+          "Y": -2.009718E-14F,
+          "Z": -1.0048592E-14F,
+          "W": 0.7071069F
+        }
+      },
+      "Components": [
+        {
+          "$id": 10,
+          "$type": "XEngine.Runtime.SkinnedMeshRenderer, XEngine.Runtime",
+          "SharedMesh": {
+            "AssetID": "8b0574eb-e9cb-ef39-7f17-f7799c54830f"
+          },
+          "Materials": {
+            "$id": 11,
+            "$values": [
+              {
+                "AssetID": "e08cf26d-1aaa-33e8-ea60-b456190da5fb"
+              }
+            ]
+          },
+          "RootBonePath": "Monster_Claymore/Bip001",
+          "BonePaths": {
+            "$id": 12,
+            "array": [
+
+            ]
+          },
+          "MainColor": {
+            "R": 1F,
+            "G": 1F,
+            "B": 1F,
+            "A": 1F
+          },
+          "LightmapIndex": -1,
+          "LightmapScaleOffset": {
+            "X": 1F,
+            "Y": 1F,
+            "Z": 0F,
+            "W": 0F
+          },
+          "RenderingLayers": {
+            "mask": 255U
+          },
+          "_blendShapeWeights": NULL,
+          "_identifier": "82f02e61-fb11-4707-8b0d-7fc6f57341d4",
+          "_enabled": true,
+          "_enabledInHierarchy": true,
+          "HideFlags": 0L,
+          "AssetPath": "",
+          "AssetID": "00000000-0000-0000-0000-000000000000",
+          "Name": "NewSkinnedMeshRenderer"
+        }
+      ],
+      "Children": [
+
+      ]
+    },
+    {
+      "$id": 13,
+      "Name": "Monster_Claymore",
+      "AssetPath": "",
+      "Identifier": "709f6326-d451-4f96-99e3-db9635cf377f",
+      "SourceIdentifier": "e20d62b5-9639-4d58-b6df-73afe32eef9c",
+      "Static": 0B,
+      "Enabled": 1B,
+      "EnabledInHierarchy": 1B,
+      "TagIndex": 0,
+      "LayerIndex": 0,
+      "HideFlags": 0,
+      "Transform": {
+        "$id": 14,
         "$type": "XEngine.Vector.Transform, XEngine.Runtime",
         "_localPosition": {
           "X": 0F,
@@ -59,8 +261,8 @@
           "Z": 100F
         },
         "_localRotation": {
-          "X": -8.146034E-08F,
-          "Y": -0F,
+          "X": 8.146034E-08F,
+          "Y": 0F,
           "Z": 0F,
           "W": 1F
         }
@@ -70,237 +272,11 @@
       ],
       "Children": [
         {
-          "$id": 5,
-          "Name": "Root",
-          "AssetPath": "",
-          "Identifier": "3866c476-2614-4d94-a65e-9a605af145b5",
-          "Static": 0B,
-          "Enabled": 1B,
-          "EnabledInHierarchy": 1B,
-          "TagIndex": 0,
-          "LayerIndex": 0,
-          "HideFlags": 0,
-          "Transform": {
-            "$id": 6,
-            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-            "_localPosition": {
-              "X": 0F,
-              "Y": 0F,
-              "Z": 0F
-            },
-            "_localScale": {
-              "X": 1F,
-              "Y": 1F,
-              "Z": 1F
-            },
-            "_localRotation": {
-              "X": 1.5695824E-07F,
-              "Y": -0F,
-              "Z": 0F,
-              "W": 1F
-            }
-          },
-          "Components": [
-
-          ],
-          "Children": [
-
-          ]
-        },
-        {
-          "$id": 7,
-          "Name": "HitCollider",
-          "AssetPath": "",
-          "Identifier": "86d2cafc-d0a3-43a1-a960-ab0e4909db48",
-          "Static": 0B,
-          "Enabled": 1B,
-          "EnabledInHierarchy": 1B,
-          "TagIndex": 0,
-          "LayerIndex": 0,
-          "HideFlags": 0,
-          "Transform": {
-            "$id": 8,
-            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-            "_localPosition": {
-              "X": 0F,
-              "Y": 0F,
-              "Z": 0F
-            },
-            "_localScale": {
-              "X": 1F,
-              "Y": 1F,
-              "Z": 1F
-            },
-            "_localRotation": {
-              "X": 0F,
-              "Y": 0F,
-              "Z": 0F,
-              "W": 1F
-            }
-          },
-          "Components": [
-
-          ],
-          "Children": [
-
-          ]
-        },
-        {
-          "$id": 9,
-          "Name": "WallCollider",
-          "AssetPath": "",
-          "Identifier": "1949c77c-45b6-4aa7-9d1a-6db23be81442",
-          "Static": 0B,
-          "Enabled": 1B,
-          "EnabledInHierarchy": 1B,
-          "TagIndex": 0,
-          "LayerIndex": 0,
-          "HideFlags": 0,
-          "Transform": {
-            "$id": 10,
-            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-            "_localPosition": {
-              "X": 0F,
-              "Y": 0F,
-              "Z": 0F
-            },
-            "_localScale": {
-              "X": 1F,
-              "Y": 1F,
-              "Z": 1F
-            },
-            "_localRotation": {
-              "X": 0F,
-              "Y": 0F,
-              "Z": 0F,
-              "W": 1F
-            }
-          },
-          "Components": [
-
-          ],
-          "Children": [
-
-          ]
-        },
-        {
-          "$id": 11,
-          "Name": "Grounder",
-          "AssetPath": "",
-          "Identifier": "eb97b747-abb4-40df-baf4-3f4b0e77bde2",
-          "Static": 0B,
-          "Enabled": 1B,
-          "EnabledInHierarchy": 1B,
-          "TagIndex": 0,
-          "LayerIndex": 0,
-          "HideFlags": 0,
-          "Transform": {
-            "$id": 12,
-            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-            "_localPosition": {
-              "X": 0F,
-              "Y": 0F,
-              "Z": 0F
-            },
-            "_localScale": {
-              "X": 1F,
-              "Y": 1F,
-              "Z": 1F
-            },
-            "_localRotation": {
-              "X": 0F,
-              "Y": 0F,
-              "Z": 0F,
-              "W": 1F
-            }
-          },
-          "Components": [
-
-          ],
-          "Children": [
-            {
-              "$id": 13,
-              "Name": "LegL",
-              "AssetPath": "",
-              "Identifier": "7aac3c93-7d7a-4e10-83e2-598d30d42294",
-              "Static": 0B,
-              "Enabled": 1B,
-              "EnabledInHierarchy": 1B,
-              "TagIndex": 0,
-              "LayerIndex": 0,
-              "HideFlags": 0,
-              "Transform": {
-                "$id": 14,
-                "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-                "_localPosition": {
-                  "X": 0F,
-                  "Y": 0F,
-                  "Z": 0F
-                },
-                "_localScale": {
-                  "X": 1F,
-                  "Y": 1F,
-                  "Z": 1F
-                },
-                "_localRotation": {
-                  "X": 0F,
-                  "Y": 0F,
-                  "Z": 0F,
-                  "W": 1F
-                }
-              },
-              "Components": [
-
-              ],
-              "Children": [
-
-              ]
-            },
-            {
-              "$id": 15,
-              "Name": "LegR",
-              "AssetPath": "",
-              "Identifier": "6ddd2299-e623-40d8-ac17-5a44828eda6e",
-              "Static": 0B,
-              "Enabled": 1B,
-              "EnabledInHierarchy": 1B,
-              "TagIndex": 0,
-              "LayerIndex": 0,
-              "HideFlags": 0,
-              "Transform": {
-                "$id": 16,
-                "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-                "_localPosition": {
-                  "X": 0F,
-                  "Y": 0F,
-                  "Z": 0F
-                },
-                "_localScale": {
-                  "X": 1F,
-                  "Y": 1F,
-                  "Z": 1F
-                },
-                "_localRotation": {
-                  "X": 0F,
-                  "Y": 0F,
-                  "Z": 0F,
-                  "W": 1F
-                }
-              },
-              "Components": [
-
-              ],
-              "Children": [
-
-              ]
-            }
-          ]
-        },
-        {
-          "$id": 17,
+          "$id": 15,
           "Name": "Bip001",
           "AssetPath": "",
-          "Identifier": "47db6144-eb8c-4eb6-8a25-b881ca7f3054",
+          "Identifier": "ca752b88-78aa-4d28-8176-5acf7fd65748",
+          "SourceIdentifier": "3e0f7183-b33e-432b-9f03-bb9a873b1bf7",
           "Static": 0B,
           "Enabled": 1B,
           "EnabledInHierarchy": 1B,
@@ -308,23 +284,23 @@
           "LayerIndex": 0,
           "HideFlags": 0,
           "Transform": {
-            "$id": 18,
+            "$id": 16,
             "$type": "XEngine.Vector.Transform, XEngine.Runtime",
             "_localPosition": {
-              "X": -9.501627E-12F,
-              "Y": 0.01013372F,
-              "Z": 0.0008219232F
+              "X": 9.501547E-12F,
+              "Y": 0.010133722F,
+              "Z": -0.0008219233F
             },
             "_localScale": {
-              "X": 1F,
+              "X": 0.99999994F,
               "Y": 1F,
-              "Z": 1F
+              "Z": 0.99999994F
             },
             "_localRotation": {
-              "X": 1.5454313E-08F,
-              "Y": 0.70710623F,
-              "Z": -1.5454336E-08F,
-              "W": 0.7071073F
+              "X": -1.6331912E-08F,
+              "Y": 0.70710635F,
+              "Z": 1.6331892E-08F,
+              "W": 0.7071072F
             }
           },
           "Components": [
@@ -332,10 +308,11 @@
           ],
           "Children": [
             {
-              "$id": 19,
+              "$id": 17,
               "Name": "Bip001 Pelvis",
               "AssetPath": "",
-              "Identifier": "45ad44d5-688a-432a-8a18-1d54f9cee2b1",
+              "Identifier": "6c74dcb7-1077-44ef-86c8-12b32f1c56c1",
+              "SourceIdentifier": "50be6464-1817-497b-85ac-3f1463f7813e",
               "Static": 0B,
               "Enabled": 1B,
               "EnabledInHierarchy": 1B,
@@ -343,23 +320,23 @@
               "LayerIndex": 0,
               "HideFlags": 0,
               "Transform": {
-                "$id": 20,
+                "$id": 18,
                 "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                 "_localPosition": {
-                  "X": 7.4505804E-11F,
-                  "Y": 1.1920929E-09F,
-                  "Z": 1.4210854E-16F
+                  "X": 8.195646E-10F,
+                  "Y": 2.220446E-18F,
+                  "Z": 2.9309887E-15F
                 },
                 "_localScale": {
                   "X": 1F,
-                  "Y": 0.99999994F,
-                  "Z": 1F
+                  "Y": 0.9999998F,
+                  "Z": 0.9999998F
                 },
                 "_localRotation": {
-                  "X": 1.369238E-06F,
-                  "Y": -5.520423E-07F,
-                  "Z": 0.41282707F,
-                  "W": 0.9108094F
+                  "X": -1.2445364E-06F,
+                  "Y": -6.325595E-07F,
+                  "Z": -0.412827F,
+                  "W": 0.91080946F
                 }
               },
               "Components": [
@@ -367,10 +344,11 @@
               ],
               "Children": [
                 {
-                  "$id": 21,
+                  "$id": 19,
                   "Name": "Bip001 L Thigh",
                   "AssetPath": "",
-                  "Identifier": "c462e3b4-706e-4748-b5f9-89bdd92bf1c5",
+                  "Identifier": "2f648f88-4e5c-48d7-bc94-1f0f460cfff9",
+                  "SourceIdentifier": "d85a1e96-40e8-4d1a-b18d-74116f8089b2",
                   "Static": 0B,
                   "Enabled": 1B,
                   "EnabledInHierarchy": 1B,
@@ -378,23 +356,23 @@
                   "LayerIndex": 0,
                   "HideFlags": 0,
                   "Transform": {
-                    "$id": 22,
+                    "$id": 20,
                     "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                     "_localPosition": {
-                      "X": -1.7881393E-09F,
-                      "Y": -1.1920929E-09F,
-                      "Z": 0.00090475805F
+                      "X": -2.0805406E-09F,
+                      "Y": 1.0642999E-09F,
+                      "Z": -0.00090475805F
                     },
                     "_localScale": {
-                      "X": 1F,
-                      "Y": 1F,
-                      "Z": 0.99999994F
+                      "X": 1.0000002F,
+                      "Y": 1.0000001F,
+                      "Z": 0.9999999F
                     },
                     "_localRotation": {
-                      "X": -0.9432622F,
-                      "Y": 0.30672884F,
-                      "Z": -0.06851791F,
-                      "W": -0.10714062F
+                      "X": 0.9432623F,
+                      "Y": 0.30672875F,
+                      "Z": 0.06851787F,
+                      "W": -0.10714068F
                     }
                   },
                   "Components": [
@@ -402,10 +380,11 @@
                   ],
                   "Children": [
                     {
-                      "$id": 23,
+                      "$id": 21,
                       "Name": "Bip001 L Calf",
                       "AssetPath": "",
-                      "Identifier": "f13b9ff2-9f32-4dd9-9dcb-90ebed9e1d27",
+                      "Identifier": "c99018ba-ccfa-4633-abfc-f70f8b6af878",
+                      "SourceIdentifier": "6c1ab84a-3eed-4075-aac6-054d95733f2a",
                       "Static": 0B,
                       "Enabled": 1B,
                       "EnabledInHierarchy": 1B,
@@ -413,22 +392,22 @@
                       "LayerIndex": 0,
                       "HideFlags": 0,
                       "Transform": {
-                        "$id": 24,
+                        "$id": 22,
                         "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                         "_localPosition": {
-                          "X": 1.1920929E-09F,
+                          "X": -5.5879353E-11F,
                           "Y": 0.0046956996F,
-                          "Z": -0F
+                          "Z": -1.816079E-10F
                         },
                         "_localScale": {
-                          "X": 1.0000001F,
-                          "Y": 1F,
-                          "Z": 0.99999994F
+                          "X": 1.0000002F,
+                          "Y": 1.0000004F,
+                          "Z": 1.0000001F
                         },
                         "_localRotation": {
-                          "X": -2.8104148E-07F,
-                          "Y": 1.0558043E-06F,
-                          "Z": 0.19454971F,
+                          "X": 2.791425E-07F,
+                          "Y": 1.0619757E-06F,
+                          "Z": -0.19454966F,
                           "W": 0.98089266F
                         }
                       },
@@ -437,10 +416,11 @@
                       ],
                       "Children": [
                         {
-                          "$id": 25,
+                          "$id": 23,
                           "Name": "Bip001 L Foot",
                           "AssetPath": "",
-                          "Identifier": "b76fcba5-aa91-47ac-956e-0492fd45de56",
+                          "Identifier": "62a06ed7-5ee7-43ea-87ef-0d0ef059f4b5",
+                          "SourceIdentifier": "116df677-e0d8-4fe3-913f-69f08ee8b206",
                           "Static": 0B,
                           "Enabled": 1B,
                           "EnabledInHierarchy": 1B,
@@ -448,23 +428,23 @@
                           "LayerIndex": 0,
                           "HideFlags": 0,
                           "Transform": {
-                            "$id": 26,
+                            "$id": 24,
                             "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                             "_localPosition": {
-                              "X": -2.9802322E-10F,
-                              "Y": 0.004523791F,
-                              "Z": 1.4901161E-10F
+                              "X": -0F,
+                              "Y": 0.0045237914F,
+                              "Z": -1.0244548E-10F
                             },
                             "_localScale": {
-                              "X": 1.0000004F,
-                              "Y": 1.0000002F,
+                              "X": 1.0000001F,
+                              "Y": 1.0000005F,
                               "Z": 1.0000002F
                             },
                             "_localRotation": {
-                              "X": -0.47003844F,
-                              "Y": -0.8803122F,
-                              "Z": -0.06336426F,
-                              "W": -0.009961842F
+                              "X": 0.47003832F,
+                              "Y": -0.88031226F,
+                              "Z": 0.06336418F,
+                              "W": -0.009961973F
                             }
                           },
                           "Components": [
@@ -472,10 +452,11 @@
                           ],
                           "Children": [
                             {
-                              "$id": 27,
+                              "$id": 25,
                               "Name": "Bip001 L Toe0",
                               "AssetPath": "",
-                              "Identifier": "d4fc914a-8526-4338-b85a-087cc3d510a0",
+                              "Identifier": "a8c026d1-57e2-46f7-a44d-e63b368e887f",
+                              "SourceIdentifier": "7b3745c1-df1b-4e4d-b043-b0a93d71a541",
                               "Static": 0B,
                               "Enabled": 1B,
                               "EnabledInHierarchy": 1B,
@@ -483,23 +464,23 @@
                               "LayerIndex": 0,
                               "HideFlags": 0,
                               "Transform": {
-                                "$id": 28,
+                                "$id": 26,
                                 "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                 "_localPosition": {
-                                  "X": 1.862645E-10F,
+                                  "X": 1.5133991E-11F,
                                   "Y": 0.001667172F,
-                                  "Z": -1.4901161E-10F
+                                  "Z": 7.5085924E-11F
                                 },
                                 "_localScale": {
-                                  "X": 1F,
-                                  "Y": 1.0000001F,
-                                  "Z": 0.99999994F
+                                  "X": 0.9999999F,
+                                  "Y": 0.9999999F,
+                                  "Z": 1F
                                 },
                                 "_localRotation": {
-                                  "X": 1.2026545E-06F,
-                                  "Y": 2.5716776E-07F,
-                                  "Z": 0.91687673F,
-                                  "W": 0.3991704F
+                                  "X": -1.212285E-06F,
+                                  "Y": 2.7016824E-07F,
+                                  "Z": -0.9168768F,
+                                  "W": 0.39917028F
                                 }
                               },
                               "Components": [
@@ -507,10 +488,50 @@
                               ],
                               "Children": [
                                 {
-                                  "$id": 29,
+                                  "$id": 27,
                                   "Name": "Bip001 L Toe0Nub",
                                   "AssetPath": "",
-                                  "Identifier": "c5ba0d6f-3cf4-4f19-8e0b-6749ec4193b3",
+                                  "Identifier": "c91cd792-a933-437f-9965-84fe8def4d8f",
+                                  "SourceIdentifier": "326928c2-2ab3-4467-8815-8a4ab98a229b",
+                                  "Static": 0B,
+                                  "Enabled": 1B,
+                                  "EnabledInHierarchy": 1B,
+                                  "TagIndex": 0,
+                                  "LayerIndex": 0,
+                                  "HideFlags": 0,
+                                  "Transform": {
+                                    "$id": 28,
+                                    "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+                                    "_localPosition": {
+                                      "X": -0.0010730294F,
+                                      "Y": -1.4901161E-10F,
+                                      "Z": 1.4901161E-10F
+                                    },
+                                    "_localScale": {
+                                      "X": -0.9999999F,
+                                      "Y": -0.9999999F,
+                                      "Z": -0.9999999F
+                                    },
+                                    "_localRotation": {
+                                      "X": 3.7252232E-09F,
+                                      "Y": 5.293956E-23F,
+                                      "Z": -1F,
+                                      "W": 7.54979E-08F
+                                    }
+                                  },
+                                  "Components": [
+
+                                  ],
+                                  "Children": [
+
+                                  ]
+                                },
+                                {
+                                  "$id": 29,
+                                  "Name": "Bip001 L Toe0_end",
+                                  "AssetPath": "",
+                                  "Identifier": "f8ade27a-6fdc-4715-a461-45ee6501fdd2",
+                                  "SourceIdentifier": "5529febf-9361-4000-8458-3213163ee1c7",
                                   "Static": 0B,
                                   "Enabled": 1B,
                                   "EnabledInHierarchy": 1B,
@@ -521,47 +542,9 @@
                                     "$id": 30,
                                     "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                     "_localPosition": {
-                                      "X": 0.0010730294F,
-                                      "Y": -1.4901161E-10F,
-                                      "Z": -1.4901161E-10F
-                                    },
-                                    "_localScale": {
-                                      "X": -0.9999999F,
-                                      "Y": 0.9999999F,
-                                      "Z": 0.9999999F
-                                    },
-                                    "_localRotation": {
-                                      "X": -7.54979E-08F,
-                                      "Y": -1F,
-                                      "Z": 7.940934E-23F,
-                                      "W": -3.7252237E-09F
-                                    }
-                                  },
-                                  "Components": [
-
-                                  ],
-                                  "Children": [
-
-                                  ]
-                                },
-                                {
-                                  "$id": 31,
-                                  "Name": "Bip001 L Toe0_end",
-                                  "AssetPath": "",
-                                  "Identifier": "5995768c-9f09-4cf3-90fb-f0e9b8b869da",
-                                  "Static": 0B,
-                                  "Enabled": 1B,
-                                  "EnabledInHierarchy": 1B,
-                                  "TagIndex": 0,
-                                  "LayerIndex": 0,
-                                  "HideFlags": 0,
-                                  "Transform": {
-                                    "$id": 32,
-                                    "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-                                    "_localPosition": {
-                                      "X": 0F,
+                                      "X": -0F,
                                       "Y": 0.0016671725F,
-                                      "Z": -0F
+                                      "Z": 0F
                                     },
                                     "_localScale": {
                                       "X": 1F,
@@ -591,10 +574,11 @@
                   ]
                 },
                 {
-                  "$id": 33,
+                  "$id": 31,
                   "Name": "Bip001 R Thigh",
                   "AssetPath": "",
-                  "Identifier": "5bbfc39e-9251-416f-85bd-c20772ec85c7",
+                  "Identifier": "c5ba9e1c-0f21-4991-b88f-edb4833b7ae8",
+                  "SourceIdentifier": "76503dc3-cf19-498c-b25f-092099a96d08",
                   "Static": 0B,
                   "Enabled": 1B,
                   "EnabledInHierarchy": 1B,
@@ -602,23 +586,23 @@
                   "LayerIndex": 0,
                   "HideFlags": 0,
                   "Transform": {
-                    "$id": 34,
+                    "$id": 32,
                     "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                     "_localPosition": {
-                      "X": -4.172325E-09F,
-                      "Y": -2.3841857E-09F,
-                      "Z": -0.0009047581F
+                      "X": -5.621814E-12F,
+                      "Y": -4.682534E-10F,
+                      "Z": 0.00090475805F
                     },
                     "_localScale": {
-                      "X": 0.99999994F,
+                      "X": 1.0000001F,
                       "Y": 1F,
-                      "Z": 1.0000001F
+                      "Z": 0.99999976F
                     },
                     "_localRotation": {
-                      "X": -0.9432623F,
-                      "Y": 0.306729F,
-                      "Z": 0.0685186F,
-                      "W": 0.10713929F
+                      "X": 0.9432622F,
+                      "Y": 0.30672926F,
+                      "Z": -0.068518594F,
+                      "W": 0.107139274F
                     }
                   },
                   "Components": [
@@ -626,10 +610,11 @@
                   ],
                   "Children": [
                     {
-                      "$id": 35,
+                      "$id": 33,
                       "Name": "Bip001 R Calf",
                       "AssetPath": "",
-                      "Identifier": "c1b6e3ac-c96a-4387-853e-1f57387a08ed",
+                      "Identifier": "d3735c70-e60d-4778-a84e-f3054ccda59e",
+                      "SourceIdentifier": "f98ffb1c-35d0-4b1f-998e-61c7c8e6d371",
                       "Static": 0B,
                       "Enabled": 1B,
                       "EnabledInHierarchy": 1B,
@@ -637,22 +622,22 @@
                       "LayerIndex": 0,
                       "HideFlags": 0,
                       "Transform": {
-                        "$id": 36,
+                        "$id": 34,
                         "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                         "_localPosition": {
-                          "X": 1.4901161E-10F,
+                          "X": -6.519258E-11F,
                           "Y": 0.004695695F,
-                          "Z": -0F
+                          "Z": -4.6566128E-12F
                         },
                         "_localScale": {
-                          "X": 1.0000001F,
+                          "X": 1F,
                           "Y": 1.0000001F,
-                          "Z": 1.0000001F
+                          "Z": 1F
                         },
                         "_localRotation": {
-                          "X": 9.874427E-08F,
-                          "Y": -5.165085E-07F,
-                          "Z": 0.19454968F,
+                          "X": -8.640129E-08F,
+                          "Y": -5.022668E-07F,
+                          "Z": -0.19454966F,
                           "W": 0.98089266F
                         }
                       },
@@ -661,10 +646,11 @@
                       ],
                       "Children": [
                         {
-                          "$id": 37,
+                          "$id": 35,
                           "Name": "Bip001 R Foot",
                           "AssetPath": "",
-                          "Identifier": "8993757f-3f98-4969-b9e1-d449a88e5062",
+                          "Identifier": "27d76ed2-dcef-4bc6-a14b-63e90d4454a2",
+                          "SourceIdentifier": "a0ca1a7d-f17d-4afd-9a8e-d44de767a463",
                           "Static": 0B,
                           "Enabled": 1B,
                           "EnabledInHierarchy": 1B,
@@ -672,23 +658,23 @@
                           "LayerIndex": 0,
                           "HideFlags": 0,
                           "Transform": {
-                            "$id": 38,
+                            "$id": 36,
                             "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                             "_localPosition": {
-                              "X": -2.9802322E-10F,
-                              "Y": 0.0045237923F,
-                              "Z": -2.9802322E-10F
+                              "X": -1.8626451E-11F,
+                              "Y": 0.0045237937F,
+                              "Z": 1.4901161E-10F
                             },
                             "_localScale": {
-                              "X": 1.0000001F,
-                              "Y": 1.0000004F,
+                              "X": 0.9999997F,
+                              "Y": 0.99999994F,
                               "Z": 0.99999994F
                             },
                             "_localRotation": {
-                              "X": -0.4700387F,
-                              "Y": -0.8803121F,
-                              "Z": 0.06336479F,
-                              "W": 0.009959028F
+                              "X": 0.4700386F,
+                              "Y": -0.88031214F,
+                              "Z": -0.06336498F,
+                              "W": 0.00995919F
                             }
                           },
                           "Components": [
@@ -696,10 +682,11 @@
                           ],
                           "Children": [
                             {
-                              "$id": 39,
+                              "$id": 37,
                               "Name": "Bip001 R Toe0",
                               "AssetPath": "",
-                              "Identifier": "aecf2399-f660-4de5-ac91-9f284dffd4ed",
+                              "Identifier": "02c19409-2cc9-4c71-bbe3-c4f964839bff",
+                              "SourceIdentifier": "0217d510-4f35-480b-b149-5b27af315197",
                               "Static": 0B,
                               "Enabled": 1B,
                               "EnabledInHierarchy": 1B,
@@ -707,22 +694,22 @@
                               "LayerIndex": 0,
                               "HideFlags": 0,
                               "Transform": {
-                                "$id": 40,
+                                "$id": 38,
                                 "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                 "_localPosition": {
-                                  "X": 2.2351741E-10F,
-                                  "Y": 0.0016671725F,
-                                  "Z": -4.4703483E-10F
+                                  "X": -9.429641E-11F,
+                                  "Y": 0.0016671722F,
+                                  "Z": 2.6067728E-11F
                                 },
                                 "_localScale": {
-                                  "X": 1F,
-                                  "Y": 0.9999999F,
-                                  "Z": 0.9999999F
+                                  "X": 1.0000002F,
+                                  "Y": 1F,
+                                  "Z": 1.0000001F
                                 },
                                 "_localRotation": {
-                                  "X": 9.934091E-07F,
-                                  "Y": 4.123655E-07F,
-                                  "Z": 0.91687655F,
+                                  "X": -9.576294E-07F,
+                                  "Y": 4.2250366E-07F,
+                                  "Z": -0.91687655F,
                                   "W": 0.39917088F
                                 }
                               },
@@ -731,10 +718,50 @@
                               ],
                               "Children": [
                                 {
-                                  "$id": 41,
+                                  "$id": 39,
                                   "Name": "Bip001 R Toe0Nub",
                                   "AssetPath": "",
-                                  "Identifier": "91cb4607-71c3-42fc-8ff9-f780a0c822b7",
+                                  "Identifier": "e1b80794-1157-4326-89ec-42b545dce416",
+                                  "SourceIdentifier": "e668043f-e540-48c2-bcbe-153c069cea82",
+                                  "Static": 0B,
+                                  "Enabled": 1B,
+                                  "EnabledInHierarchy": 1B,
+                                  "TagIndex": 0,
+                                  "LayerIndex": 0,
+                                  "HideFlags": 0,
+                                  "Transform": {
+                                    "$id": 40,
+                                    "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+                                    "_localPosition": {
+                                      "X": -0.0010730296F,
+                                      "Y": 0F,
+                                      "Z": 1.4901161E-10F
+                                    },
+                                    "_localScale": {
+                                      "X": 1F,
+                                      "Y": 1F,
+                                      "Z": 1F
+                                    },
+                                    "_localRotation": {
+                                      "X": 0F,
+                                      "Y": 7.450383E-09F,
+                                      "Z": -2.842171E-14F,
+                                      "W": 1F
+                                    }
+                                  },
+                                  "Components": [
+
+                                  ],
+                                  "Children": [
+
+                                  ]
+                                },
+                                {
+                                  "$id": 41,
+                                  "Name": "Bip001 R Toe0_end",
+                                  "AssetPath": "",
+                                  "Identifier": "5d41c46c-653e-4110-85a0-da94ec219f19",
+                                  "SourceIdentifier": "8dc0cb85-7d2c-4928-9153-95ab4c1bdd82",
                                   "Static": 0B,
                                   "Enabled": 1B,
                                   "EnabledInHierarchy": 1B,
@@ -745,47 +772,9 @@
                                     "$id": 42,
                                     "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                     "_localPosition": {
-                                      "X": 0.0010730296F,
-                                      "Y": 0F,
-                                      "Z": -1.4901161E-10F
-                                    },
-                                    "_localScale": {
-                                      "X": 1F,
-                                      "Y": 1F,
-                                      "Z": 1F
-                                    },
-                                    "_localRotation": {
                                       "X": -0F,
-                                      "Y": 7.450383E-09F,
-                                      "Z": 2.842171E-14F,
-                                      "W": 1F
-                                    }
-                                  },
-                                  "Components": [
-
-                                  ],
-                                  "Children": [
-
-                                  ]
-                                },
-                                {
-                                  "$id": 43,
-                                  "Name": "Bip001 R Toe0_end",
-                                  "AssetPath": "",
-                                  "Identifier": "ca010bc9-e78a-454c-b08d-2b8e47e1790c",
-                                  "Static": 0B,
-                                  "Enabled": 1B,
-                                  "EnabledInHierarchy": 1B,
-                                  "TagIndex": 0,
-                                  "LayerIndex": 0,
-                                  "HideFlags": 0,
-                                  "Transform": {
-                                    "$id": 44,
-                                    "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-                                    "_localPosition": {
-                                      "X": 0F,
                                       "Y": 0.0016671723F,
-                                      "Z": -0F
+                                      "Z": 0F
                                     },
                                     "_localScale": {
                                       "X": 1F,
@@ -815,10 +804,11 @@
                   ]
                 },
                 {
-                  "$id": 45,
+                  "$id": 43,
                   "Name": "Bip001 Spine",
                   "AssetPath": "",
-                  "Identifier": "36685d76-24ab-41fc-a996-e5d0eacbbe54",
+                  "Identifier": "518a3c1f-79da-4aca-acbf-62ae9d1ed662",
+                  "SourceIdentifier": "693e8e27-cf06-43c4-83bb-601fbc4dc7af",
                   "Static": 0B,
                   "Enabled": 1B,
                   "EnabledInHierarchy": 1B,
@@ -826,12 +816,12 @@
                   "LayerIndex": 0,
                   "HideFlags": 0,
                   "Transform": {
-                    "$id": 46,
+                    "$id": 44,
                     "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                     "_localPosition": {
-                      "X": 0.00064495025F,
-                      "Y": 0.0006687653F,
-                      "Z": -1.3818316E-09F
+                      "X": -0.00064495375F,
+                      "Y": 0.00066876604F,
+                      "Z": 1.3818362E-09F
                     },
                     "_localScale": {
                       "X": 0.9999999F,
@@ -839,9 +829,9 @@
                       "Z": 1F
                     },
                     "_localRotation": {
-                      "X": -7.486783E-08F,
-                      "Y": 1.3888565E-06F,
-                      "Z": -0.519847F,
+                      "X": 7.4867565E-08F,
+                      "Y": 1.3888568E-06F,
+                      "Z": 0.519847F,
                       "W": 0.85425943F
                     }
                   },
@@ -850,10 +840,11 @@
                   ],
                   "Children": [
                     {
-                      "$id": 47,
-                      "Name": "LockBone",
+                      "$id": 45,
+                      "Name": "Bip001 Spine1",
                       "AssetPath": "",
-                      "Identifier": "60de4d4a-80e7-4d3a-8efb-d7b98b370eeb",
+                      "Identifier": "b2554d9a-5ea7-42ac-9bbe-dd1e9fe9433b",
+                      "SourceIdentifier": "6bf21b43-97a3-4772-932d-75504b5180b1",
                       "Static": 0B,
                       "Enabled": 1B,
                       "EnabledInHierarchy": 1B,
@@ -861,12 +852,12 @@
                       "LayerIndex": 0,
                       "HideFlags": 0,
                       "Transform": {
-                        "$id": 48,
+                        "$id": 46,
                         "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                         "_localPosition": {
-                          "X": -1.4901161E-10F,
-                          "Y": -2.2351741E-10F,
-                          "Z": 7.105427E-17F
+                          "X": -3.3527203E-10F,
+                          "Y": 0.0011703813F,
+                          "Z": 3.2684964E-15F
                         },
                         "_localScale": {
                           "X": 1F,
@@ -874,47 +865,9 @@
                           "Z": 1F
                         },
                         "_localRotation": {
-                          "X": -0.70710665F,
-                          "Y": -0.7071069F,
-                          "Z": -5.3385058E-08F,
-                          "W": -5.3385094E-08F
-                        }
-                      },
-                      "Components": [
-
-                      ],
-                      "Children": [
-
-                      ]
-                    },
-                    {
-                      "$id": 49,
-                      "Name": "Bip001 Spine1",
-                      "AssetPath": "",
-                      "Identifier": "64e10f09-80d8-4925-b8e0-0d0493083ba7",
-                      "Static": 0B,
-                      "Enabled": 1B,
-                      "EnabledInHierarchy": 1B,
-                      "TagIndex": 0,
-                      "LayerIndex": 0,
-                      "HideFlags": 0,
-                      "Transform": {
-                        "$id": 50,
-                        "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-                        "_localPosition": {
-                          "X": 5.9604643E-10F,
-                          "Y": 0.00117038F,
-                          "Z": -4.5474734E-15F
-                        },
-                        "_localScale": {
-                          "X": 1F,
-                          "Y": 1.0000001F,
-                          "Z": 1.0000001F
-                        },
-                        "_localRotation": {
-                          "X": 5.400611E-07F,
-                          "Y": 1.9273433E-08F,
-                          "Z": -0.20363548F,
+                          "X": -5.400608E-07F,
+                          "Y": 1.927339E-08F,
+                          "Z": 0.20363545F,
                           "W": 0.97904676F
                         }
                       },
@@ -923,10 +876,11 @@
                       ],
                       "Children": [
                         {
-                          "$id": 51,
+                          "$id": 47,
                           "Name": "Bip001 Spine2",
                           "AssetPath": "",
-                          "Identifier": "4b7822c4-636a-4657-8f51-af8966e958ac",
+                          "Identifier": "60690103-c6db-49e8-ae06-2896b5ab63e1",
+                          "SourceIdentifier": "7abe2ba6-a762-4b0a-bf8e-6f2c91bd2b5c",
                           "Static": 0B,
                           "Enabled": 1B,
                           "EnabledInHierarchy": 1B,
@@ -934,22 +888,22 @@
                           "LayerIndex": 0,
                           "HideFlags": 0,
                           "Transform": {
-                            "$id": 52,
+                            "$id": 48,
                             "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                             "_localPosition": {
-                              "X": -1.1920929E-09F,
-                              "Y": 0.0022523121F,
-                              "Z": -6.82121E-15F
+                              "X": 2.2353316E-10F,
+                              "Y": 0.0022523098F,
+                              "Z": -3.3040237E-15F
                             },
                             "_localScale": {
-                              "X": 0.9999999F,
-                              "Y": 1F,
+                              "X": 0.99999994F,
+                              "Y": 1.0000002F,
                               "Z": 1F
                             },
                             "_localRotation": {
-                              "X": 1.1171403E-06F,
-                              "Y": 7.273213E-08F,
-                              "Z": -0.38450506F,
+                              "X": -1.11714E-06F,
+                              "Y": 7.273176E-08F,
+                              "Z": 0.38450512F,
                               "W": 0.9231229F
                             }
                           },
@@ -958,10 +912,11 @@
                           ],
                           "Children": [
                             {
-                              "$id": 53,
+                              "$id": 49,
                               "Name": "Bip001 L Clavicle",
                               "AssetPath": "",
-                              "Identifier": "4a013327-ae2a-42e6-b27c-c57c2bc71355",
+                              "Identifier": "1efa01ce-56e1-497a-b69e-36bb16c8683b",
+                              "SourceIdentifier": "7e1c894a-9ce0-408c-ae23-c4d2d7e8252c",
                               "Static": 0B,
                               "Enabled": 1B,
                               "EnabledInHierarchy": 1B,
@@ -969,23 +924,23 @@
                               "LayerIndex": 0,
                               "HideFlags": 0,
                               "Transform": {
-                                "$id": 54,
+                                "$id": 50,
                                 "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                 "_localPosition": {
-                                  "X": -0.00023840308F,
-                                  "Y": 0.0029682864F,
-                                  "Z": 0.000838486F
+                                  "X": 0.00023840577F,
+                                  "Y": 0.002968288F,
+                                  "Z": -0.00083848624F
                                 },
                                 "_localScale": {
-                                  "X": 1.0000002F,
-                                  "Y": 1.0000001F,
+                                  "X": 1F,
+                                  "Y": 1.0000002F,
                                   "Z": 1F
                                 },
                                 "_localRotation": {
-                                  "X": 0.13499337F,
-                                  "Y": 0.63422674F,
-                                  "Z": 0.75293255F,
-                                  "W": -0.112364784F
+                                  "X": -0.1349934F,
+                                  "Y": 0.6342268F,
+                                  "Z": -0.7529325F,
+                                  "W": -0.11236474F
                                 }
                               },
                               "Components": [
@@ -993,10 +948,11 @@
                               ],
                               "Children": [
                                 {
-                                  "$id": 55,
+                                  "$id": 51,
                                   "Name": "Bip001 L UpperArm",
                                   "AssetPath": "",
-                                  "Identifier": "ad33a0e1-e991-48bb-8fcd-5eee17b7d956",
+                                  "Identifier": "7c51d4dd-823d-400f-b6e9-fb6cf5a892fc",
+                                  "SourceIdentifier": "bb9b4b46-a656-44d9-862d-ce87d2c91063",
                                   "Static": 0B,
                                   "Enabled": 1B,
                                   "EnabledInHierarchy": 1B,
@@ -1004,22 +960,22 @@
                                   "LayerIndex": 0,
                                   "HideFlags": 0,
                                   "Transform": {
-                                    "$id": 56,
+                                    "$id": 52,
                                     "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                     "_localPosition": {
-                                      "X": -1.1920929E-09F,
-                                      "Y": 0.0018687602F,
-                                      "Z": 5.9604643E-10F
+                                      "X": 8.5681673E-10F,
+                                      "Y": 0.0018687606F,
+                                      "Z": 2.9802322E-10F
                                     },
                                     "_localScale": {
-                                      "X": 0.9999998F,
-                                      "Y": 0.9999997F,
-                                      "Z": 0.9999997F
+                                      "X": 1.0000001F,
+                                      "Y": 0.99999994F,
+                                      "Z": 0.9999999F
                                     },
                                     "_localRotation": {
-                                      "X": -0.22846279F,
+                                      "X": 0.22846273F,
                                       "Y": 0.52749276F,
-                                      "Z": 0.35575256F,
+                                      "Z": -0.3557526F,
                                       "W": 0.7368828F
                                     }
                                   },
@@ -1028,10 +984,11 @@
                                   ],
                                   "Children": [
                                     {
-                                      "$id": 57,
+                                      "$id": 53,
                                       "Name": "Bip001 L Forearm",
                                       "AssetPath": "",
-                                      "Identifier": "aada63e8-de0c-403c-9d65-cea96b19af07",
+                                      "Identifier": "58d5fab9-2d0a-403e-95aa-5a55eeaeda55",
+                                      "SourceIdentifier": "11844538-af7d-4f82-9970-7a0981b64adf",
                                       "Static": 0B,
                                       "Enabled": 1B,
                                       "EnabledInHierarchy": 1B,
@@ -1039,22 +996,22 @@
                                       "LayerIndex": 0,
                                       "HideFlags": 0,
                                       "Transform": {
-                                        "$id": 58,
+                                        "$id": 54,
                                         "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                         "_localPosition": {
-                                          "X": -2.9802322E-10F,
-                                          "Y": 0.0056107887F,
-                                          "Z": 5.9604643E-10F
+                                          "X": 3.4458936E-10F,
+                                          "Y": 0.0056107896F,
+                                          "Z": -2.2351741E-10F
                                         },
                                         "_localScale": {
-                                          "X": 1.0000001F,
-                                          "Y": 1F,
-                                          "Z": 0.99999994F
+                                          "X": 0.9999997F,
+                                          "Y": 0.9999997F,
+                                          "Z": 0.99999976F
                                         },
                                         "_localRotation": {
-                                          "X": 1.6318029E-07F,
-                                          "Y": -1.5998066E-07F,
-                                          "Z": 0.48732546F,
+                                          "X": -1.5838091E-07F,
+                                          "Y": -1.15852714E-07F,
+                                          "Z": -0.4873255F,
                                           "W": 0.8732204F
                                         }
                                       },
@@ -1063,10 +1020,11 @@
                                       ],
                                       "Children": [
                                         {
-                                          "$id": 59,
+                                          "$id": 55,
                                           "Name": "Bip001 L Forearm_end",
                                           "AssetPath": "",
-                                          "Identifier": "7affbb12-d391-4637-8bca-4d092174d4dd",
+                                          "Identifier": "fa41bc51-d875-49b8-a025-01afb86e1c50",
+                                          "SourceIdentifier": "9e4979fd-402e-44d8-9b38-adf6bd8c997d",
                                           "Static": 0B,
                                           "Enabled": 1B,
                                           "EnabledInHierarchy": 1B,
@@ -1074,12 +1032,12 @@
                                           "LayerIndex": 0,
                                           "HideFlags": 0,
                                           "Transform": {
-                                            "$id": 60,
+                                            "$id": 56,
                                             "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                             "_localPosition": {
-                                              "X": 0F,
+                                              "X": -0F,
                                               "Y": 0.013701488F,
-                                              "Z": -0F
+                                              "Z": 0F
                                             },
                                             "_localScale": {
                                               "X": 1F,
@@ -1107,10 +1065,11 @@
                               ]
                             },
                             {
-                              "$id": 61,
+                              "$id": 57,
                               "Name": "Bip001 Neck",
                               "AssetPath": "",
-                              "Identifier": "e5ad0cce-a635-4d77-94e5-2a8bb00d27f9",
+                              "Identifier": "2df6777a-1e4f-4b1e-a11b-1779cbac3bc6",
+                              "SourceIdentifier": "92e9cf83-2c82-479d-a889-9a12a2cbb7dc",
                               "Static": 0B,
                               "Enabled": 1B,
                               "EnabledInHierarchy": 1B,
@@ -1118,22 +1077,22 @@
                               "LayerIndex": 0,
                               "HideFlags": 0,
                               "Transform": {
-                                "$id": 62,
+                                "$id": 58,
                                 "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                 "_localPosition": {
-                                  "X": 0.0004768002F,
-                                  "Y": 0.0042510456F,
-                                  "Z": 1.7012962E-09F
+                                  "X": -0.00047679766F,
+                                  "Y": 0.004251047F,
+                                  "Z": -1.7012911E-09F
                                 },
                                 "_localScale": {
-                                  "X": 1F,
-                                  "Y": 1F,
-                                  "Z": 1.0000001F
+                                  "X": 1.0000002F,
+                                  "Y": 1.0000001F,
+                                  "Z": 1F
                                 },
                                 "_localRotation": {
-                                  "X": 3.8042796E-07F,
-                                  "Y": -1.0133075E-07F,
-                                  "Z": -0.15629625F,
+                                  "X": -3.8042793E-07F,
+                                  "Y": -1.0133084E-07F,
+                                  "Z": 0.15629622F,
                                   "W": 0.98771024F
                                 }
                               },
@@ -1142,10 +1101,11 @@
                               ],
                               "Children": [
                                 {
-                                  "$id": 63,
+                                  "$id": 59,
                                   "Name": "Bip001 Head",
                                   "AssetPath": "",
-                                  "Identifier": "f92cf474-bd70-43bd-854b-f47f54633058",
+                                  "Identifier": "240859f4-4ebb-4646-85ce-c192ffca5cdd",
+                                  "SourceIdentifier": "e8edb463-b58f-48d2-ac69-6716e29bbfe6",
                                   "Static": 0B,
                                   "Enabled": 1B,
                                   "EnabledInHierarchy": 1B,
@@ -1153,22 +1113,22 @@
                                   "LayerIndex": 0,
                                   "HideFlags": 0,
                                   "Transform": {
-                                    "$id": 64,
+                                    "$id": 60,
                                     "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                     "_localPosition": {
-                                      "X": -1.1920929E-09F,
-                                      "Y": 0.0010748617F,
-                                      "Z": -9.094947E-15F
+                                      "X": -7.443729E-11F,
+                                      "Y": 0.0010748624F,
+                                      "Z": 3.410605E-15F
                                     },
                                     "_localScale": {
-                                      "X": 1F,
+                                      "X": 0.9999998F,
                                       "Y": 1F,
                                       "Z": 1F
                                     },
                                     "_localRotation": {
-                                      "X": -0.054815233F,
+                                      "X": 0.05481524F,
                                       "Y": -0.06601179F,
-                                      "Z": -0.08599469F,
+                                      "Z": 0.08599469F,
                                       "W": 0.9925939F
                                     }
                                   },
@@ -1177,10 +1137,11 @@
                                   ],
                                   "Children": [
                                     {
-                                      "$id": 65,
+                                      "$id": 61,
                                       "Name": "Bip001 HeadNub",
                                       "AssetPath": "",
-                                      "Identifier": "625e1350-e2c6-4688-8675-4bcc704003ed",
+                                      "Identifier": "ea2466b7-ad0b-4784-9d49-cae3d7e4d256",
+                                      "SourceIdentifier": "431acc14-f208-4406-b913-e134e9f70005",
                                       "Static": 0B,
                                       "Enabled": 1B,
                                       "EnabledInHierarchy": 1B,
@@ -1188,12 +1149,12 @@
                                       "LayerIndex": 0,
                                       "HideFlags": 0,
                                       "Transform": {
-                                        "$id": 66,
+                                        "$id": 62,
                                         "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                         "_localPosition": {
-                                          "X": 2.980232E-09F,
+                                          "X": -2.980232E-09F,
                                           "Y": 0.0017068865F,
-                                          "Z": -2.9802322E-10F
+                                          "Z": 2.9802322E-10F
                                         },
                                         "_localScale": {
                                           "X": 1F,
@@ -1201,9 +1162,9 @@
                                           "Z": 1.0000001F
                                         },
                                         "_localRotation": {
-                                          "X": -0.70710665F,
+                                          "X": 0.70710665F,
                                           "Y": -0.7071069F,
-                                          "Z": -5.07509E-08F,
+                                          "Z": 5.07509E-08F,
                                           "W": -5.6019246E-08F
                                         }
                                       },
@@ -1215,10 +1176,88 @@
                                       ]
                                     },
                                     {
-                                      "$id": 67,
-                                      "Name": "FaceShadowPoint",
+                                      "$id": 63,
+                                      "Name": "Claymore_Head_Core",
                                       "AssetPath": "",
-                                      "Identifier": "f6a40b15-b305-48ca-a2b0-b704f94faa79",
+                                      "Identifier": "a268aa62-0cbb-4346-bb47-363462014265",
+                                      "SourceIdentifier": "cae699c4-9870-4137-9861-2a047eb44153",
+                                      "Static": 0B,
+                                      "Enabled": 1B,
+                                      "EnabledInHierarchy": 1B,
+                                      "TagIndex": 0,
+                                      "LayerIndex": 0,
+                                      "HideFlags": 0,
+                                      "Transform": {
+                                        "$id": 64,
+                                        "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+                                        "_localPosition": {
+                                          "X": -1.6069107E-05F,
+                                          "Y": 0.002513416F,
+                                          "Z": -0.00024632883F
+                                        },
+                                        "_localScale": {
+                                          "X": 0.9999999F,
+                                          "Y": 0.9999998F,
+                                          "Z": 0.9999997F
+                                        },
+                                        "_localRotation": {
+                                          "X": -0.028098585F,
+                                          "Y": -0.99591595F,
+                                          "Z": 0.0508813F,
+                                          "W": 0.069087505F
+                                        }
+                                      },
+                                      "Components": [
+
+                                      ],
+                                      "Children": [
+                                        {
+                                          "$id": 65,
+                                          "Name": "Claymore_Head_Core_end",
+                                          "AssetPath": "",
+                                          "Identifier": "bbc0367e-62c3-4e7b-84e6-ec6af23f91c5",
+                                          "SourceIdentifier": "0ed27441-8d2f-441f-92e2-2575d43af52e",
+                                          "Static": 0B,
+                                          "Enabled": 1B,
+                                          "EnabledInHierarchy": 1B,
+                                          "TagIndex": 0,
+                                          "LayerIndex": 0,
+                                          "HideFlags": 0,
+                                          "Transform": {
+                                            "$id": 66,
+                                            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+                                            "_localPosition": {
+                                              "X": -0F,
+                                              "Y": 0.001102656F,
+                                              "Z": 0F
+                                            },
+                                            "_localScale": {
+                                              "X": 1F,
+                                              "Y": 1F,
+                                              "Z": 1F
+                                            },
+                                            "_localRotation": {
+                                              "X": 0F,
+                                              "Y": 0F,
+                                              "Z": 0F,
+                                              "W": 1F
+                                            }
+                                          },
+                                          "Components": [
+
+                                          ],
+                                          "Children": [
+
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "$id": 67,
+                                      "Name": "Claymore_Head_Shell01",
+                                      "AssetPath": "",
+                                      "Identifier": "1abdf789-140c-4ada-aebd-424af4ae52f4",
+                                      "SourceIdentifier": "8301d5cd-1b71-4f5f-9dba-506051718ebc",
                                       "Static": 0B,
                                       "Enabled": 1B,
                                       "EnabledInHierarchy": 1B,
@@ -1229,9 +1268,317 @@
                                         "$id": 68,
                                         "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                         "_localPosition": {
-                                          "X": 1.490116E-09F,
+                                          "X": 0.00046844123F,
+                                          "Y": -3.1939475E-05F,
+                                          "Z": 0.00060014654F
+                                        },
+                                        "_localScale": {
+                                          "X": 1F,
+                                          "Y": 0.9999998F,
+                                          "Z": 0.9999999F
+                                        },
+                                        "_localRotation": {
+                                          "X": 0.27532524F,
+                                          "Y": 0.26880372F,
+                                          "Z": -0.16641137F,
+                                          "W": 0.90788096F
+                                        }
+                                      },
+                                      "Components": [
+
+                                      ],
+                                      "Children": [
+                                        {
+                                          "$id": 69,
+                                          "Name": "Claymore_Head_Shell01_end",
+                                          "AssetPath": "",
+                                          "Identifier": "29c8fcd4-f6df-491e-a529-6003bfa768e2",
+                                          "SourceIdentifier": "a195499f-c845-4865-9092-21043edfeecb",
+                                          "Static": 0B,
+                                          "Enabled": 1B,
+                                          "EnabledInHierarchy": 1B,
+                                          "TagIndex": 0,
+                                          "LayerIndex": 0,
+                                          "HideFlags": 0,
+                                          "Transform": {
+                                            "$id": 70,
+                                            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+                                            "_localPosition": {
+                                              "X": -0F,
+                                              "Y": 0.001102656F,
+                                              "Z": 0F
+                                            },
+                                            "_localScale": {
+                                              "X": 1F,
+                                              "Y": 1F,
+                                              "Z": 1F
+                                            },
+                                            "_localRotation": {
+                                              "X": 0F,
+                                              "Y": 0F,
+                                              "Z": 0F,
+                                              "W": 1F
+                                            }
+                                          },
+                                          "Components": [
+
+                                          ],
+                                          "Children": [
+
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "$id": 71,
+                                      "Name": "Claymore_Head_Shell02",
+                                      "AssetPath": "",
+                                      "Identifier": "99e69787-945b-49da-92f4-07199b595061",
+                                      "SourceIdentifier": "8f322951-8499-4eed-b2e1-ac48f919e69b",
+                                      "Static": 0B,
+                                      "Enabled": 1B,
+                                      "EnabledInHierarchy": 1B,
+                                      "TagIndex": 0,
+                                      "LayerIndex": 0,
+                                      "HideFlags": 0,
+                                      "Transform": {
+                                        "$id": 72,
+                                        "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+                                        "_localPosition": {
+                                          "X": 0.0005080728F,
+                                          "Y": -0.000120320576F,
+                                          "Z": -0.00043935867F
+                                        },
+                                        "_localScale": {
+                                          "X": 1.0000004F,
+                                          "Y": 0.99999976F,
+                                          "Z": 1.0000001F
+                                        },
+                                        "_localRotation": {
+                                          "X": -0.20910938F,
+                                          "Y": -0.819967F,
+                                          "Z": 0.35270354F,
+                                          "W": -0.3994091F
+                                        }
+                                      },
+                                      "Components": [
+
+                                      ],
+                                      "Children": [
+                                        {
+                                          "$id": 73,
+                                          "Name": "Claymore_Head_Shell02_end",
+                                          "AssetPath": "",
+                                          "Identifier": "2f58f030-05e3-4664-87f8-9f9133aff1c2",
+                                          "SourceIdentifier": "5e943e10-7d05-4742-b730-a7dfe83bce50",
+                                          "Static": 0B,
+                                          "Enabled": 1B,
+                                          "EnabledInHierarchy": 1B,
+                                          "TagIndex": 0,
+                                          "LayerIndex": 0,
+                                          "HideFlags": 0,
+                                          "Transform": {
+                                            "$id": 74,
+                                            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+                                            "_localPosition": {
+                                              "X": -0F,
+                                              "Y": 0.0011026568F,
+                                              "Z": 0F
+                                            },
+                                            "_localScale": {
+                                              "X": 1F,
+                                              "Y": 1F,
+                                              "Z": 1F
+                                            },
+                                            "_localRotation": {
+                                              "X": 0F,
+                                              "Y": 0F,
+                                              "Z": 0F,
+                                              "W": 1F
+                                            }
+                                          },
+                                          "Components": [
+
+                                          ],
+                                          "Children": [
+
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "$id": 75,
+                                      "Name": "Claymore_Head_Shell03",
+                                      "AssetPath": "",
+                                      "Identifier": "c3f1026d-ac22-4c3a-8537-de68358ebd93",
+                                      "SourceIdentifier": "0e2896a4-5ecf-4b9d-b077-516b0a4b6a5b",
+                                      "Static": 0B,
+                                      "Enabled": 1B,
+                                      "EnabledInHierarchy": 1B,
+                                      "TagIndex": 0,
+                                      "LayerIndex": 0,
+                                      "HideFlags": 0,
+                                      "Transform": {
+                                        "$id": 76,
+                                        "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+                                        "_localPosition": {
+                                          "X": -0.00043561796F,
+                                          "Y": 1.6645197E-05F,
+                                          "Z": -0.00055402186F
+                                        },
+                                        "_localScale": {
+                                          "X": 1F,
+                                          "Y": 1F,
+                                          "Z": 1F
+                                        },
+                                        "_localRotation": {
+                                          "X": 0.081724785F,
+                                          "Y": -0.86540437F,
+                                          "Z": 0.43407238F,
+                                          "W": 0.23659568F
+                                        }
+                                      },
+                                      "Components": [
+
+                                      ],
+                                      "Children": [
+                                        {
+                                          "$id": 77,
+                                          "Name": "Claymore_Head_Shell03_end",
+                                          "AssetPath": "",
+                                          "Identifier": "fd73e4d6-6f74-4e12-82cf-6904744d33a9",
+                                          "SourceIdentifier": "0f591ea4-7f5a-4961-974b-6e6b84fa980b",
+                                          "Static": 0B,
+                                          "Enabled": 1B,
+                                          "EnabledInHierarchy": 1B,
+                                          "TagIndex": 0,
+                                          "LayerIndex": 0,
+                                          "HideFlags": 0,
+                                          "Transform": {
+                                            "$id": 78,
+                                            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+                                            "_localPosition": {
+                                              "X": -0F,
+                                              "Y": 0.0011026564F,
+                                              "Z": 0F
+                                            },
+                                            "_localScale": {
+                                              "X": 1F,
+                                              "Y": 1F,
+                                              "Z": 1F
+                                            },
+                                            "_localRotation": {
+                                              "X": 0F,
+                                              "Y": 0F,
+                                              "Z": 0F,
+                                              "W": 1F
+                                            }
+                                          },
+                                          "Components": [
+
+                                          ],
+                                          "Children": [
+
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "$id": 79,
+                                      "Name": "Claymore_Head_Shell04",
+                                      "AssetPath": "",
+                                      "Identifier": "a16f0421-c450-461f-bc4d-2ca63b9e1f3d",
+                                      "SourceIdentifier": "e26a8119-2db8-4dba-828a-629aa0a76139",
+                                      "Static": 0B,
+                                      "Enabled": 1B,
+                                      "EnabledInHierarchy": 1B,
+                                      "TagIndex": 0,
+                                      "LayerIndex": 0,
+                                      "HideFlags": 0,
+                                      "Transform": {
+                                        "$id": 80,
+                                        "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+                                        "_localPosition": {
+                                          "X": -0.00052482315F,
+                                          "Y": 0.00013591963F,
+                                          "Z": 0.0006395616F
+                                        },
+                                        "_localScale": {
+                                          "X": 0.9999998F,
+                                          "Y": 0.9999998F,
+                                          "Z": 0.9999997F
+                                        },
+                                        "_localRotation": {
+                                          "X": 0.30670834F,
+                                          "Y": -0.43080142F,
+                                          "Z": 0.13478391F,
+                                          "W": 0.83795786F
+                                        }
+                                      },
+                                      "Components": [
+
+                                      ],
+                                      "Children": [
+                                        {
+                                          "$id": 81,
+                                          "Name": "Claymore_Head_Shell04_end",
+                                          "AssetPath": "",
+                                          "Identifier": "3639c9c2-3eac-4c0c-8e20-94a23ddf472f",
+                                          "SourceIdentifier": "7eebcf3c-2712-471c-be02-6c5d591d8880",
+                                          "Static": 0B,
+                                          "Enabled": 1B,
+                                          "EnabledInHierarchy": 1B,
+                                          "TagIndex": 0,
+                                          "LayerIndex": 0,
+                                          "HideFlags": 0,
+                                          "Transform": {
+                                            "$id": 82,
+                                            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+                                            "_localPosition": {
+                                              "X": -0F,
+                                              "Y": 0.001102656F,
+                                              "Z": 0F
+                                            },
+                                            "_localScale": {
+                                              "X": 1F,
+                                              "Y": 1F,
+                                              "Z": 1F
+                                            },
+                                            "_localRotation": {
+                                              "X": 0F,
+                                              "Y": 0F,
+                                              "Z": 0F,
+                                              "W": 1F
+                                            }
+                                          },
+                                          "Components": [
+
+                                          ],
+                                          "Children": [
+
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "$id": 83,
+                                      "Name": "FaceShadowPoint",
+                                      "AssetPath": "",
+                                      "Identifier": "0ef366ef-7d38-4f00-928a-b1f5444a83a8",
+                                      "SourceIdentifier": "c5bdb87a-15fe-4ade-8fe3-fa70a6d2dc82",
+                                      "Static": 0B,
+                                      "Enabled": 1B,
+                                      "EnabledInHierarchy": 1B,
+                                      "TagIndex": 0,
+                                      "LayerIndex": 0,
+                                      "HideFlags": 0,
+                                      "Transform": {
+                                        "$id": 84,
+                                        "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+                                        "_localPosition": {
+                                          "X": -1.490116E-09F,
                                           "Y": -0.00059991225F,
-                                          "Z": -2.2351741E-10F
+                                          "Z": 2.2351741E-10F
                                         },
                                         "_localScale": {
                                           "X": 1F,
@@ -1239,9 +1586,9 @@
                                           "Z": 1.0000001F
                                         },
                                         "_localRotation": {
-                                          "X": -0.70710665F,
+                                          "X": 0.70710665F,
                                           "Y": -0.7071069F,
-                                          "Z": -5.07509E-08F,
+                                          "Z": 5.07509E-08F,
                                           "W": -5.6019246E-08F
                                         }
                                       },
@@ -1251,391 +1598,17 @@
                                       "Children": [
 
                                       ]
-                                    },
-                                    {
-                                      "$id": 69,
-                                      "Name": "Claymore_Head_Core",
-                                      "AssetPath": "",
-                                      "Identifier": "43d84862-674d-4c41-9b24-22c39fbe04fd",
-                                      "Static": 0B,
-                                      "Enabled": 1B,
-                                      "EnabledInHierarchy": 1B,
-                                      "TagIndex": 0,
-                                      "LayerIndex": 0,
-                                      "HideFlags": 0,
-                                      "Transform": {
-                                        "$id": 70,
-                                        "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-                                        "_localPosition": {
-                                          "X": 1.6064643E-05F,
-                                          "Y": 0.0025134175F,
-                                          "Z": 0.00024632915F
-                                        },
-                                        "_localScale": {
-                                          "X": 1F,
-                                          "Y": 0.99999994F,
-                                          "Z": 0.99999994F
-                                        },
-                                        "_localRotation": {
-                                          "X": 0.028098542F,
-                                          "Y": -0.9959159F,
-                                          "Z": -0.050881278F,
-                                          "W": 0.0690876F
-                                        }
-                                      },
-                                      "Components": [
-
-                                      ],
-                                      "Children": [
-                                        {
-                                          "$id": 71,
-                                          "Name": "Claymore_Head_Core_end",
-                                          "AssetPath": "",
-                                          "Identifier": "4f834993-b294-40bc-843a-79923ca75adc",
-                                          "Static": 0B,
-                                          "Enabled": 1B,
-                                          "EnabledInHierarchy": 1B,
-                                          "TagIndex": 0,
-                                          "LayerIndex": 0,
-                                          "HideFlags": 0,
-                                          "Transform": {
-                                            "$id": 72,
-                                            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-                                            "_localPosition": {
-                                              "X": 0F,
-                                              "Y": 0.001102656F,
-                                              "Z": -0F
-                                            },
-                                            "_localScale": {
-                                              "X": 1F,
-                                              "Y": 1F,
-                                              "Z": 1F
-                                            },
-                                            "_localRotation": {
-                                              "X": 0F,
-                                              "Y": 0F,
-                                              "Z": 0F,
-                                              "W": 1F
-                                            }
-                                          },
-                                          "Components": [
-
-                                          ],
-                                          "Children": [
-
-                                          ]
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "$id": 73,
-                                      "Name": "Claymore_Head_Shell01",
-                                      "AssetPath": "",
-                                      "Identifier": "b1d1fe04-4362-43b8-b098-875cb9866e4b",
-                                      "Static": 0B,
-                                      "Enabled": 1B,
-                                      "EnabledInHierarchy": 1B,
-                                      "TagIndex": 0,
-                                      "LayerIndex": 0,
-                                      "HideFlags": 0,
-                                      "Transform": {
-                                        "$id": 74,
-                                        "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-                                        "_localPosition": {
-                                          "X": -0.00046844123F,
-                                          "Y": -3.1938253E-05F,
-                                          "Z": -0.00060014694F
-                                        },
-                                        "_localScale": {
-                                          "X": 1.0000001F,
-                                          "Y": 1F,
-                                          "Z": 1F
-                                        },
-                                        "_localRotation": {
-                                          "X": -0.27532524F,
-                                          "Y": 0.26880363F,
-                                          "Z": 0.16641127F,
-                                          "W": 0.907881F
-                                        }
-                                      },
-                                      "Components": [
-
-                                      ],
-                                      "Children": [
-                                        {
-                                          "$id": 75,
-                                          "Name": "Claymore_Head_Shell01_end",
-                                          "AssetPath": "",
-                                          "Identifier": "f47d4a20-0a2d-4a7d-88a0-01ebc2ce4ef1",
-                                          "Static": 0B,
-                                          "Enabled": 1B,
-                                          "EnabledInHierarchy": 1B,
-                                          "TagIndex": 0,
-                                          "LayerIndex": 0,
-                                          "HideFlags": 0,
-                                          "Transform": {
-                                            "$id": 76,
-                                            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-                                            "_localPosition": {
-                                              "X": 0F,
-                                              "Y": 0.001102656F,
-                                              "Z": -0F
-                                            },
-                                            "_localScale": {
-                                              "X": 1F,
-                                              "Y": 1F,
-                                              "Z": 1F
-                                            },
-                                            "_localRotation": {
-                                              "X": 0F,
-                                              "Y": 0F,
-                                              "Z": 0F,
-                                              "W": 1F
-                                            }
-                                          },
-                                          "Components": [
-
-                                          ],
-                                          "Children": [
-
-                                          ]
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "$id": 77,
-                                      "Name": "Claymore_Head_Shell02",
-                                      "AssetPath": "",
-                                      "Identifier": "04428810-1e31-4037-8d52-e43fb86f4fee",
-                                      "Static": 0B,
-                                      "Enabled": 1B,
-                                      "EnabledInHierarchy": 1B,
-                                      "TagIndex": 0,
-                                      "LayerIndex": 0,
-                                      "HideFlags": 0,
-                                      "Transform": {
-                                        "$id": 78,
-                                        "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-                                        "_localPosition": {
-                                          "X": -0.00050807593F,
-                                          "Y": -0.000120319426F,
-                                          "Z": 0.0004393594F
-                                        },
-                                        "_localScale": {
-                                          "X": 0.99999994F,
-                                          "Y": 0.99999976F,
-                                          "Z": 1F
-                                        },
-                                        "_localRotation": {
-                                          "X": 0.2091092F,
-                                          "Y": -0.81996703F,
-                                          "Z": -0.35270345F,
-                                          "W": -0.3994092F
-                                        }
-                                      },
-                                      "Components": [
-
-                                      ],
-                                      "Children": [
-                                        {
-                                          "$id": 79,
-                                          "Name": "Claymore_Head_Shell02_end",
-                                          "AssetPath": "",
-                                          "Identifier": "26172e5a-b7b0-4e58-8d65-21c43f262a02",
-                                          "Static": 0B,
-                                          "Enabled": 1B,
-                                          "EnabledInHierarchy": 1B,
-                                          "TagIndex": 0,
-                                          "LayerIndex": 0,
-                                          "HideFlags": 0,
-                                          "Transform": {
-                                            "$id": 80,
-                                            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-                                            "_localPosition": {
-                                              "X": 0F,
-                                              "Y": 0.0011026568F,
-                                              "Z": -0F
-                                            },
-                                            "_localScale": {
-                                              "X": 1F,
-                                              "Y": 1F,
-                                              "Z": 1F
-                                            },
-                                            "_localRotation": {
-                                              "X": 0F,
-                                              "Y": 0F,
-                                              "Z": 0F,
-                                              "W": 1F
-                                            }
-                                          },
-                                          "Components": [
-
-                                          ],
-                                          "Children": [
-
-                                          ]
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "$id": 81,
-                                      "Name": "Claymore_Head_Shell03",
-                                      "AssetPath": "",
-                                      "Identifier": "14a6c4f9-566d-4acb-ac70-3dd2ebad73cd",
-                                      "Static": 0B,
-                                      "Enabled": 1B,
-                                      "EnabledInHierarchy": 1B,
-                                      "TagIndex": 0,
-                                      "LayerIndex": 0,
-                                      "HideFlags": 0,
-                                      "Transform": {
-                                        "$id": 82,
-                                        "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-                                        "_localPosition": {
-                                          "X": 0.00043561697F,
-                                          "Y": 1.6646385E-05F,
-                                          "Z": 0.00055402174F
-                                        },
-                                        "_localScale": {
-                                          "X": 1F,
-                                          "Y": 1.0000002F,
-                                          "Z": 1.0000001F
-                                        },
-                                        "_localRotation": {
-                                          "X": -0.081724845F,
-                                          "Y": -0.86540437F,
-                                          "Z": -0.43407235F,
-                                          "W": 0.23659572F
-                                        }
-                                      },
-                                      "Components": [
-
-                                      ],
-                                      "Children": [
-                                        {
-                                          "$id": 83,
-                                          "Name": "Claymore_Head_Shell03_end",
-                                          "AssetPath": "",
-                                          "Identifier": "9644c854-f04d-4db4-86d8-659824a8d294",
-                                          "Static": 0B,
-                                          "Enabled": 1B,
-                                          "EnabledInHierarchy": 1B,
-                                          "TagIndex": 0,
-                                          "LayerIndex": 0,
-                                          "HideFlags": 0,
-                                          "Transform": {
-                                            "$id": 84,
-                                            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-                                            "_localPosition": {
-                                              "X": 0F,
-                                              "Y": 0.0011026564F,
-                                              "Z": -0F
-                                            },
-                                            "_localScale": {
-                                              "X": 1F,
-                                              "Y": 1F,
-                                              "Z": 1F
-                                            },
-                                            "_localRotation": {
-                                              "X": 0F,
-                                              "Y": 0F,
-                                              "Z": 0F,
-                                              "W": 1F
-                                            }
-                                          },
-                                          "Components": [
-
-                                          ],
-                                          "Children": [
-
-                                          ]
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "$id": 85,
-                                      "Name": "Claymore_Head_Shell04",
-                                      "AssetPath": "",
-                                      "Identifier": "d81eddd8-7222-4fca-bf59-dbe1e50cdf1f",
-                                      "Static": 0B,
-                                      "Enabled": 1B,
-                                      "EnabledInHierarchy": 1B,
-                                      "TagIndex": 0,
-                                      "LayerIndex": 0,
-                                      "HideFlags": 0,
-                                      "Transform": {
-                                        "$id": 86,
-                                        "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-                                        "_localPosition": {
-                                          "X": 0.00052482245F,
-                                          "Y": 0.00013591825F,
-                                          "Z": -0.0006395627F
-                                        },
-                                        "_localScale": {
-                                          "X": 1.0000001F,
-                                          "Y": 0.9999999F,
-                                          "Z": 1F
-                                        },
-                                        "_localRotation": {
-                                          "X": -0.30670848F,
-                                          "Y": -0.43080142F,
-                                          "Z": -0.13478398F,
-                                          "W": 0.83795786F
-                                        }
-                                      },
-                                      "Components": [
-
-                                      ],
-                                      "Children": [
-                                        {
-                                          "$id": 87,
-                                          "Name": "Claymore_Head_Shell04_end",
-                                          "AssetPath": "",
-                                          "Identifier": "e947e65d-58c8-453b-a664-42b974aa781e",
-                                          "Static": 0B,
-                                          "Enabled": 1B,
-                                          "EnabledInHierarchy": 1B,
-                                          "TagIndex": 0,
-                                          "LayerIndex": 0,
-                                          "HideFlags": 0,
-                                          "Transform": {
-                                            "$id": 88,
-                                            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-                                            "_localPosition": {
-                                              "X": 0F,
-                                              "Y": 0.001102656F,
-                                              "Z": -0F
-                                            },
-                                            "_localScale": {
-                                              "X": 1F,
-                                              "Y": 1F,
-                                              "Z": 1F
-                                            },
-                                            "_localRotation": {
-                                              "X": 0F,
-                                              "Y": 0F,
-                                              "Z": 0F,
-                                              "W": 1F
-                                            }
-                                          },
-                                          "Components": [
-
-                                          ],
-                                          "Children": [
-
-                                          ]
-                                        }
-                                      ]
                                     }
                                   ]
                                 }
                               ]
                             },
                             {
-                              "$id": 89,
+                              "$id": 85,
                               "Name": "Bip001 R Clavicle",
                               "AssetPath": "",
-                              "Identifier": "640b0b54-3f55-4dd4-bf2b-b9c5fed6312a",
+                              "Identifier": "58d4a6e5-cccb-4cc9-bd45-1a7a9c1d9cd8",
+                              "SourceIdentifier": "96bfd8cc-3e6d-4929-801a-1892bb3d9465",
                               "Static": 0B,
                               "Enabled": 1B,
                               "EnabledInHierarchy": 1B,
@@ -1643,23 +1616,23 @@
                               "LayerIndex": 0,
                               "HideFlags": 0,
                               "Transform": {
-                                "$id": 90,
+                                "$id": 86,
                                 "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                 "_localPosition": {
-                                  "X": -0.0002383995F,
-                                  "Y": 0.0029682852F,
-                                  "Z": -0.0008384876F
+                                  "X": 0.00023840135F,
+                                  "Y": 0.0029682873F,
+                                  "Z": 0.0008384878F
                                 },
                                 "_localScale": {
                                   "X": 1.0000001F,
-                                  "Y": 1.0000001F,
-                                  "Z": 0.99999994F
+                                  "Y": 1.0000002F,
+                                  "Z": 1F
                                 },
                                 "_localRotation": {
-                                  "X": -0.13499549F,
-                                  "Y": -0.6342263F,
-                                  "Z": 0.75293225F,
-                                  "W": -0.11236659F
+                                  "X": 0.13499558F,
+                                  "Y": -0.6342262F,
+                                  "Z": -0.7529323F,
+                                  "W": -0.11236654F
                                 }
                               },
                               "Components": [
@@ -1667,10 +1640,11 @@
                               ],
                               "Children": [
                                 {
-                                  "$id": 91,
+                                  "$id": 87,
                                   "Name": "Bip001 R UpperArm",
                                   "AssetPath": "",
-                                  "Identifier": "68a42188-d795-46b6-a0b6-59ecf418d16f",
+                                  "Identifier": "5513d070-92c8-41f3-b4de-e071424cc059",
+                                  "SourceIdentifier": "f5d2fba9-125a-4265-b54f-16f8ebdf0632",
                                   "Static": 0B,
                                   "Enabled": 1B,
                                   "EnabledInHierarchy": 1B,
@@ -1678,22 +1652,22 @@
                                   "LayerIndex": 0,
                                   "HideFlags": 0,
                                   "Transform": {
-                                    "$id": 92,
+                                    "$id": 88,
                                     "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                     "_localPosition": {
-                                      "X": -2.3841857E-09F,
-                                      "Y": 0.0018687587F,
-                                      "Z": -5.9604643E-10F
+                                      "X": 1.11758706E-10F,
+                                      "Y": 0.0018687595F,
+                                      "Z": -7.4505804E-11F
                                     },
                                     "_localScale": {
-                                      "X": 1F,
-                                      "Y": 0.9999999F,
-                                      "Z": 1F
+                                      "X": 1.0000002F,
+                                      "Y": 0.9999996F,
+                                      "Z": 0.9999999F
                                     },
                                     "_localRotation": {
-                                      "X": 0.22846225F,
-                                      "Y": -0.5274923F,
-                                      "Z": 0.35575274F,
+                                      "X": -0.22846226F,
+                                      "Y": -0.5274922F,
+                                      "Z": -0.35575283F,
                                       "W": 0.7368832F
                                     }
                                   },
@@ -1702,10 +1676,11 @@
                                   ],
                                   "Children": [
                                     {
-                                      "$id": 93,
+                                      "$id": 89,
                                       "Name": "Bip001 R Forearm",
                                       "AssetPath": "",
-                                      "Identifier": "3a03669c-df71-4bf5-8f9d-7cc92bf765aa",
+                                      "Identifier": "4dc95901-d368-436b-bfbd-f53fced46e4d",
+                                      "SourceIdentifier": "f38f8675-dce0-4869-8c15-ca835a72ea50",
                                       "Static": 0B,
                                       "Enabled": 1B,
                                       "EnabledInHierarchy": 1B,
@@ -1713,23 +1688,23 @@
                                       "LayerIndex": 0,
                                       "HideFlags": 0,
                                       "Transform": {
-                                        "$id": 94,
+                                        "$id": 90,
                                         "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                         "_localPosition": {
-                                          "X": 0F,
-                                          "Y": 0.005610788F,
-                                          "Z": 1.7881393E-09F
+                                          "X": 1.0244548E-10F,
+                                          "Y": 0.0056107864F,
+                                          "Z": -5.2154064E-10F
                                         },
                                         "_localScale": {
-                                          "X": 0.9999998F,
-                                          "Y": 0.9999998F,
-                                          "Z": 0.99999994F
+                                          "X": 1F,
+                                          "Y": 0.99999976F,
+                                          "Z": 1F
                                         },
                                         "_localRotation": {
-                                          "X": -2.722337E-07F,
-                                          "Y": 1.3971645E-06F,
-                                          "Z": 0.48732522F,
-                                          "W": 0.87322056F
+                                          "X": 2.2637248E-07F,
+                                          "Y": 1.3379712E-06F,
+                                          "Z": -0.48732513F,
+                                          "W": 0.8732206F
                                         }
                                       },
                                       "Components": [
@@ -1737,10 +1712,11 @@
                                       ],
                                       "Children": [
                                         {
-                                          "$id": 95,
+                                          "$id": 91,
                                           "Name": "Bip001 R Forearm_end",
                                           "AssetPath": "",
-                                          "Identifier": "06708009-5755-48c1-be4f-bfa7611cc7b8",
+                                          "Identifier": "17640d47-f271-4f40-8e98-80dbc398dd28",
+                                          "SourceIdentifier": "339cf130-b14f-493c-8b70-4e6449ca5efc",
                                           "Static": 0B,
                                           "Enabled": 1B,
                                           "EnabledInHierarchy": 1B,
@@ -1748,12 +1724,12 @@
                                           "LayerIndex": 0,
                                           "HideFlags": 0,
                                           "Transform": {
-                                            "$id": 96,
+                                            "$id": 92,
                                             "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                             "_localPosition": {
-                                              "X": 0F,
+                                              "X": -0F,
                                               "Y": 0.0006844045F,
-                                              "Z": -0F
+                                              "Z": 0F
                                             },
                                             "_localScale": {
                                               "X": 1F,
@@ -1783,49 +1759,13 @@
                           ]
                         }
                       ]
-                    }
-                  ]
-                },
-                {
-                  "$id": 97,
-                  "Name": "Claymore_Tail_01",
-                  "AssetPath": "",
-                  "Identifier": "7c37eea5-9e3c-4a17-8be2-a4f6aadd8610",
-                  "Static": 0B,
-                  "Enabled": 1B,
-                  "EnabledInHierarchy": 1B,
-                  "TagIndex": 0,
-                  "LayerIndex": 0,
-                  "HideFlags": 0,
-                  "Transform": {
-                    "$id": 98,
-                    "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-                    "_localPosition": {
-                      "X": -0.00064494787F,
-                      "Y": 0.0009774155F,
-                      "Z": 1.4373108E-09F
                     },
-                    "_localScale": {
-                      "X": 0.9999999F,
-                      "Y": 0.9999999F,
-                      "Z": 1F
-                    },
-                    "_localRotation": {
-                      "X": -0.7822402F,
-                      "Y": 0.62297696F,
-                      "Z": 7.7170864E-07F,
-                      "W": -7.154152E-07F
-                    }
-                  },
-                  "Components": [
-
-                  ],
-                  "Children": [
                     {
-                      "$id": 99,
-                      "Name": "Claymore_Tail_02",
+                      "$id": 93,
+                      "Name": "LockBone",
                       "AssetPath": "",
-                      "Identifier": "7f5c6a16-a920-41c1-a32b-8554ff451cdb",
+                      "Identifier": "2714b9d4-d102-4444-8424-44e589169bf1",
+                      "SourceIdentifier": "9f653b4d-c90a-4c6a-9fde-b8fc3c85133e",
                       "Static": 0B,
                       "Enabled": 1B,
                       "EnabledInHierarchy": 1B,
@@ -1833,12 +1773,89 @@
                       "LayerIndex": 0,
                       "HideFlags": 0,
                       "Transform": {
-                        "$id": 100,
+                        "$id": 94,
                         "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                         "_localPosition": {
-                          "X": 5.9604643E-10F,
-                          "Y": 0.0005158466F,
-                          "Z": 2.2737367E-15F
+                          "X": 1.4901161E-10F,
+                          "Y": -2.2351741E-10F,
+                          "Z": -7.105427E-17F
+                        },
+                        "_localScale": {
+                          "X": 1F,
+                          "Y": 1F,
+                          "Z": 1F
+                        },
+                        "_localRotation": {
+                          "X": 0.70710665F,
+                          "Y": -0.7071069F,
+                          "Z": 5.3385058E-08F,
+                          "W": -5.3385094E-08F
+                        }
+                      },
+                      "Components": [
+
+                      ],
+                      "Children": [
+
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "$id": 95,
+                  "Name": "Claymore_Tail_01",
+                  "AssetPath": "",
+                  "Identifier": "91146016-7117-4863-b71c-ec6f4bd11cc9",
+                  "SourceIdentifier": "d6a0e0ff-0610-42d3-80f0-f00d4f5adebd",
+                  "Static": 0B,
+                  "Enabled": 1B,
+                  "EnabledInHierarchy": 1B,
+                  "TagIndex": 0,
+                  "LayerIndex": 0,
+                  "HideFlags": 0,
+                  "Transform": {
+                    "$id": 96,
+                    "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+                    "_localPosition": {
+                      "X": 0.00064494566F,
+                      "Y": 0.0009774152F,
+                      "Z": -1.4373078E-09F
+                    },
+                    "_localScale": {
+                      "X": 0.99999964F,
+                      "Y": 0.9999997F,
+                      "Z": 1F
+                    },
+                    "_localRotation": {
+                      "X": 0.7822402F,
+                      "Y": 0.62297696F,
+                      "Z": -8.23782E-07F,
+                      "W": -6.596121E-07F
+                    }
+                  },
+                  "Components": [
+
+                  ],
+                  "Children": [
+                    {
+                      "$id": 97,
+                      "Name": "Claymore_Tail_02",
+                      "AssetPath": "",
+                      "Identifier": "1fdb74e0-a5b7-4d2b-811e-60e62753a7ac",
+                      "SourceIdentifier": "4070f3f3-78a4-4c58-8be4-4a114f876892",
+                      "Static": 0B,
+                      "Enabled": 1B,
+                      "EnabledInHierarchy": 1B,
+                      "TagIndex": 0,
+                      "LayerIndex": 0,
+                      "HideFlags": 0,
+                      "Transform": {
+                        "$id": 98,
+                        "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+                        "_localPosition": {
+                          "X": -2.9802347E-10F,
+                          "Y": 0.00051584595F,
+                          "Z": 1.4210854E-15F
                         },
                         "_localScale": {
                           "X": 0.99999994F,
@@ -1846,9 +1863,9 @@
                           "Z": 1F
                         },
                         "_localRotation": {
-                          "X": 1.2192088E-09F,
-                          "Y": -8.55273E-08F,
-                          "Z": -0.016667238F,
+                          "X": -1.2192202E-09F,
+                          "Y": -8.552715E-08F,
+                          "Z": 0.016667267F,
                           "W": 0.9998611F
                         }
                       },
@@ -1857,10 +1874,11 @@
                       ],
                       "Children": [
                         {
-                          "$id": 101,
+                          "$id": 99,
                           "Name": "Claymore_Tail_03",
                           "AssetPath": "",
-                          "Identifier": "b2ffd2ad-2b60-4c08-856e-a1d07dcc690a",
+                          "Identifier": "f2e31536-1cee-430b-85fa-b20b1ff77199",
+                          "SourceIdentifier": "7ebf4449-51f2-47f4-9ebe-a7d7c4e02fc6",
                           "Static": 0B,
                           "Enabled": 1B,
                           "EnabledInHierarchy": 1B,
@@ -1868,22 +1886,22 @@
                           "LayerIndex": 0,
                           "HideFlags": 0,
                           "Transform": {
-                            "$id": 102,
+                            "$id": 100,
                             "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                             "_localPosition": {
-                              "X": 0F,
-                              "Y": 0.002593714F,
-                              "Z": -0F
+                              "X": 2.9802133E-10F,
+                              "Y": 0.0025937152F,
+                              "Z": 6.5725204E-16F
                             },
                             "_localScale": {
-                              "X": 1F,
-                              "Y": 1F,
+                              "X": 0.99999964F,
+                              "Y": 0.9999995F,
                               "Z": 1F
                             },
                             "_localRotation": {
-                              "X": -1.6475722E-10F,
-                              "Y": 1.5735804E-09F,
-                              "Z": -0.01613283F,
+                              "X": 1.647262E-10F,
+                              "Y": 1.5735688E-09F,
+                              "Z": 0.016132897F,
                               "W": 0.9998699F
                             }
                           },
@@ -1892,10 +1910,11 @@
                           ],
                           "Children": [
                             {
-                              "$id": 103,
+                              "$id": 101,
                               "Name": "Claymore_Tail_04",
                               "AssetPath": "",
-                              "Identifier": "c9601dc6-c744-4397-8e65-b269819c20e7",
+                              "Identifier": "1d45c2c8-c807-41a3-b395-c5376bc2d68a",
+                              "SourceIdentifier": "b1dd4b39-1026-4fb6-9dc0-0a044c8818e5",
                               "Static": 0B,
                               "Enabled": 1B,
                               "EnabledInHierarchy": 1B,
@@ -1903,22 +1922,22 @@
                               "LayerIndex": 0,
                               "HideFlags": 0,
                               "Transform": {
-                                "$id": 104,
+                                "$id": 102,
                                 "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                 "_localPosition": {
-                                  "X": 5.9604643E-10F,
+                                  "X": -3.3639757E-15F,
                                   "Y": 0.0028806403F,
-                                  "Z": -1.1368684E-15F
+                                  "Z": -6.3948843E-16F
                                 },
                                 "_localScale": {
-                                  "X": 1F,
-                                  "Y": 0.99999994F,
+                                  "X": 0.99999964F,
+                                  "Y": 0.9999997F,
                                   "Z": 1F
                                 },
                                 "_localRotation": {
-                                  "X": -2.0734192E-10F,
-                                  "Y": 2.2743615E-08F,
-                                  "Z": 0.014600395F,
+                                  "X": 2.0730423E-10F,
+                                  "Y": 2.2743551E-08F,
+                                  "Z": -0.0146004455F,
                                   "W": 0.9998934F
                                 }
                               },
@@ -1927,10 +1946,11 @@
                               ],
                               "Children": [
                                 {
-                                  "$id": 105,
+                                  "$id": 103,
                                   "Name": "Claymore_Tail_04_end",
                                   "AssetPath": "",
-                                  "Identifier": "7ad47c0f-77eb-4698-89c7-1ac559af3fbd",
+                                  "Identifier": "eeaf70e4-7685-490c-98d0-b834532d3a77",
+                                  "SourceIdentifier": "eb4c86fc-3828-453d-9637-703ee95a3d82",
                                   "Static": 0B,
                                   "Enabled": 1B,
                                   "EnabledInHierarchy": 1B,
@@ -1938,12 +1958,12 @@
                                   "LayerIndex": 0,
                                   "HideFlags": 0,
                                   "Transform": {
-                                    "$id": 106,
+                                    "$id": 104,
                                     "$type": "XEngine.Vector.Transform, XEngine.Runtime",
                                     "_localPosition": {
-                                      "X": 0F,
+                                      "X": -0F,
                                       "Y": 0.0038554808F,
-                                      "Z": -0F
+                                      "Z": 0F
                                     },
                                     "_localScale": {
                                       "X": 1F,
@@ -1975,231 +1995,240 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "$id": 107,
-      "Name": "Head",
-      "AssetPath": "",
-      "Identifier": "53e3efa1-8c54-44a3-abf3-b10388e01244",
-      "Static": 0B,
-      "Enabled": 1B,
-      "EnabledInHierarchy": 1B,
-      "TagIndex": 0,
-      "LayerIndex": 0,
-      "HideFlags": 0,
-      "Transform": {
-        "$id": 108,
-        "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-        "_localPosition": {
-          "X": 0F,
-          "Y": -1.4902389E-08F,
-          "Z": -9.947598E-14F
         },
-        "_localScale": {
-          "X": 100F,
-          "Y": 100F,
-          "Z": 100F
-        },
-        "_localRotation": {
-          "X": 0.7071067F,
-          "Y": -2.0097181E-14F,
-          "Z": 1.0048593E-14F,
-          "W": 0.7071068F
-        }
-      },
-      "Components": [
         {
-          "$id": 109,
-          "$type": "XEngine.Runtime.SkinnedMeshRenderer, XEngine.Runtime",
-          "SharedMesh": {
-            "AssetID": "8b0574eb-e9cb-ef39-7f17-f7799c54830f"
-          },
-          "Materials": {
-            "$id": 110,
-            "$values": [
-              {
-                "AssetID": "e08cf26d-1aaa-33e8-ea60-b456190da5fb"
-              }
-            ]
-          },
-          "RootBonePath": "Monster_Claymore/Bip001",
-          "BonePaths": {
-            "$id": 111,
-            "array": [
-              "Monster_Claymore/Bip001",
-              "Monster_Claymore/Bip001/Bip001 Pelvis",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 L Thigh",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 L Thigh/Bip001 L Calf",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 L Thigh/Bip001 L Calf/Bip001 L Foot",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 L Thigh/Bip001 L Calf/Bip001 L Foot/Bip001 L Toe0",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 R Thigh",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 R Thigh/Bip001 R Calf",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 R Thigh/Bip001 R Calf/Bip001 R Foot",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 R Thigh/Bip001 R Calf/Bip001 R Foot/Bip001 R Toe0",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 L Clavicle",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 L Clavicle/Bip001 L UpperArm",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 L Clavicle/Bip001 L UpperArm/Bip001 L Forearm",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck/Bip001 Head",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck/Bip001 Head/Claymore_Head_Core",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck/Bip001 Head/Claymore_Head_Shell01",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck/Bip001 Head/Claymore_Head_Shell02",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck/Bip001 Head/Claymore_Head_Shell03",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck/Bip001 Head/Claymore_Head_Shell04",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 R Clavicle",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 R Clavicle/Bip001 R UpperArm",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 R Clavicle/Bip001 R UpperArm/Bip001 R Forearm",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Claymore_Tail_01",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Claymore_Tail_01/Claymore_Tail_02",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Claymore_Tail_01/Claymore_Tail_02/Claymore_Tail_03",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Claymore_Tail_01/Claymore_Tail_02/Claymore_Tail_03/Claymore_Tail_04"
-            ]
-          },
-          "MainColor": {
-            "R": 1F,
-            "G": 1F,
-            "B": 1F,
-            "A": 1F
-          },
-          "LightmapIndex": -1,
-          "LightmapScaleOffset": {
-            "X": 1F,
-            "Y": 1F,
-            "Z": 0F,
-            "W": 0F
-          },
-          "RenderingLayers": {
-            "mask": 255U
-          },
-          "_blendShapeWeights": NULL,
-          "_identifier": "683fc9e6-ed00-4da7-8f2c-148fb6dbfc01",
-          "_enabled": true,
-          "_enabledInHierarchy": true,
-          "HideFlags": 0L,
+          "$id": 105,
+          "Name": "Grounder",
           "AssetPath": "",
-          "AssetID": "00000000-0000-0000-0000-000000000000",
-          "Name": "NewSkinnedMeshRenderer"
-        }
-      ],
-      "Children": [
+          "Identifier": "8eb268a4-eea3-4248-b8be-13898ac5429a",
+          "SourceIdentifier": "a8492caa-8aa0-4076-ad38-d2bec3660a85",
+          "Static": 0B,
+          "Enabled": 1B,
+          "EnabledInHierarchy": 1B,
+          "TagIndex": 0,
+          "LayerIndex": 0,
+          "HideFlags": 0,
+          "Transform": {
+            "$id": 106,
+            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+            "_localPosition": {
+              "X": 0F,
+              "Y": 0F,
+              "Z": 0F
+            },
+            "_localScale": {
+              "X": 1F,
+              "Y": 1F,
+              "Z": 1F
+            },
+            "_localRotation": {
+              "X": 0F,
+              "Y": 0F,
+              "Z": 0F,
+              "W": 1F
+            }
+          },
+          "Components": [
 
-      ]
-    },
-    {
-      "$id": 112,
-      "Name": "Claymore",
-      "AssetPath": "",
-      "Identifier": "4352ee22-888c-466b-81d6-0f73a929ed0d",
-      "Static": 0B,
-      "Enabled": 1B,
-      "EnabledInHierarchy": 1B,
-      "TagIndex": 0,
-      "LayerIndex": 0,
-      "HideFlags": 0,
-      "Transform": {
-        "$id": 113,
-        "$type": "XEngine.Vector.Transform, XEngine.Runtime",
-        "_localPosition": {
-          "X": 5.684342E-14F,
-          "Y": 2.9800248E-08F,
-          "Z": -2.23519E-08F
+          ],
+          "Children": [
+            {
+              "$id": 107,
+              "Name": "LegL",
+              "AssetPath": "",
+              "Identifier": "539f569f-4f75-4ca2-8c0d-4d977a43d080",
+              "SourceIdentifier": "01dd1c58-87b3-4b24-a5bb-f9243c02015b",
+              "Static": 0B,
+              "Enabled": 1B,
+              "EnabledInHierarchy": 1B,
+              "TagIndex": 0,
+              "LayerIndex": 0,
+              "HideFlags": 0,
+              "Transform": {
+                "$id": 108,
+                "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+                "_localPosition": {
+                  "X": 0F,
+                  "Y": 0F,
+                  "Z": 0F
+                },
+                "_localScale": {
+                  "X": 1F,
+                  "Y": 1F,
+                  "Z": 1F
+                },
+                "_localRotation": {
+                  "X": 0F,
+                  "Y": 0F,
+                  "Z": 0F,
+                  "W": 1F
+                }
+              },
+              "Components": [
+
+              ],
+              "Children": [
+
+              ]
+            },
+            {
+              "$id": 109,
+              "Name": "LegR",
+              "AssetPath": "",
+              "Identifier": "6ddd1c1a-08f3-42d2-9fb1-080b45a361b6",
+              "SourceIdentifier": "716bf1b9-3f76-4b1a-88d5-a9e4f8119b9c",
+              "Static": 0B,
+              "Enabled": 1B,
+              "EnabledInHierarchy": 1B,
+              "TagIndex": 0,
+              "LayerIndex": 0,
+              "HideFlags": 0,
+              "Transform": {
+                "$id": 110,
+                "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+                "_localPosition": {
+                  "X": 0F,
+                  "Y": 0F,
+                  "Z": 0F
+                },
+                "_localScale": {
+                  "X": 1F,
+                  "Y": 1F,
+                  "Z": 1F
+                },
+                "_localRotation": {
+                  "X": 0F,
+                  "Y": 0F,
+                  "Z": 0F,
+                  "W": 1F
+                }
+              },
+              "Components": [
+
+              ],
+              "Children": [
+
+              ]
+            }
+          ]
         },
-        "_localScale": {
-          "X": 100F,
-          "Y": 99.99999F,
-          "Z": 100F
-        },
-        "_localRotation": {
-          "X": 0.7071067F,
-          "Y": 3.7682216E-14F,
-          "Z": 2.7633623E-14F,
-          "W": 0.7071068F
-        }
-      },
-      "Components": [
         {
-          "$id": 114,
-          "$type": "XEngine.Runtime.SkinnedMeshRenderer, XEngine.Runtime",
-          "SharedMesh": {
-            "AssetID": "cfafb162-734b-ac77-f8e0-a32e4f941033"
+          "$id": 111,
+          "Name": "HitCollider",
+          "AssetPath": "",
+          "Identifier": "5e42489b-7987-4a83-835a-9515c9d031eb",
+          "SourceIdentifier": "b9dc0c5b-9f4e-4340-87fe-b1ba7d9a2500",
+          "Static": 0B,
+          "Enabled": 1B,
+          "EnabledInHierarchy": 1B,
+          "TagIndex": 0,
+          "LayerIndex": 0,
+          "HideFlags": 0,
+          "Transform": {
+            "$id": 112,
+            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+            "_localPosition": {
+              "X": 0F,
+              "Y": 0F,
+              "Z": 0F
+            },
+            "_localScale": {
+              "X": 1F,
+              "Y": 1F,
+              "Z": 1F
+            },
+            "_localRotation": {
+              "X": 0F,
+              "Y": 0F,
+              "Z": 0F,
+              "W": 1F
+            }
           },
-          "Materials": {
-            "$id": 115,
-            "$values": [
-              {
-                "AssetID": "e08cf26d-1aaa-33e8-ea60-b456190da5fb"
-              }
-            ]
+          "Components": [
+
+          ],
+          "Children": [
+
+          ]
+        },
+        {
+          "$id": 113,
+          "Name": "Root",
+          "AssetPath": "",
+          "Identifier": "06e8beef-45c9-474a-b7f3-b112060e7c00",
+          "SourceIdentifier": "d73d4b62-fca0-42ad-b88f-a7fbbc54c156",
+          "Static": 0B,
+          "Enabled": 1B,
+          "EnabledInHierarchy": 1B,
+          "TagIndex": 0,
+          "LayerIndex": 0,
+          "HideFlags": 0,
+          "Transform": {
+            "$id": 114,
+            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+            "_localPosition": {
+              "X": 0F,
+              "Y": 0F,
+              "Z": 0F
+            },
+            "_localScale": {
+              "X": 1F,
+              "Y": 1F,
+              "Z": 1F
+            },
+            "_localRotation": {
+              "X": -1.5695822E-07F,
+              "Y": -0F,
+              "Z": -0F,
+              "W": 1F
+            }
           },
-          "RootBonePath": "Monster_Claymore/Bip001",
-          "BonePaths": {
+          "Components": [
+
+          ],
+          "Children": [
+
+          ]
+        },
+        {
+          "$id": 115,
+          "Name": "WallCollider",
+          "AssetPath": "",
+          "Identifier": "99e82d25-02c9-4b9e-b99c-69efc058f72a",
+          "SourceIdentifier": "2bef3eed-9791-4ab9-bdbd-37ef04474f7b",
+          "Static": 0B,
+          "Enabled": 1B,
+          "EnabledInHierarchy": 1B,
+          "TagIndex": 0,
+          "LayerIndex": 0,
+          "HideFlags": 0,
+          "Transform": {
             "$id": 116,
-            "array": [
-              "Monster_Claymore/Bip001",
-              "Monster_Claymore/Bip001/Bip001 Pelvis",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 L Thigh",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 L Thigh/Bip001 L Calf",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 L Thigh/Bip001 L Calf/Bip001 L Foot",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 L Thigh/Bip001 L Calf/Bip001 L Foot/Bip001 L Toe0",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 R Thigh",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 R Thigh/Bip001 R Calf",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 R Thigh/Bip001 R Calf/Bip001 R Foot",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 R Thigh/Bip001 R Calf/Bip001 R Foot/Bip001 R Toe0",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 L Clavicle",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 L Clavicle/Bip001 L UpperArm",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 L Clavicle/Bip001 L UpperArm/Bip001 L Forearm",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck/Bip001 Head",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck/Bip001 Head/Claymore_Head_Core",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck/Bip001 Head/Claymore_Head_Shell01",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck/Bip001 Head/Claymore_Head_Shell02",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck/Bip001 Head/Claymore_Head_Shell03",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 Neck/Bip001 Head/Claymore_Head_Shell04",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 R Clavicle",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 R Clavicle/Bip001 R UpperArm",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Spine2/Bip001 R Clavicle/Bip001 R UpperArm/Bip001 R Forearm",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Claymore_Tail_01",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Claymore_Tail_01/Claymore_Tail_02",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Claymore_Tail_01/Claymore_Tail_02/Claymore_Tail_03",
-              "Monster_Claymore/Bip001/Bip001 Pelvis/Claymore_Tail_01/Claymore_Tail_02/Claymore_Tail_03/Claymore_Tail_04"
-            ]
+            "$type": "XEngine.Vector.Transform, XEngine.Runtime",
+            "_localPosition": {
+              "X": 0F,
+              "Y": 0F,
+              "Z": 0F
+            },
+            "_localScale": {
+              "X": 1F,
+              "Y": 1F,
+              "Z": 1F
+            },
+            "_localRotation": {
+              "X": 0F,
+              "Y": 0F,
+              "Z": 0F,
+              "W": 1F
+            }
           },
-          "MainColor": {
-            "R": 1F,
-            "G": 1F,
-            "B": 1F,
-            "A": 1F
-          },
-          "LightmapIndex": -1,
-          "LightmapScaleOffset": {
-            "X": 1F,
-            "Y": 1F,
-            "Z": 0F,
-            "W": 0F
-          },
-          "RenderingLayers": {
-            "mask": 255U
-          },
-          "_blendShapeWeights": NULL,
-          "_identifier": "f2ad6fa0-3816-4623-9e98-15e3bce5c5df",
-          "_enabled": true,
-          "_enabledInHierarchy": true,
-          "HideFlags": 0L,
-          "AssetPath": "",
-          "AssetID": "00000000-0000-0000-0000-000000000000",
-          "Name": "NewSkinnedMeshRenderer"
-        }
-      ],
-      "Children": [
+          "Components": [
 
+          ],
+          "Children": [
+
+          ]
+        }
       ]
     }
   ]

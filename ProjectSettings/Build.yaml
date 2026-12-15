@@ -16,6 +16,7 @@ PlatformProfiles:
       PublishTrimmed: false
       WindowWidth: 1280
       WindowHeight: 720
+      MacOSArch: 0
       ScriptingDefineSymbols:
         $id: 5
         $values: []
