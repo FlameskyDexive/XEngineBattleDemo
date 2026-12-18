@@ -2,7 +2,7 @@
   "name": "XEngine.Zonezero.Runtime",
   "references": [
     "XEngine.Runtime",
-    "XEngine.Cinemachine.Runtime",
+    "XEngine.CameraRig.Runtime",
     "XEngine.InputSystem.Runtime",
     "XEngine.MagicaCloth2.Runtime",
     "XEngine.XGUI.Runtime"

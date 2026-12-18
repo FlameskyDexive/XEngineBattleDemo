@@ -3,7 +3,7 @@
 
 using System;
 
-using XEngine.Cinemachine;
+using XEngine.CameraRig;
 using XEngine.InputSystem;
 using XEngine.Runtime;
 using XEngine.Runtime.Resources;

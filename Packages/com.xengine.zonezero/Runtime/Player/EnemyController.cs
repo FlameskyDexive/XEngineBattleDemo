@@ -3,7 +3,7 @@
 
 using System.Collections.Generic;
 
-using XEngine.Cinemachine;
+using XEngine.CameraRig;
 using XEngine.Runtime;
 using XEngine.Vector;
 

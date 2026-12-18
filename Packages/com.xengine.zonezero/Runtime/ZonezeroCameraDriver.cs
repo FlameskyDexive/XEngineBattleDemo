@@ -1,7 +1,7 @@
 // This file is part of the XEngine Game Engine
 // Licensed under the MIT License. See the LICENSE file in the project root for details.
 
-using XEngine.Cinemachine;
+using XEngine.CameraRig;
 using XEngine.InputSystem;
 using XEngine.Runtime;
 using XEngine.Runtime.Resources;
@@ -20,13 +20,13 @@ public sealed class ZonezeroFreeLookDriver : MonoBehaviour
     /// <summary>Mouse-delta yaw scale (degrees per pixel), ZZZ MouseManager feel.</summary>
     public float LookSensitivity = 0.12f;
 
-    private CinemachineFreeLook? _freeLook;
+    private CameraRigFreeLook? _freeLook;
     private InputAction? _look;
     private bool _warnedNoInput;
 
     public override void Start()
     {
-        _freeLook = GameObject?.GetComponent<CinemachineFreeLook>();
+        _freeLook = GameObject?.GetComponent<CameraRigFreeLook>();
         PlayerInput? playerInput = null;
         Scene? scene = Scene.Current;
         if (scene != null)

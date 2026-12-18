@@ -237,16 +237,16 @@ public static class ZonezeroMenu
     {
         var vcamGo = new GameObject(name);
         vcamGo.Transform.Position = hero.Transform.Position + localPosition;
-        var vcam = vcamGo.AddComponent<XEngine.Cinemachine.CinemachineVirtualCamera>();
+        var vcam = vcamGo.AddComponent<XEngine.CameraRig.CameraRigVirtualCamera>();
         vcam.Priority = 10;
         vcam.Follow = hero;
         vcam.LookAt = hero;
-        var transposer = vcamGo.AddComponent<XEngine.Cinemachine.CinemachineTransposer>();
+        var transposer = vcamGo.AddComponent<XEngine.CameraRig.CameraRigTransposer>();
         transposer.FollowOffset = followOffset;
         transposer.XDamping = 0f;
         transposer.YDamping = 0f;
         transposer.ZDamping = 0f;
-        vcamGo.AddComponent<XEngine.Cinemachine.CinemachineComposer>();
+        vcamGo.AddComponent<XEngine.CameraRig.CameraRigComposer>();
         vcamGo.Enabled = false;
         scene.Add(vcamGo);
         return vcamGo;
@@ -388,7 +388,7 @@ public static class ZonezeroMenu
         EditorSceneManager.NewScene();
         Scene scene = Scene.Current!;
 
-        // Reuse the Universal template objects (camera with UniversalAdditionalCameraData/HDR,
+        // Reuse the Universal template objects (camera with CommonAdditionalCameraData/HDR,
         // directional light with its plumbing, global volume) — the render pipeline expects them.
         GameObject? templateCamera = FindRoot(scene, "Main Camera");
         GameObject? templateLight = FindRoot(scene, "Directional Light");
@@ -501,7 +501,7 @@ public static class ZonezeroMenu
             scene.Add(player);
         }
 
-        // Cinemachine rig (M6): ZZZ pattern — Brain on the Main Camera, a FreeLook rig
+        // CameraRig rig (M6): ZZZ pattern — Brain on the Main Camera, a FreeLook rig
         // following the hero with the reference orbit numbers (Top 1.47/2.3, Middle
         // 0.14/3.5, Bottom -1.1/2.5, FOV 40), plus the demo orbit driver.
         GameObject hero = null!;
@@ -513,18 +513,18 @@ public static class ZonezeroMenu
         }
         if (hero != null)
         {
-            XEngine.Cinemachine.CinemachineBrain brain = templateCamera!.AddComponent<XEngine.Cinemachine.CinemachineBrain>();
-            brain.DefaultBlend = XEngine.Cinemachine.BlendDefinition.EaseInOut(2f);
+            XEngine.CameraRig.CameraRigBrain brain = templateCamera!.AddComponent<XEngine.CameraRig.CameraRigBrain>();
+            brain.DefaultBlend = XEngine.CameraRig.BlendDefinition.EaseInOut(2f);
 
             GameObject followTarget = hero.Transform.Find("TargetPoint")?.GameObject ?? hero;
             var freeLookGo = new GameObject("FreeLook Camera");
-            var freeLook = freeLookGo.AddComponent<XEngine.Cinemachine.CinemachineFreeLook>();
+            var freeLook = freeLookGo.AddComponent<XEngine.CameraRig.CameraRigFreeLook>();
             freeLook.Priority = 10;
             freeLook.Follow = followTarget;
             freeLook.LookAt = followTarget;
-            freeLook.Top = new XEngine.Cinemachine.FreeLookOrbit { Height = 1.47f, Radius = 2.3f };
-            freeLook.Middle = new XEngine.Cinemachine.FreeLookOrbit { Height = 0.14f, Radius = 3.5f };
-            freeLook.Bottom = new XEngine.Cinemachine.FreeLookOrbit { Height = -1.1f, Radius = 2.5f };
+            freeLook.Top = new XEngine.CameraRig.FreeLookOrbit { Height = 1.47f, Radius = 2.3f };
+            freeLook.Middle = new XEngine.CameraRig.FreeLookOrbit { Height = 0.14f, Radius = 3.5f };
+            freeLook.Bottom = new XEngine.CameraRig.FreeLookOrbit { Height = -1.1f, Radius = 2.5f };
             freeLook.YAxis.Value = 0.5f;
             freeLookGo.AddComponent<ZonezeroFreeLookDriver>();
             scene.Add(freeLookGo);

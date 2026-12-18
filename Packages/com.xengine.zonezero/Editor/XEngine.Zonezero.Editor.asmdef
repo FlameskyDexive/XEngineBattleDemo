@@ -7,7 +7,7 @@
     "XEngine.InputSystem.Runtime",
     "XEngine.InputSystem.Editor",
     "XEngine.ProBuilder.Runtime",
-    "XEngine.Cinemachine.Runtime",
+    "XEngine.CameraRig.Runtime",
     "XEngine.XGUI.Runtime"
   ],
   "includePlatforms": [

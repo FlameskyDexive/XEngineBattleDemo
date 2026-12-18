@@ -6,7 +6,7 @@ using System.Collections.Generic;
 
 using XEngine.Echo;
 
-using XEngine.Cinemachine;
+using XEngine.CameraRig;
 using XEngine.InputSystem;
 using XEngine.Runtime;
 using XEngine.Runtime.Resources;
@@ -291,7 +291,7 @@ public sealed class PlayerController : MonoBehaviour
         ResetFreeLookCamera();
     }
 
-    private CinemachineBrain? FindBrain()
+    private CameraRigBrain? FindBrain()
     {
         Scene? scene = Scene.Current;
         if (scene == null) return null;
@@ -299,7 +299,7 @@ public sealed class PlayerController : MonoBehaviour
         {
             Camera? camera = root.GetComponent<Camera>();
             if (camera == null) continue;
-            var brain = root.GetComponent<CinemachineBrain>();
+            var brain = root.GetComponent<CameraRigBrain>();
             if (brain != null) return brain;
         }
         return null;
@@ -322,7 +322,7 @@ public sealed class PlayerController : MonoBehaviour
         foreach (GameObject root in scene.RootObjects)
         {
             if (root.Name != "FreeLook Camera") continue;
-            var freeLook = root.GetComponent<CinemachineFreeLook>();
+            var freeLook = root.GetComponent<CameraRigFreeLook>();
             if (freeLook == null) continue;
             freeLook.YAxis.Value = 0.5f;
             freeLook.XAxis.Value = Quaternion.ToEuler(Model.Transform.Rotation).Y;
@@ -344,19 +344,19 @@ public sealed class PlayerController : MonoBehaviour
         {
             foreach (GameObject root in scene.RootObjects)
             {
-                if (root.Name == "FreeLook Camera" && root.GetComponent<CinemachineFreeLook>() is { } fl)
+                if (root.Name == "FreeLook Camera" && root.GetComponent<CameraRigFreeLook>() is { } fl)
                 {
                     fl.Follow = cameraTarget;
                     fl.LookAt = cameraTarget;
                 }
             }
         }
-        if (BigSkillStartShot?.GetComponent<CinemachineVirtualCamera>() is { } startCam)
+        if (BigSkillStartShot?.GetComponent<CameraRigVirtualCamera>() is { } startCam)
         {
             startCam.Follow = go;
             startCam.LookAt = go;
         }
-        if (BigSkillShot?.GetComponent<CinemachineVirtualCamera>() is { } endCam)
+        if (BigSkillShot?.GetComponent<CameraRigVirtualCamera>() is { } endCam)
         {
             endCam.Follow = go;
             endCam.LookAt = go;

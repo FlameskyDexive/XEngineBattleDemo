@@ -110,7 +110,7 @@
           },
           {
             "$id": 10,
-            "$type": "XEngine.Runtime.UniversalAdditionalCameraData, XEngine.Runtime",
+            "$type": "XEngine.Runtime.CommonAdditionalCameraData, XEngine.Runtime",
             "RenderShadows": true,
             "RenderPostProcessing": true,
             "Antialiasing": 0L,
@@ -136,7 +136,7 @@
           },
           {
             "$id": 12,
-            "$type": "XEngine.Cinemachine.CinemachineBrain, XEngine.Cinemachine.Runtime",
+            "$type": "XEngine.CameraRig.CameraRigBrain, XEngine.CameraRig.Runtime",
             "_defaultBlend": {
               "$id": 13,
               "Style": 1L,
@@ -224,7 +224,7 @@
           },
           {
             "$id": 17,
-            "$type": "XEngine.Runtime.UniversalAdditionalLightData, XEngine.Runtime",
+            "$type": "XEngine.Runtime.CommonAdditionalLightData, XEngine.Runtime",
             "UsePipelineSettings": true,
             "AdditionalLightsShadowResolutionTier": 1L,
             "SoftShadowQuality": 1L,
@@ -35738,7 +35738,7 @@
         "Components": [
           {
             "$id": 1655,
-            "$type": "XEngine.Cinemachine.CinemachineVirtualCamera, XEngine.Cinemachine.Runtime",
+            "$type": "XEngine.CameraRig.CameraRigVirtualCamera, XEngine.CameraRig.Runtime",
             "_priority": 10,
             "_follow": {
               "$id": 21
@@ -35757,7 +35757,7 @@
           },
           {
             "$id": 1656,
-            "$type": "XEngine.Cinemachine.CinemachineTransposer, XEngine.Cinemachine.Runtime",
+            "$type": "XEngine.CameraRig.CameraRigTransposer, XEngine.CameraRig.Runtime",
             "_followOffset": {
               "X": 0F,
               "Y": 0.54F,
@@ -35777,7 +35777,7 @@
           },
           {
             "$id": 1657,
-            "$type": "XEngine.Cinemachine.CinemachineComposer, XEngine.Cinemachine.Runtime",
+            "$type": "XEngine.CameraRig.CameraRigComposer, XEngine.CameraRig.Runtime",
             "_trackedObjectOffset": {
               "X": 0F,
               "Y": 0F,
@@ -35832,7 +35832,7 @@
         "Components": [
           {
             "$id": 1660,
-            "$type": "XEngine.Cinemachine.CinemachineVirtualCamera, XEngine.Cinemachine.Runtime",
+            "$type": "XEngine.CameraRig.CameraRigVirtualCamera, XEngine.CameraRig.Runtime",
             "_priority": 10,
             "_follow": {
               "$id": 21
@@ -35851,7 +35851,7 @@
           },
           {
             "$id": 1661,
-            "$type": "XEngine.Cinemachine.CinemachineTransposer, XEngine.Cinemachine.Runtime",
+            "$type": "XEngine.CameraRig.CameraRigTransposer, XEngine.CameraRig.Runtime",
             "_followOffset": {
               "X": 0F,
               "Y": 0.57F,
@@ -35871,7 +35871,7 @@
           },
           {
             "$id": 1662,
-            "$type": "XEngine.Cinemachine.CinemachineComposer, XEngine.Cinemachine.Runtime",
+            "$type": "XEngine.CameraRig.CameraRigComposer, XEngine.CameraRig.Runtime",
             "_trackedObjectOffset": {
               "X": 0F,
               "Y": 0F,
@@ -36023,7 +36023,7 @@
         "Components": [
           {
             "$id": 1671,
-            "$type": "XEngine.Cinemachine.CinemachineFreeLook, XEngine.Cinemachine.Runtime",
+            "$type": "XEngine.CameraRig.CameraRigFreeLook, XEngine.CameraRig.Runtime",
             "_priority": 10,
             "_follow": {
               "$id": 473
