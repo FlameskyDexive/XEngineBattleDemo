@@ -370,7 +370,7 @@
           },
           {
             "$id": 25,
-            "$type": "XEngine.MagicaCloth2.BoneCloth, XEngine.MagicaCloth2.Runtime",
+            "$type": "XEngine.BoneCloth.BoneClothComponent, XEngine.BoneCloth.Runtime",
             "_rootBones": {
               "$id": 26,
               "$values": [
@@ -35209,7 +35209,7 @@
             "Components": [
               {
                 "$id": 1618,
-                "$type": "XEngine.ProBuilder.ProBuilderMesh, XEngine.ProBuilder.Runtime",
+                "$type": "XEngine.GeometryBuilder.GeometryBuilderMesh, XEngine.GeometryBuilder.Runtime",
                 "_shape": 0L,
                 "_size": {
                   "X": 1000F,
@@ -35447,7 +35447,7 @@
             "Components": [
               {
                 "$id": 1641,
-                "$type": "XEngine.ProBuilder.ProBuilderMesh, XEngine.ProBuilder.Runtime",
+                "$type": "XEngine.GeometryBuilder.GeometryBuilderMesh, XEngine.GeometryBuilder.Runtime",
                 "_shape": 1L,
                 "_size": {
                   "X": 52.78F,
@@ -35587,7 +35587,7 @@
             "Components": [
               {
                 "$id": 1648,
-                "$type": "XEngine.ProBuilder.ProBuilderMesh, XEngine.ProBuilder.Runtime",
+                "$type": "XEngine.GeometryBuilder.GeometryBuilderMesh, XEngine.GeometryBuilder.Runtime",
                 "_shape": 2L,
                 "_size": {
                   "X": 5.04F,

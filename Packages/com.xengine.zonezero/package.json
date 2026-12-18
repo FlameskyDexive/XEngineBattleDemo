@@ -1,8 +1,8 @@
 {
   "name": "com.xengine.zonezero",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "displayName": "Zonezero Toon Combat Demo",
-  "description": "Zenless-Zone-Zero-style anime combat demo: YSA Toon shader re-implementation (smoothstep band lighting, position-based face normals, inverted-hull outline), 3-character tag team with 4-hit combo / dodge / big-skill camera cuts, and skill VFX. Depends on the shared Unity importer, InputSystem, CameraRig and ProBuilder packages. Sample character assets are converted from a private reference project for internal testing only and must not be redistributed.",
+  "description": "Zenless-Zone-Zero-style anime combat demo: YSA Toon shader re-implementation (smoothstep band lighting, position-based face normals, inverted-hull outline), 3-character tag team with 4-hit combo / dodge / big-skill camera cuts, and skill VFX. Depends on the shared Unity importer, InputSystem, CameraRig, Geometry Builder and Bone Cloth packages. Sample character assets are converted from a private reference project for internal testing only and must not be redistributed.",
   "installByDefault": false,
   "xengine": "0.1.0",
   "type": "package",
@@ -32,15 +32,15 @@
   "dependencies": {
     "com.xengine.unityimporter": "0.1.0",
     "com.xengine.inputsystem": "0.1.1",
-    "com.xengine.probuilder": "0.1.0",
+    "com.xengine.geometrybuilder": "0.1.1",
     "com.xengine.camerarig": "0.1.1",
-    "com.xengine.magicacloth2": "0.1.0",
+    "com.xengine.bonecloth": "0.1.1",
     "com.xengine.xgui": "0.1.0"
   },
   "samples": [
     {
       "displayName": "Combat Demo",
-      "description": "Anbi/Corin/Nostradamus toon characters (tag-team switch, 4-hit combo with animation-event hit windows, front/back dodge, big-skill camera cuts) against Claymore training dummies in a ProBuilder arena, with weapon trails and hit sparks.",
+      "description": "Anbi/Corin/Nostradamus toon characters (tag-team switch, 4-hit combo with animation-event hit windows, front/back dodge, big-skill camera cuts) against Claymore training dummies in a Geometry Builder arena, with weapon trails and hit sparks.",
       "path": "Samples~/CombatDemo"
     }
   ]

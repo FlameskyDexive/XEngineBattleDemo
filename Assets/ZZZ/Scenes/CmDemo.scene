@@ -34867,7 +34867,7 @@
             "Components": [
               {
                 "$id": 1597,
-                "$type": "XEngine.ProBuilder.ProBuilderMesh, XEngine.ProBuilder.Runtime",
+                "$type": "XEngine.GeometryBuilder.GeometryBuilderMesh, XEngine.GeometryBuilder.Runtime",
                 "_shape": 0L,
                 "_size": {
                   "X": 1000F,
@@ -35105,7 +35105,7 @@
             "Components": [
               {
                 "$id": 1620,
-                "$type": "XEngine.ProBuilder.ProBuilderMesh, XEngine.ProBuilder.Runtime",
+                "$type": "XEngine.GeometryBuilder.GeometryBuilderMesh, XEngine.GeometryBuilder.Runtime",
                 "_shape": 1L,
                 "_size": {
                   "X": 52.78F,
@@ -35245,7 +35245,7 @@
             "Components": [
               {
                 "$id": 1627,
-                "$type": "XEngine.ProBuilder.ProBuilderMesh, XEngine.ProBuilder.Runtime",
+                "$type": "XEngine.GeometryBuilder.GeometryBuilderMesh, XEngine.GeometryBuilder.Runtime",
                 "_shape": 2L,
                 "_size": {
                   "X": 5.04F,

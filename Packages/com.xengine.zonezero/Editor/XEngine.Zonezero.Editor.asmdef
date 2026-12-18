@@ -6,7 +6,7 @@
     "XEngine.UnityImporter.Editor",
     "XEngine.InputSystem.Runtime",
     "XEngine.InputSystem.Editor",
-    "XEngine.ProBuilder.Runtime",
+    "XEngine.GeometryBuilder.Runtime",
     "XEngine.CameraRig.Runtime",
     "XEngine.XGUI.Runtime"
   ],

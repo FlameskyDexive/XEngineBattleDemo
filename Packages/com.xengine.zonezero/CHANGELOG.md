@@ -1,3 +1,7 @@
+## 0.1.2 — 2026-12-18
+
+- Follows the engine's remaining package renames: `com.xengine.probuilder` -> `com.xengine.geometrybuilder` (namespace `XEngine.GeometryBuilder`, `ProBuilderMesh` -> `GeometryBuilderMesh`) and `com.xengine.magicacloth2` -> `com.xengine.bonecloth` (namespace `XEngine.BoneCloth`, component `BoneClothComponent`). Scenes name the renamed components on their `$type` lines; assets saved with the former names keep loading through the engine's aliases.
+
 ## 0.1.1 — 2026-12-18
 
 - Follows the engine's package renames: `com.xengine.cinemachine` -> `com.xengine.camerarig` (namespace `XEngine.CameraRig`, `Cinemachine*` -> `CameraRig*`), and the engine's pipeline classes take their Common Render Pipeline names (`CommonRenderPipeline*`, `CommonAdditionalCameraData` / `CommonAdditionalLightData`). Scenes name the renamed components on their `$type` lines; assets saved with the former names keep loading through the engine's aliases.

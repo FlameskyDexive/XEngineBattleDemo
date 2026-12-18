@@ -1,7 +1,7 @@
 // This file is part of the XEngine Game Engine
 // Licensed under the MIT License. See the LICENSE file in the project root for details.
 
-using XEngine.MagicaCloth2;
+using XEngine.BoneCloth;
 
 namespace XEngine.Zonezero;
 
@@ -14,9 +14,9 @@ public static class ZonezeroCloth
     /// <summary>Builds the cloth for every Skirt_NN root found under the character.</summary>
     public static int AttachSkirtCloth(XEngine.Runtime.GameObject character)
     {
-        var cloth = character.GetComponent<XEngine.MagicaCloth2.BoneCloth>();
+        var cloth = character.GetComponent<XEngine.BoneCloth.BoneClothComponent>();
         if (cloth == null)
-            cloth = character.AddComponent<XEngine.MagicaCloth2.BoneCloth>();
+            cloth = character.AddComponent<XEngine.BoneCloth.BoneClothComponent>();
         int chains = 0;
         for (int i = 1; i <= 8; i++)
         {
@@ -33,7 +33,7 @@ public static class ZonezeroCloth
         {
             XEngine.Vector.Transform? bone = FindDeep(character.Transform, thigh);
             if (bone == null) continue;
-            cloth.AddCollider(new XEngine.MagicaCloth2.ClothSphereCollider
+            cloth.AddCollider(new XEngine.BoneCloth.ClothSphereCollider
             {
                 Bone = bone,
                 Radius = 0.09f,

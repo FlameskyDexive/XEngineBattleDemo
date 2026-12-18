@@ -29,7 +29,7 @@ public static partial class ZonezeroAssetCopier
 
     /// <summary>Character/enemy/prefab unit folders (relative to the source Assets root) copied
     /// by the demo. The reference project names the hero unit folders in Chinese — they are
-    /// copied into English destinations. Plug-in (MagicaCloth2/YSA Toon), scenes, and editor
+    /// copied into English destinations. Plug-in (Bone Cloth/YSA Toon), scenes, and editor
     /// config stay out.</summary>
     public static readonly (string Source, string Dest)[] DemoUnits =
     {

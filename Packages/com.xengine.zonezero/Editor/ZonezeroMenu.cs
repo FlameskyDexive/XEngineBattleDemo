@@ -258,13 +258,13 @@ public static class ZonezeroMenu
     private const string ArenaTextureDest = "ZZZ/Arts/TestVardTextures/texture_03.png";
 
     /// <summary>
-    /// M5 — rebuilds the ZZZ SampleScene Environment with ProBuilder shapes: a 1000×1000
+    /// M5 — rebuilds the ZZZ SampleScene Environment with Geometry Builder shapes: a 1000×1000
     /// textured ground grid (the reference's pb_Mesh-8580, 4×4 vertex grid), the ~52.8×5.7×17.5
     /// side structure (pb_Mesh-108716) at its reference transform, and the three ascending
     /// steps (one Stairs shape ≈ the reference's three step cubes). Every piece carries a
     /// static MeshCollider — no Rigidbody means world-static collision.
     /// </summary>
-    public static void BuildProBuilderArena(Scene scene)
+    public static void BuildGeometryBuilderArena(Scene scene)
     {
         Material groundMaterial = BuildArenaMaterial();
 
@@ -273,8 +273,8 @@ public static class ZonezeroMenu
 
         // Ground: reference = flat plane extent (500, 0, 500) with a 4×4 vertex grid.
         GameObject ground = new GameObject("Ground");
-        var groundPb = ground.AddComponent<XEngine.ProBuilder.ProBuilderMesh>();
-        groundPb.Shape = XEngine.ProBuilder.ProBuilderShape.Plane;
+        var groundPb = ground.AddComponent<XEngine.GeometryBuilder.GeometryBuilderMesh>();
+        groundPb.Shape = XEngine.GeometryBuilder.GeometryBuilderShape.Plane;
         groundPb.Size = new Float3(1000f, 0f, 1000f);
         groundPb.Segments = 3; // (segments+1)² = 16 verts, like the reference mesh
         ground.SetParent(environment, false);
@@ -283,8 +283,8 @@ public static class ZonezeroMenu
         // Side structure: node (-26.48, 0, 4.87) + local center (5.07, 2.87, 4.39) with extent
         // (26.39, 2.87, 8.77) → world center (-21.41, 2.87, 9.26), full size ≈ (52.8, 5.7, 17.5).
         GameObject structure = new GameObject("Structure");
-        var structurePb = structure.AddComponent<XEngine.ProBuilder.ProBuilderMesh>();
-        structurePb.Shape = XEngine.ProBuilder.ProBuilderShape.Cube;
+        var structurePb = structure.AddComponent<XEngine.GeometryBuilder.GeometryBuilderMesh>();
+        structurePb.Shape = XEngine.GeometryBuilder.GeometryBuilderShape.Cube;
         structurePb.Size = new Float3(52.78f, 5.74f, 17.54f);
         structure.Transform.Position = new Float3(-21.41f, 2.87f, 9.26f);
         structure.SetParent(environment, false);
@@ -293,8 +293,8 @@ public static class ZonezeroMenu
         // Steps: the reference's three step cubes (m_Size 5.04×0.3×7.86, parent Y-scale 0.5,
         // ascending +Z around x=4.3, z≈12.7-13.9) approximated by one Stairs shape.
         GameObject stairs = new GameObject("Stairs");
-        var stairsPb = stairs.AddComponent<XEngine.ProBuilder.ProBuilderMesh>();
-        stairsPb.Shape = XEngine.ProBuilder.ProBuilderShape.Stairs;
+        var stairsPb = stairs.AddComponent<XEngine.GeometryBuilder.GeometryBuilderMesh>();
+        stairsPb.Shape = XEngine.GeometryBuilder.GeometryBuilderShape.Stairs;
         stairsPb.Size = new Float3(5.04f, 0.9f, 7.86f);
         stairsPb.StepHeight = 0.3f;
         stairs.Transform.Position = new Float3(4.30f, 0f, 13.2f);
@@ -451,9 +451,9 @@ public static class ZonezeroMenu
         if (dummies == 0)
             Debug.LogWarning("[Zonezero] Claymore prefab missing — scene built with the player only.");
 
-        // ProBuilder arena (M5): faithful rebuild of the ZZZ SampleScene Environment —
+        // Geometry Builder arena (M5): faithful rebuild of the ZZZ SampleScene Environment —
         // textured ground grid, the big side structure, and the three ascending steps.
-        BuildProBuilderArena(scene);
+        BuildGeometryBuilderArena(scene);
 
         // Sun: ZZZ SampleScene key light — euler (50, -30, 0), warm white (1.0, 0.957, 0.839).
         templateLight.Name = "Sun";
@@ -631,7 +631,7 @@ public static class ZonezeroMenu
             Debug.LogError("[Zonezero] Universal template objects missing after NewScene.");
             return;
         }
-        BuildProBuilderArena(scene);
+        BuildGeometryBuilderArena(scene);
 
         // Resolve Corin's Run clip guid from the healthy controller (state "Run" -> Motion).
         var ctrlRef = new AssetRef<AnimatorController>(Guid.Parse(HealthyCorinControllerGuid));
@@ -689,7 +689,7 @@ public static class ZonezeroMenu
             Debug.LogError("[Zonezero] Universal template objects missing after NewScene.");
             return;
         }
-        BuildProBuilderArena(scene);
+        BuildGeometryBuilderArena(scene);
 
         // ── hero + allies (one faction) ──
         var hero = InstantiateNativePrefab(backend, AnbiPrefabPath)!;

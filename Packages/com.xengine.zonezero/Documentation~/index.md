@@ -20,9 +20,9 @@ for XEngine. Ported from the private reference project `F:\Git\ZZZ` (Unity 6.7 a
 
 - `com.xengine.unityimporter` — shared Unity YAML/GUID-sidecar import layer (M0).
 - `com.xengine.inputsystem` — Unity InputSystem-compatible action maps/PlayerInput (M4).
-- `com.xengine.cinemachine` — Brain/FreeLook/vcam + blends (M6).
-- `com.xengine.probuilder` — arena geometry (M5).
-- `com.xengine.magicacloth2` — bone cloth for character skirts (M11).
+- `com.xengine.camerarig` — Brain/FreeLook/vcam + blends (M6).
+- `com.xengine.geometrybuilder` — arena geometry (M5).
+- `com.xengine.bonecloth` — bone cloth for character skirts (M11).
 
 ## Install & run
 
