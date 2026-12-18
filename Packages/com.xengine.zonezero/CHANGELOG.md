@@ -1,3 +1,8 @@
+## 0.1.3 — 2026-12-18
+
+- Package metadata and documentation no longer name a third-party game, its characters or its
+  toon-shader product; the demo is described by what it renders and plays like.
+
 ## 0.1.2 — 2026-12-18
 
 - Follows the engine's remaining package renames: `com.xengine.probuilder` -> `com.xengine.geometrybuilder` (namespace `XEngine.GeometryBuilder`, `ProBuilderMesh` -> `GeometryBuilderMesh`) and `com.xengine.magicacloth2` -> `com.xengine.bonecloth` (namespace `XEngine.BoneCloth`, component `BoneClothComponent`). Scenes name the renamed components on their `$type` lines; assets saved with the former names keep loading through the engine's aliases.

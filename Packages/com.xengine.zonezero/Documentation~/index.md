@@ -1,8 +1,8 @@
 # com.xengine.zonezero — Documentation
 
-Zenless-Zone-Zero-style anime (NPR) character rendering and a basic tag-team combat demo
-for XEngine. Ported from the private reference project `F:\Git\ZZZ` (Unity 6.7 alpha, URP
-17.7, YSA Toon shader family, CameraRig FreeLook, ~1,850 lines of gameplay). Full plan:
+Anime (NPR) character rendering and a basic tag-team combat demo
+for XEngine. Ported from a private reference project (Unity 6.7 alpha, URP
+17.7, a banded toon shader family, CameraRig FreeLook, ~1,850 lines of gameplay). Full plan:
 `docs/superpowers/specs/2026-08-21-zonezero-combat-demo.md` (repository root).
 
 ## Package layout (as it fills in per milestone)
